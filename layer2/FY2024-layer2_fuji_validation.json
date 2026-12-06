@@ -1,0 +1,52 @@
+{
+ "internal_qa": {
+  "expenditure": {
+   "ok": true,
+   "stats": {
+    "moku": 187,
+    "kou": 43,
+    "kan": 13,
+    "setsu": 1547,
+    "moku_with_setsu": 187
+   },
+   "mismatch_count": 0,
+   "mismatches_sample": [],
+   "grand": {
+    "parsed_kan_sum": 109442584967,
+    "printed_grand_total": 109442584967,
+    "diff": 0
+   }
+  },
+  "revenue": {
+   "ok": true,
+   "stats": {
+    "moku": 134,
+    "kou": 42,
+    "kan": 23,
+    "setsu": 248,
+    "moku_with_setsu": 134
+   },
+   "mismatch_count": 0,
+   "mismatches_sample": [],
+   "grand": {
+    "parsed_kan_sum": 114061041218,
+    "printed_grand_total": 114061041218,
+    "diff": 0
+   }
+  }
+ },
+ "coverage": {
+  "expenditure": {
+   "setsu_total_yen": 109442584967,
+   "setsu_coverage_pct": 100.0
+  },
+  "revenue": {
+   "setsu_total_yen": 114061041218,
+   "setsu_coverage_pct": 100.0
+  }
+ },
+ "layer1_reference": {
+  "layer1_ordinary_account_expenditure_thousand_yen": 110851910,
+  "note": "第1層は普通会計、第2層は一般会計。基盤差があるため一致は期待しない（参考値）。"
+ }
+}
