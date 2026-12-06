@@ -1,52 +1,63 @@
 {
- "internal_qa": {
+ "schema_version": "layer2-validation/1.0",
+ "municipality": "旭川市",
+ "municipality_code": "012041",
+ "prefecture": "北海道",
+ "fiscal_year": 2024,
+ "account": "一般会計",
+ "unit": "yen",
+ "result": "pass",
+ "checks": {
   "expenditure": {
    "ok": true,
-   "stats": {
-    "moku": 115,
-    "kou": 38,
+   "counts": {
     "kan": 13,
+    "kou": 38,
+    "moku": 115,
     "setsu": 965,
     "moku_with_setsu": 115
    },
    "mismatch_count": 0,
-   "mismatches_sample": [],
-   "grand": {
-    "parsed_kan_sum": 180794635444,
-    "printed_grand_total": 180794635444,
-    "diff": 0
+   "mismatches": [],
+   "grand_total": {
+    "parsed_sum_yen": 180794635444,
+    "printed_total_yen": 180794635444,
+    "diff_yen": 0
+   },
+   "coverage": {
+    "setsu_total_yen": 180794635444,
+    "total_yen": 180794635444,
+    "setsu_coverage_pct": 100.0
    }
   },
   "revenue": {
    "ok": true,
-   "stats": {
-    "moku": 148,
-    "kou": 47,
+   "counts": {
     "kan": 24,
+    "kou": 47,
+    "moku": 148,
     "setsu": 488,
     "moku_with_setsu": 148
    },
    "mismatch_count": 0,
-   "mismatches_sample": [],
-   "grand": {
-    "parsed_kan_sum": 184057941221,
-    "printed_grand_total": 184057941221,
-    "diff": 0
+   "mismatches": [],
+   "grand_total": {
+    "parsed_sum_yen": 184057941221,
+    "printed_total_yen": 184057941221,
+    "diff_yen": 0
+   },
+   "coverage": {
+    "setsu_total_yen": 184057941221,
+    "total_yen": 184057941221,
+    "setsu_coverage_pct": 100.0
    }
-  }
- },
- "coverage": {
-  "expenditure": {
-   "setsu_total_yen": 180794635444,
-   "setsu_coverage_pct": 100.0
-  },
-  "revenue": {
-   "setsu_total_yen": 184057941221,
-   "setsu_coverage_pct": 100.0
   }
  },
  "layer1_reference": {
   "layer1_ordinary_account_expenditure_thousand_yen": 182744530,
   "note": "第1層は普通会計、第2層は一般会計。基盤差があるため一致は期待しない（参考値）。"
- }
+ },
+ "detail_level": "summary",
+ "source_format": "batch",
+ "normalized_note": "2026-12-07 書式統一 (layer2-validation/1.0)。検証数値は元の検証ファイルから無変更で転記し、構造のみ統一した。元の検証ファイルは backup_pre_validation_unify/ に保管。"
 }

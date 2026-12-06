@@ -13712,5 +13712,23 @@
     "text": "歳入合計116,450,000,0009,075,777,0006,181,239,639131,707,016,639"
    }
   ]
+ },
+ "parse_problems_summary": {
+  "expenditure": {
+   "total": 4,
+   "heading_noise": 0,
+   "substantive": 4
+  },
+  "revenue": {
+   "total": 2,
+   "heading_noise": 0,
+   "substantive": 2
+  },
+  "total": {
+   "total": 6,
+   "heading_noise": 0,
+   "substantive": 6
+  },
+  "note": "2026-12-07 併記。parse_problems の元記録は無変更。heading_noise は頁見出し行（会計名＋頁番号のみで構成され、財政データを含まない行）で、パーサ側では今後 parse_problems に数えない。substantive が実質的な問題件数。"
  }
 }
