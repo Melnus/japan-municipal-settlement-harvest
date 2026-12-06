@@ -1,0 +1,154 @@
+# -*- coding: utf-8 -*-
+"""Layer-2 batch-1 source fetcher.
+
+Downloads the documents listed in layer2_batch1_sources.json into
+sources_layer2/<slug>/ and probes each PDF for a usable text layer.
+Rate discipline: per-host request-start interval >= 1.1 s, one connection
+at a time (this script is strictly sequential), at most 2 retries.
+Files already downloaded are never re-fetched. By Melnus.
+"""
+import hashlib
+import json
+import os
+import sys
+import time
+from urllib.parse import urlparse
+
+import requests
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "vendor"))
+import pdfplumber  # noqa: E402
+
+BASE = os.path.join(os.path.dirname(__file__), "..")
+REGISTRY = os.path.join(BASE, "layer2_batch1_sources.json")
+WORK = os.path.join(BASE, "layer2_batch1_work")
+os.makedirs(WORK, exist_ok=True)
+LOG_PATH = os.path.join(WORK, "fetch_log.json")
+UA = {"User-Agent": "Mozilla/5.0 (compatible; municipal-settlement-harvest; +local research)"}
+
+_last_start = {}
+
+
+def paced_get(url, timeout=120):
+    host = urlparse(url).netloc
+    last = _last_start.get(host)
+    if last is not None:
+        wait = 1.1 - (time.monotonic() - last)
+        if wait > 0:
+            time.sleep(wait)
+    err = None
+    for attempt in range(3):  # initial + max 2 retries
+        _last_start[host] = time.monotonic()
+        try:
+            r = requests.get(url, headers=UA, timeout=timeout)
+            if r.status_code == 200:
+                return r, attempt
+            err = f"HTTP {r.status_code}"
+            if r.status_code in (404, 410, 403):
+                break
+        except requests.RequestException as e:
+            err = f"{type(e).__name__}: {e}"
+        if attempt < 2:
+            time.sleep(2.0)
+    raise RuntimeError(err or "fetch failed")
+
+
+def probe_pdf(path):
+    """Sampled probe (memory-safe): page count + text stats over at most 60
+    evenly spaced pages. Full-text extraction happens later, per range,
+    in the parser."""
+    out = {"pages": 0, "sampled_pages": 0, "sampled_pages_with_text": 0,
+           "sampled_text_chars": 0, "detail_markers": 0,
+           "first_page_text_sample": ""}
+    with pdfplumber.open(path) as pdf:
+        n = len(pdf.pages)
+        out["pages"] = n
+        if n <= 60:
+            idx = list(range(n))
+        else:
+            step = n / 60.0
+            idx = sorted({int(i * step) for i in range(60)})
+        for i in idx:
+            page = pdf.pages[i]
+            t = page.extract_text() or ""
+            out["sampled_pages"] += 1
+            out["sampled_text_chars"] += len(t)
+            if len(t.strip()) >= 20:
+                out["sampled_pages_with_text"] += 1
+            out["detail_markers"] += t.count("事項別明細書")
+            if i == 0:
+                out["first_page_text_sample"] = t[:200]
+            page.close()
+    sp = out["sampled_pages"] or 1
+    out["text_layer"] = bool(out["pages"] and out["sampled_pages_with_text"] >= sp * 0.5
+                             and out["sampled_text_chars"] >= sp * 20)
+    return out
+
+
+def main():
+    reg = json.load(open(REGISTRY, encoding="utf-8"))
+    log = {"requests": []}
+    if os.path.exists(LOG_PATH):
+        log = json.load(open(LOG_PATH, encoding="utf-8"))
+    results = []
+    for tgt in reg["targets"]:
+        slug = tgt["slug"]
+        for doc in tgt.get("documents", []):
+            url = doc["url"]
+            if doc.get("local_file"):
+                local = os.path.join(BASE, doc["local_file"])
+                status = "existing"
+            else:
+                fname = os.path.basename(urlparse(url).path) or "document.bin"
+                ddir = os.path.join(BASE, "sources_layer2", slug)
+                os.makedirs(ddir, exist_ok=True)
+                local = os.path.join(ddir, fname)
+                rel = os.path.relpath(local, BASE)
+                doc["local_file"] = rel
+                if os.path.exists(local) and os.path.getsize(local) > 0:
+                    status = "existing"
+                else:
+                    try:
+                        r, attempts = paced_get(url)
+                        tmp = local + ".part"
+                        with open(tmp, "wb") as f:
+                            f.write(r.content)
+                        os.replace(tmp, local)
+                        status = "downloaded"
+                        log["requests"].append({"url": url, "file": rel, "status": 200,
+                                                "attempts": attempts + 1, "bytes": len(r.content)})
+                    except Exception as e:  # recorded, never hidden
+                        status = f"failed: {e}"
+                        log["requests"].append({"url": url, "file": rel, "error": str(e)})
+                        results.append({"slug": slug, "municipality": tgt["municipality"],
+                                        "url": url, "status": status})
+                        continue
+            rec = {"slug": slug, "municipality": tgt["municipality"], "url": url,
+                   "status": status, "file": doc["local_file"],
+                   "bytes": os.path.getsize(local)}
+            with open(local, "rb") as f:
+                rec["sha256"] = hashlib.sha256(f.read()).hexdigest()
+            doc["sha256"] = rec["sha256"]
+            doc["bytes"] = rec["bytes"]
+            if local.lower().endswith(".pdf"):
+                try:
+                    rec["probe"] = probe_pdf(local)
+                    doc["probe"] = rec["probe"]
+                except Exception as e:
+                    rec["probe_error"] = str(e)
+            results.append(rec)
+            print(slug, status, rec["bytes"], rec.get("probe", {}).get("pages"),
+                  rec.get("probe", {}).get("text_layer"), flush=True)
+            # incremental save: progress must survive a crash/OOM
+            json.dump(log, open(LOG_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            json.dump(results, open(os.path.join(WORK, "fetch_results.json"), "w", encoding="utf-8"),
+                      ensure_ascii=False, indent=1)
+            json.dump(reg, open(REGISTRY, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+    json.dump(log, open(LOG_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(results, open(os.path.join(WORK, "fetch_results.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    json.dump(reg, open(REGISTRY, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+
+
+if __name__ == "__main__":
+    main()
