@@ -1,0 +1,295 @@
+{
+ "summary": {
+  "date": "2026-12-06",
+  "route": "総務省 市町村決算カード 県別ブック (card-21..card-25) を照合層として使用。既存 data/ は読み取りのみ、一切上書きしていない。",
+  "classification_rule": "金額・人口（千円・人、整数公表）は差があれば実差異。小数1位公表の比率・面積は |差|<=0.05 を丸め差 (rounding_only) とし実差異に数えない。財政力指数（小数2位）は |差|<=0.005 を丸め差。片側 null（カード「−」等）と数値の食い違いは実差異 (value_vs_blank)。世帯数は決算カードに無いため照合対象外。",
+  "books_total": 240,
+  "books_failed": [],
+  "books_compared": 240,
+  "sheets_parsed": 8705,
+  "existing_records_total": 8705,
+  "matched_records": 8705,
+  "coverage_pct": 100.0,
+  "exact_match_records": 8694,
+  "rounding_only_records": 4,
+  "deviation_records": 7,
+  "exact_match_pct_of_matched": 99.87,
+  "per_field_diff_records": {
+   "financial_capability_index": 3,
+   "future_burden_ratio": 4,
+   "resident_population_reiwa_year": 2,
+   "revenue_total_check_thousand_yen": 4,
+   "real_debt_service_ratio": 5,
+   "total_area_km2": 2,
+   "real_balance_thousand_yen": 1,
+   "standard_fiscal_scale_thousand_yen": 1
+  },
+  "unmatched_card_sheets": [],
+  "unmatched_existing_records": [],
+  "declared_year_mismatches": []
+ },
+ "deviations": [
+  {
+   "prefecture": "兵庫県",
+   "fiscal_year": 2021,
+   "area": "朝来市",
+   "municipality_code": "282251",
+   "book": "FY2021_hyogo_card1.xlsx",
+   "sheet": "26朝来市",
+   "book_url": "https://www.soumu.go.jp/main_content/000873418.xlsx",
+   "diffs": [
+    {
+     "field": "resident_population_reiwa_year",
+     "card_value": 2022,
+     "record_value": null,
+     "kind": "value_vs_blank"
+    },
+    {
+     "field": "revenue_total_check_thousand_yen",
+     "card_value": 22607618,
+     "record_value": null,
+     "kind": "value_vs_blank"
+    }
+   ],
+   "rounding_diffs": []
+  },
+  {
+   "prefecture": "長野県",
+   "fiscal_year": 2022,
+   "area": "辰野町",
+   "municipality_code": "203823",
+   "book": "FY2022_nagano_card1.xlsx",
+   "sheet": "35辰野町",
+   "book_url": "https://www.soumu.go.jp/main_content/000937077.xlsx",
+   "diffs": [
+    {
+     "field": "real_debt_service_ratio",
+     "card_value": 6.8,
+     "record_value": 7.4,
+     "kind": "value_mismatch"
+    },
+    {
+     "field": "future_burden_ratio",
+     "card_value": null,
+     "record_value": 4.1,
+     "kind": "value_vs_blank"
+    }
+   ],
+   "rounding_diffs": []
+  },
+  {
+   "prefecture": "千葉県",
+   "fiscal_year": 2023,
+   "area": "鴨川市",
+   "municipality_code": "122238",
+   "book": "FY2023_chiba_card1.xlsx",
+   "sheet": "22鴨川市",
+   "book_url": "https://www.soumu.go.jp/main_content/000998944.xlsx",
+   "diffs": [
+    {
+     "field": "real_debt_service_ratio",
+     "card_value": 9.8,
+     "record_value": 9.9,
+     "kind": "value_mismatch"
+    }
+   ],
+   "rounding_diffs": []
+  },
+  {
+   "prefecture": "熊本県",
+   "fiscal_year": 2023,
+   "area": "水上村",
+   "municipality_code": "435074",
+   "book": "FY2023_kumamoto_card1.xlsx",
+   "sheet": "40水上村",
+   "book_url": "https://www.soumu.go.jp/main_content/000999006.xlsx",
+   "diffs": [
+    {
+     "field": "real_debt_service_ratio",
+     "card_value": 12.1,
+     "record_value": 11.7,
+     "kind": "value_mismatch"
+    }
+   ],
+   "rounding_diffs": []
+  },
+  {
+   "prefecture": "沖縄県",
+   "fiscal_year": 2023,
+   "area": "名護市",
+   "municipality_code": "472093",
+   "book": "FY2023_okinawa_card1.xlsx",
+   "sheet": "6名護市",
+   "book_url": "https://www.soumu.go.jp/main_content/000999014.xlsx",
+   "diffs": [
+    {
+     "field": "total_area_km2",
+     "card_value": 210.8,
+     "record_value": 210.94,
+     "kind": "value_mismatch"
+    },
+    {
+     "field": "revenue_total_check_thousand_yen",
+     "card_value": 52016777,
+     "record_value": null,
+     "kind": "value_vs_blank"
+    }
+   ],
+   "rounding_diffs": []
+  },
+  {
+   "prefecture": "北海道",
+   "fiscal_year": 2024,
+   "area": "猿払村",
+   "municipality_code": "015113",
+   "book": "FY2024_hokkaido_card2.xlsx",
+   "sheet": "114猿払村",
+   "book_url": "https://www.soumu.go.jp/main_content/001063947.xlsx",
+   "diffs": [
+    {
+     "field": "resident_population_reiwa_year",
+     "card_value": 2025,
+     "record_value": null,
+     "kind": "value_vs_blank"
+    },
+    {
+     "field": "revenue_total_check_thousand_yen",
+     "card_value": 6266066,
+     "record_value": null,
+     "kind": "value_vs_blank"
+    }
+   ],
+   "rounding_diffs": []
+  },
+  {
+   "prefecture": "福岡県",
+   "fiscal_year": 2024,
+   "area": "糸島市",
+   "municipality_code": "402303",
+   "book": "FY2024_fukuoka_card1.xlsx",
+   "sheet": "29糸島市",
+   "book_url": "https://www.soumu.go.jp/main_content/001064025.xlsx",
+   "diffs": [
+    {
+     "field": "real_balance_thousand_yen",
+     "card_value": 1261789,
+     "record_value": null,
+     "kind": "value_vs_blank"
+    },
+    {
+     "field": "standard_fiscal_scale_thousand_yen",
+     "card_value": 22772771,
+     "record_value": null,
+     "kind": "value_vs_blank"
+    },
+    {
+     "field": "financial_capability_index",
+     "card_value": 0.57,
+     "record_value": null,
+     "kind": "value_vs_blank"
+    },
+    {
+     "field": "total_area_km2",
+     "card_value": 215.69,
+     "record_value": null,
+     "kind": "value_vs_blank"
+    },
+    {
+     "field": "revenue_total_check_thousand_yen",
+     "card_value": 48585544,
+     "record_value": null,
+     "kind": "value_vs_blank"
+    }
+   ],
+   "rounding_diffs": []
+  }
+ ],
+ "rounding_only_records": [
+  {
+   "prefecture": "京都府",
+   "fiscal_year": 2020,
+   "area": "京丹波町",
+   "municipality_code": "264075",
+   "book": "FY2020_kyoto_card1.xlsx",
+   "sheet": "25京丹波町",
+   "book_url": "https://www.soumu.go.jp/main_content/000804158.xlsx",
+   "rounding_diffs": [
+    {
+     "field": "financial_capability_index",
+     "card_value": 0.28,
+     "record_value": 0.27999999999999997,
+     "kind": "rounding_only"
+    },
+    {
+     "field": "future_burden_ratio",
+     "card_value": 109.7,
+     "record_value": 109.69999999999999,
+     "kind": "rounding_only"
+    }
+   ]
+  },
+  {
+   "prefecture": "鳥取県",
+   "fiscal_year": 2022,
+   "area": "琴浦町",
+   "municipality_code": "313718",
+   "book": "FY2022_tottori_card1.xlsx",
+   "sheet": "12琴浦町",
+   "book_url": "https://www.soumu.go.jp/main_content/000937119.xlsx",
+   "rounding_diffs": [
+    {
+     "field": "real_debt_service_ratio",
+     "card_value": 12.9,
+     "record_value": 12.899999999999999,
+     "kind": "rounding_only"
+    }
+   ]
+  },
+  {
+   "prefecture": "宮城県",
+   "fiscal_year": 2024,
+   "area": "村田町",
+   "municipality_code": "043222",
+   "book": "FY2024_miyagi_card1.xlsx",
+   "sheet": "19村田町",
+   "book_url": "https://www.soumu.go.jp/main_content/001063953.xlsx",
+   "rounding_diffs": [
+    {
+     "field": "real_debt_service_ratio",
+     "card_value": 11.4,
+     "record_value": 11.399999999999999,
+     "kind": "rounding_only"
+    },
+    {
+     "field": "future_burden_ratio",
+     "card_value": 40.1,
+     "record_value": 40.099999999999994,
+     "kind": "rounding_only"
+    }
+   ]
+  },
+  {
+   "prefecture": "秋田県",
+   "fiscal_year": 2024,
+   "area": "北秋田市",
+   "municipality_code": "052132",
+   "book": "FY2024_akita_card1.xlsx",
+   "sheet": "12北秋田市",
+   "book_url": "https://www.soumu.go.jp/main_content/001063955.xlsx",
+   "rounding_diffs": [
+    {
+     "field": "financial_capability_index",
+     "card_value": 0.27,
+     "record_value": 0.2699999999999999,
+     "kind": "rounding_only"
+    },
+    {
+     "field": "future_burden_ratio",
+     "card_value": 3.4,
+     "record_value": 3.3999999999999995,
+     "kind": "rounding_only"
+    }
+   ]
+  }
+ ]
+}

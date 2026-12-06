@@ -1,0 +1,1674 @@
+{
+ "project": "japan-municipal-settlement-harvest",
+ "phase": "phase1: source inventory + pilot extraction",
+ "author": "Melnus",
+ "base_format": "MIC unified format 財政状況資料集 (municipal settlement, ex-決算カード系)",
+ "central_index": {
+  "url": "https://www.soumu.go.jp/iken/zaisei/jyoukyou_shiryou/r06/index.html",
+  "fiscal_year": 2024,
+  "note": "MIC compiles per-year index pages linking to all 47 prefecture pages for municipal collections, hosts designated-city Excel files directly, and hosts per-prefecture overview ZIPs. The overview ZIPs contain 1-page graphical dashboard PDFs only (verified on Toyama): Japanese labels are not text-extractable and the 性質別/目的別 tables are absent, so they are NOT a usable supply source for this pipeline."
+ },
+ "pilots": [
+  {
+   "prefecture": "宮城県",
+   "route": "per-municipality Excel on prefecture page (multi-year page; FY2024 files identified by '2024' in filename)",
+   "records": 35,
+   "expected_municipalities": 35,
+   "supplement": "仙台市 (designated city) taken from MIC-hosted Excel",
+   "output": "data/FY2024-settlement_miyagi.json"
+  },
+  {
+   "prefecture": "千葉県",
+   "route": "combined PDF (4-5 municipalities per file, 11 files) on prefecture page, text-layer extraction",
+   "records": 54,
+   "expected_municipalities": 54,
+   "supplement": "千葉市 (designated city) taken from MIC-hosted Excel",
+   "output": "data/FY2024-settlement_chiba.json"
+  },
+  {
+   "prefecture": "佐賀県",
+   "route": "per-municipality PDF on prefecture page (PDF and Excel published side by side)",
+   "records": 20,
+   "expected_municipalities": 20,
+   "output": "data/FY2024-settlement_saga.json"
+  }
+ ],
+ "validation": {
+  "record_counts_match_municipality_counts": "3/3 pilots",
+  "arithmetic_cross_checks": "For all 109 pilot records: sum of purpose-category expenditure == total expenditure, and sum of nature-category expenditure == total expenditure (100%). For Excel-route records, revenue total in (1)普通会計の状況 == total revenue in 総括表 (36/36).",
+  "cross_route_spot_checks": [
+   "柏市 (Chiba): PDF route vs Excel route compared on all extracted fields (summary, nature, purpose) - zero differences. Values include total revenue 174,600,198 thousand yen, total expenditure 167,261,012, personnel 27,379,974, welfare (purpose) 80,636,572.",
+   "佐賀市 (Saga): PDF route vs the Excel version published on the same page - all compared fields identical (total revenue 118,508,922, total expenditure 116,748,526, financial capability index 0.63, current account ratio 93.4).",
+   "石巻市 (Miyagi, Excel route): total revenue 84,507,393, total expenditure 82,286,870, personnel 11,917,088, welfare (purpose) 27,506,207, resident population 132,447 - internally consistent (revenue check and both category sums match totals)."
+  ]
+ },
+ "known_gaps_and_blockers": [
+  "岐阜県: the FY2024 page lists 42 per-municipality Excel files, but attachment downloads returned an HTTP 301 redirect loop (self-referencing Location) from this environment, so no file could be fetched. Recorded, not worked around silently.",
+  "MIC overview ZIPs are dashboard-only PDFs (see central_index note).",
+  "The Excel template does not contain the municipality code; codes are null in Miyagi/Saga records. Chiba codes were joined from the existing Chiba overview pack; MIC per-municipality PDF filenames (in ZIPs) do carry codes, and a national code master join is planned for the full run.",
+  "岩手県・東京都・山梨県・長野県・三重県・鳥取県・岡山県・沖縄県・北海道: the MIC-linked page is an index page with no direct file links; one more hop of investigation is needed per prefecture.",
+  "石川県: year mentions detected on the MIC-linked page were only Reiwa 2-4; FY2024 form needs visual confirmation (possible detection miss).",
+  "京都府・大分県・鹿児島県・徳島県: fiscal materials are mixed with other documents on one page (144 PDFs in Kyoto; 1,124 files in Oita); separating the municipal collection needs per-prefecture filtering rules.",
+  "将来負担比率 is null where the source prints '-' (ratio not calculated because chargeable resources exceed future burden); this is source-faithful, not missing data.",
+  "実質収支 in the PDF route initially collided with 実質収支比率; fixed and re-verified against the Excel route."
+ ],
+ "files": {
+  "source_map": [
+   "source_map.json",
+   "source_map.md"
+  ],
+  "parsers": [
+   "src/parse_xlsx.py",
+   "src/parse_pdf.py",
+   "src/inventory_crawl.py"
+  ],
+  "data": [
+   "data/FY2024-settlement_miyagi.json",
+   "data/FY2024-settlement_chiba.json",
+   "data/FY2024-settlement_saga.json"
+  ],
+  "raw": "raw/ (downloaded source files per prefecture)"
+ },
+ "full_run_round1": {
+  "scope": "財政状況資料集 layer, all 47 prefectures, FY2020-FY2024, mechanical first pass; failures registered in exceptions.json for round 2, no manual per-municipality fixes",
+  "method": "MIC per-year index (r02-r06) -> prefecture pages (1-hop follow for index-type pages) -> download -> parse (unified template parsers) -> fiscal year assigned from the year declared inside each file -> validation (purpose sum / nature sum / revenue total / required fields / record count vs source_map)",
+  "files_downloaded_ok": 7799,
+  "files_download_failed": 170,
+  "download_error_kinds": {
+   "HTTP 404": 1,
+   "deadline_exceeded": 1,
+   "HTTP 403": 39,
+   "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='www.pref.ishikawa.lg.jp', port=443): Max retries exceeded with url: /sichousien/documents/r3tousyo.pdf (Caused by ProxyError('Unable to connect to p": 1,
+   "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='web.pref.hyogo.lg.jp', port=443): Read timed out. (read timeout=10)\"))": 4,
+   "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.pref.nara.lg.jp', port=443): Read timed out. (read timeout=10)\"))": 39,
+   "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.pref.wakayama.lg.jp', port=443): Read timed out. (read timeout=10)\"))": 28,
+   "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.pref.okayama.jp', port=443): Read timed out. (read timeout=10)\"))": 18,
+   "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.pref.yamaguchi.lg.jp', port=443): Read timed out. (read timeout=10)\"))": 19,
+   "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.pref.ehime.jp', port=443): Read timed out. (read timeout=10)\"))": 19,
+   "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='www.pref.kochi.lg.jp', port=443): Read timed out. (read timeout=10)\"))": 1
+  },
+  "files_parsed_ok": 7342,
+  "files_parse_failed": 457,
+  "per_year": {
+   "2020": {
+    "records": 1005,
+    "expected": 1741,
+    "all_checks_ok": 1004,
+    "pass_rate_pct": 99.9
+   },
+   "2021": {
+    "records": 905,
+    "expected": 1741,
+    "all_checks_ok": 905,
+    "pass_rate_pct": 100.0
+   },
+   "2022": {
+    "records": 1307,
+    "expected": 1741,
+    "all_checks_ok": 1306,
+    "pass_rate_pct": 99.92
+   },
+   "2023": {
+    "records": 1213,
+    "expected": 1741,
+    "all_checks_ok": 1211,
+    "pass_rate_pct": 99.84
+   },
+   "2024": {
+    "records": 1246,
+    "expected": 1741,
+    "all_checks_ok": 1244,
+    "pass_rate_pct": 99.84
+   }
+  },
+  "exceptions_by_category": {
+   "様式差異": 105,
+   "検算不一致": 6,
+   "取得不可": 11,
+   "件数不足": 83,
+   "インデックス下層未確定": 5
+  },
+  "mixed_page_files_skipped_by_keyword_filter": {
+   "岩手県": 173,
+   "宮城県": 34,
+   "山梨県": 414,
+   "長野県": 1690,
+   "岐阜県": 1359,
+   "京都府": 59,
+   "徳島県": 275,
+   "香川県": 1,
+   "大分県": 1026,
+   "宮崎県": 304,
+   "沖縄県": 452,
+   "青森県": 40,
+   "神奈川県": 495,
+   "新潟県": 270,
+   "石川県": 13,
+   "和歌山県": 21,
+   "鳥取県": 38,
+   "島根県": 1
+  },
+  "roster_counts_from_mic_overview_zips": {
+   "2020": {
+    "北海道": 178,
+    "青森県": 40,
+    "岩手県": 33,
+    "宮城県": 34,
+    "秋田県": 25,
+    "山形県": 35,
+    "福島県": 59,
+    "茨城県": 44,
+    "栃木県": 25,
+    "群馬県": 35,
+    "埼玉県": 62,
+    "千葉県": 53,
+    "東京都": 62,
+    "神奈川県": 30,
+    "新潟県": 29,
+    "富山県": 15,
+    "石川県": 19,
+    "福井県": 17,
+    "山梨県": 27,
+    "長野県": 77,
+    "岐阜県": 42,
+    "静岡県": 33,
+    "愛知県": 53,
+    "三重県": 29,
+    "滋賀県": 19,
+    "京都府": 25,
+    "大阪府": 41,
+    "兵庫県": 40,
+    "奈良県": 39,
+    "和歌山県": 30,
+    "鳥取県": 19,
+    "島根県": 19,
+    "岡山県": 26,
+    "広島県": 22,
+    "山口県": 19,
+    "徳島県": 24,
+    "香川県": 17,
+    "愛媛県": 20,
+    "高知県": 34,
+    "福岡県": 58,
+    "佐賀県": 20,
+    "長崎県": 21,
+    "熊本県": 44,
+    "大分県": 18,
+    "宮崎県": 26,
+    "鹿児島県": 43,
+    "沖縄県": 41
+   },
+   "2021": {
+    "北海道": 178,
+    "青森県": 40,
+    "岩手県": 33,
+    "宮城県": 34,
+    "秋田県": 25,
+    "山形県": 35,
+    "福島県": 59,
+    "茨城県": 44,
+    "栃木県": 25,
+    "群馬県": 35,
+    "埼玉県": 62,
+    "千葉県": 53,
+    "東京都": 62,
+    "神奈川県": 30,
+    "新潟県": 29,
+    "富山県": 15,
+    "石川県": 19,
+    "福井県": 17,
+    "山梨県": 27,
+    "長野県": 77,
+    "岐阜県": 42,
+    "静岡県": 33,
+    "愛知県": 53,
+    "三重県": 29,
+    "滋賀県": 19,
+    "京都府": 25,
+    "大阪府": 41,
+    "兵庫県": 40,
+    "奈良県": 39,
+    "和歌山県": 30,
+    "鳥取県": 19,
+    "島根県": 19,
+    "岡山県": 26,
+    "広島県": 22,
+    "山口県": 19,
+    "徳島県": 24,
+    "香川県": 17,
+    "愛媛県": 20,
+    "高知県": 34,
+    "福岡県": 58,
+    "佐賀県": 20,
+    "長崎県": 21,
+    "熊本県": 44,
+    "大分県": 18,
+    "宮崎県": 26,
+    "鹿児島県": 43,
+    "沖縄県": 41
+   },
+   "2022": {
+    "北海道": 178,
+    "青森県": 40,
+    "岩手県": 33,
+    "宮城県": 34,
+    "秋田県": 25,
+    "山形県": 35,
+    "福島県": 59,
+    "茨城県": 44,
+    "栃木県": 25,
+    "群馬県": 35,
+    "埼玉県": 62,
+    "千葉県": 53,
+    "東京都": 62,
+    "神奈川県": 30,
+    "新潟県": 29,
+    "富山県": 15,
+    "石川県": 19,
+    "福井県": 17,
+    "山梨県": 27,
+    "長野県": 77,
+    "岐阜県": 42,
+    "静岡県": 33,
+    "愛知県": 53,
+    "三重県": 29,
+    "滋賀県": 19,
+    "京都府": 25,
+    "大阪府": 41,
+    "兵庫県": 40,
+    "奈良県": 39,
+    "和歌山県": 30,
+    "鳥取県": 19,
+    "島根県": 19,
+    "岡山県": 26,
+    "広島県": 22,
+    "山口県": 19,
+    "徳島県": 24,
+    "香川県": 17,
+    "愛媛県": 20,
+    "高知県": 34,
+    "福岡県": 58,
+    "佐賀県": 20,
+    "長崎県": 21,
+    "熊本県": 44,
+    "大分県": 18,
+    "宮崎県": 26,
+    "鹿児島県": 43,
+    "沖縄県": 41
+   },
+   "2023": {
+    "北海道": 178,
+    "青森県": 40,
+    "岩手県": 33,
+    "宮城県": 34,
+    "秋田県": 25,
+    "山形県": 35,
+    "福島県": 59,
+    "茨城県": 44,
+    "栃木県": 25,
+    "群馬県": 35,
+    "埼玉県": 62,
+    "千葉県": 53,
+    "東京都": 62,
+    "神奈川県": 30,
+    "新潟県": 29,
+    "富山県": 15,
+    "石川県": 19,
+    "福井県": 17,
+    "山梨県": 27,
+    "長野県": 77,
+    "岐阜県": 42,
+    "静岡県": 33,
+    "愛知県": 53,
+    "三重県": 29,
+    "滋賀県": 19,
+    "京都府": 25,
+    "大阪府": 41,
+    "兵庫県": 40,
+    "奈良県": 39,
+    "和歌山県": 30,
+    "鳥取県": 19,
+    "島根県": 19,
+    "岡山県": 26,
+    "広島県": 22,
+    "山口県": 19,
+    "徳島県": 24,
+    "香川県": 17,
+    "愛媛県": 20,
+    "高知県": 34,
+    "福岡県": 58,
+    "佐賀県": 20,
+    "長崎県": 21,
+    "熊本県": 44,
+    "大分県": 18,
+    "宮崎県": 26,
+    "鹿児島県": 43,
+    "沖縄県": 41
+   },
+   "2024": {
+    "北海道": 178,
+    "青森県": 40,
+    "岩手県": 33,
+    "宮城県": 34,
+    "秋田県": 25,
+    "山形県": 35,
+    "福島県": 59,
+    "茨城県": 44,
+    "栃木県": 25,
+    "群馬県": 35,
+    "埼玉県": 62,
+    "千葉県": 53,
+    "東京都": 62,
+    "神奈川県": 30,
+    "新潟県": 29,
+    "富山県": 15,
+    "石川県": 19,
+    "福井県": 17,
+    "山梨県": 27,
+    "長野県": 77,
+    "岐阜県": 42,
+    "静岡県": 33,
+    "愛知県": 53,
+    "三重県": 29,
+    "滋賀県": 19,
+    "京都府": 25,
+    "大阪府": 41,
+    "兵庫県": 40,
+    "奈良県": 39,
+    "和歌山県": 30,
+    "鳥取県": 19,
+    "島根県": 19,
+    "岡山県": 26,
+    "広島県": 22,
+    "山口県": 19,
+    "徳島県": 24,
+    "香川県": 17,
+    "愛媛県": 20,
+    "高知県": 34,
+    "福岡県": 58,
+    "佐賀県": 20,
+    "長崎県": 21,
+    "熊本県": 44,
+    "大分県": 18,
+    "宮崎県": 26,
+    "鹿児島県": 43,
+    "沖縄県": 41
+   }
+  },
+  "roster_note": "MIC overview ZIPs exclude designated cities by design; designated-city records come from MIC-hosted Excel files. Roster is used for municipality-code join and for naming missing municipalities.",
+  "known_blockers_carried_over": [
+   "岐阜県: attachment downloads redirect-loop (HTTP 301 self-reference) from this environment; registered as 取得不可 if it recurs in the run",
+   "徳島県: all candidate files on the multi-year page were dropped by the mixed-page keyword filter (filenames/link texts carry no year or fiscal keywords); needs a per-prefecture rule in round 2",
+   "鳥取県・岡山県: no file links found even after 1-hop follow; registered as インデックス下層未確定",
+   "長野県: candidate list capped at 600 files after keyword filtering (archive page spans many years)"
+  ]
+ },
+ "full_run_round2": {
+  "date": "2026-12-06",
+  "scope": "Round-2 exception processing: link-confirmed top-6 gaps (Tokyo 310, Aichi 212, Tokushima 120, Fukushima 118), candidates (Hokkaido HARP subprefecture ZIPs 14x5, Yamanashi settlement-card workbooks 27x5), then residual mechanical routes for other prefectures (link search link_map_residual.json, download retry, sheet-name variant reparse, xlrd, externalReference repair, Chiba FY2020 original URLs, Toyama FY2023 via Wayback snapshot). No hand-corrected values; unreadable fields stay null.",
+  "rate_rule": "per-host request starts >=1.1s apart, one concurrent connection per host, max 2 retries (full_run.fetch gate)",
+  "records_before": 5676,
+  "records_after": 8674,
+  "expected_total": 8705,
+  "coverage_pct": 99.64,
+  "all_checks_ok": 8660,
+  "new_records_by_prefecture_year": {
+   "北海道": {
+    "2020": 177,
+    "2021": 178,
+    "2022": 177,
+    "2023": 177,
+    "2024": 172
+   },
+   "青森県": {
+    "2021": 4
+   },
+   "岩手県": {
+    "2021": 33,
+    "2023": 33
+   },
+   "宮城県": {
+    "2021": 12
+   },
+   "福島県": {
+    "2020": 59,
+    "2021": 59
+   },
+   "栃木県": {
+    "2021": 25
+   },
+   "群馬県": {
+    "2020": 1,
+    "2021": 2,
+    "2022": 1
+   },
+   "埼玉県": {
+    "2021": 9,
+    "2024": 1
+   },
+   "千葉県": {
+    "2020": 53
+   },
+   "東京都": {
+    "2020": 62,
+    "2021": 62,
+    "2022": 62,
+    "2023": 62,
+    "2024": 61
+   },
+   "神奈川県": {
+    "2020": 30,
+    "2021": 30
+   },
+   "新潟県": {
+    "2020": 29,
+    "2021": 29
+   },
+   "富山県": {
+    "2021": 3,
+    "2023": 15
+   },
+   "石川県": {
+    "2020": 18,
+    "2021": 19
+   },
+   "山梨県": {
+    "2020": 27,
+    "2021": 27,
+    "2022": 27,
+    "2023": 27,
+    "2024": 27
+   },
+   "長野県": {
+    "2021": 1,
+    "2023": 1
+   },
+   "岐阜県": {
+    "2024": 42
+   },
+   "静岡県": {
+    "2020": 33,
+    "2021": 2
+   },
+   "愛知県": {
+    "2020": 53,
+    "2021": 53,
+    "2022": 53,
+    "2023": 53
+   },
+   "滋賀県": {
+    "2020": 19
+   },
+   "京都府": {
+    "2020": 25,
+    "2021": 25,
+    "2023": 25,
+    "2024": 25
+   },
+   "大阪府": {
+    "2021": 2,
+    "2024": 1
+   },
+   "兵庫県": {
+    "2021": 4
+   },
+   "奈良県": {
+    "2021": 39,
+    "2023": 35
+   },
+   "和歌山県": {
+    "2020": 30,
+    "2021": 30,
+    "2024": 1
+   },
+   "鳥取県": {
+    "2020": 19,
+    "2021": 19,
+    "2024": 18
+   },
+   "岡山県": {
+    "2020": 2,
+    "2021": 17,
+    "2022": 26,
+    "2023": 26,
+    "2024": 26
+   },
+   "広島県": {
+    "2021": 1
+   },
+   "山口県": {
+    "2021": 19,
+    "2022": 19
+   },
+   "徳島県": {
+    "2020": 24,
+    "2021": 24,
+    "2022": 24,
+    "2023": 23,
+    "2024": 24
+   },
+   "香川県": {
+    "2021": 3
+   },
+   "愛媛県": {
+    "2021": 18
+   },
+   "高知県": {
+    "2020": 34,
+    "2021": 34,
+    "2023": 1
+   },
+   "福岡県": {
+    "2021": 1
+   },
+   "長崎県": {
+    "2020": 21,
+    "2021": 21,
+    "2022": 21,
+    "2023": 21
+   },
+   "熊本県": {
+    "2021": 2
+   },
+   "大分県": {
+    "2020": 18,
+    "2021": 18,
+    "2022": 18,
+    "2023": 18,
+    "2024": 18
+   },
+   "宮崎県": {
+    "2024": 26
+   },
+   "鹿児島県": {
+    "2021": 3,
+    "2024": 43
+   },
+   "沖縄県": {
+    "2021": 4,
+    "2023": 2
+   }
+  },
+  "exceptions_remaining": 125,
+  "exceptions_by_category": {
+   "様式差異": 83,
+   "検算不一致": 14,
+   "取得不可": 5,
+   "件数不足": 23
+  },
+  "notes": [
+   "Yamanashi records are 決算カード format, explicitly marked source_format in each record; households null (not on card).",
+   "Hokkaido: 70 subprefecture ZIPs contained per-municipality unified-template XLSX; 5 全道事務組合 files excluded as non-municipality; Sapporo not duplicated (5 records total).",
+   "Chiba FY2020: WARP archive URLs returned HTTP 403; original prefecture file URLs were alive and used instead.",
+   "Toyama FY2023: prefecture page and file URLs are 404; recovered from Wayback Machine snapshot 20250718110905 (archived file copies).",
+   "Gifu FY2024 attachment redirect loop from round 1 did not recur; all 42 files fetched.",
+   "Remaining 31-record gap: source files that are partial (analysis sheets only, no 総括表/普通会計の状況), one Tokyo FY2024 file HTTP 404, one Ishikawa FY2020 proxy failure, and similar; see exceptions.json/md."
+  ],
+  "files": [
+   "link_map.json",
+   "link_map.md",
+   "link_map_residual.json",
+   "link_map_residual.md",
+   "src/round2.py",
+   "src/round2_residual.py",
+   "src/round2_residual_links.py",
+   "src/round2_chiba2020.py",
+   "src/round2_toyama2023.py",
+   "round2.log",
+   "round2_residual.log"
+  ]
+ },
+ "full_run_round3": {
+  "date": "2026-12-06",
+  "scope": "A-judgment 16 missing records (alternative xlsx x12, original-link retry x2, cache reparse x2), B-judgment 4 attempts (PDF route x2, .xlsb x1, WAF retry x1), validation dictionary additions + cache reparse of the 12 affected source files. C-judgment 11 untouched.",
+  "rate_rule": "per-host: 1 concurrent connection, >=1.1s between request starts, retries <=2",
+  "schema_change": {
+   "new_keys": {
+    "expenditure_by_nature.unemployment_measures_thousand_yen": "失業対策事業費",
+    "expenditure_by_nature.prior_year_carryover_charge_thousand_yen": "前年度繰上充用金",
+    "expenditure_by_purpose.prior_year_carryover_charge_thousand_yen": "前年度繰上充用金"
+   },
+   "backfill": "new keys backfilled as null into 9744 existing parsed records; values only where the source file carries the row",
+   "parser_changes": [
+    "parse_xlsx.py / parse_pdf.py / round2.py: dictionary additions above",
+    "parse_xlsx.py pick_sheet: allow 差替 suffix variant (普通会計の状況 差替)",
+    "full_run.py finalize: .xlsb counted as excel_template; index/exceptions headers updated to round3"
+   ]
+  },
+  "records_before": 8674,
+  "records_after": 8693,
+  "expected_total": 8705,
+  "coverage_pct": 99.86,
+  "all_checks_ok": 8691,
+  "target_results": [
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "北海道",
+    "municipality": "天塩町",
+    "fiscal_year": 2020,
+    "url": "https://www.teshiotown.hokkaido.jp/wp-content/uploads/2012/10/862b25f76c9e1b021c0ddef279aa0ea2.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 北海道/天塩町/FY2020",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "original-link-retry",
+    "prefecture": "石川県",
+    "municipality": "羽咋市",
+    "fiscal_year": 2020,
+    "url": "https://www.pref.ishikawa.lg.jp/sichousien/hikakubunseki/documents/172073_hakui_2020_02.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 石川県/羽咋市/FY2020",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "兵庫県",
+    "municipality": "三田市",
+    "fiscal_year": 2021,
+    "url": "https://www.city.sanda.lg.jp/material/files/group/10/2021_zaiseijokyoshiryosyu.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 兵庫県/三田市/FY2021",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "B",
+    "subtype": "pdf-route",
+    "prefecture": "兵庫県",
+    "municipality": "朝来市",
+    "fiscal_year": 2021,
+    "url": "https://www.city.asago.hyogo.jp/uploaded/attachment/9481.pdf",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 兵庫県/朝来市/FY2021",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": null,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "cache-reparse",
+    "prefecture": "愛媛県",
+    "municipality": "砥部町",
+    "fiscal_year": 2021,
+    "url": "https://www.pref.ehime.jp/uploaded/attachment/78917.xlsx",
+    "fetch": "cached",
+    "outcome": "integrated",
+    "detail": "verified 愛媛県/砥部町/FY2021",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "北海道",
+    "municipality": "倶知安町",
+    "fiscal_year": 2022,
+    "url": "https://www.town.kutchan.hokkaido.jp/file/contents/646/9518/zaiseizyoukyou2_2022.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 北海道/倶知安町/FY2022",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "B",
+    "subtype": "format-check",
+    "prefecture": "埼玉県",
+    "municipality": "小鹿野町",
+    "fiscal_year": 2022,
+    "url": "https://www.pref.saitama.lg.jp/documents/251716/113654_ogano_2022_2.xlsb",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 埼玉県/小鹿野町/FY2022",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "兵庫県",
+    "municipality": "洲本市",
+    "fiscal_year": 2022,
+    "url": "https://www.city.sumoto.lg.jp/uploaded/attachment/17401.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 兵庫県/洲本市/FY2022",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "北海道",
+    "municipality": "小平町",
+    "fiscal_year": 2023,
+    "url": "https://www.town.obira.hokkaido.jp/hotnews/files/00003900/00003904/20250326210921.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 北海道/小平町/FY2023",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "original-link-retry",
+    "prefecture": "長野県",
+    "municipality": "泰阜村",
+    "fiscal_year": 2023,
+    "url": "https://www.pref.nagano.lg.jp/shichoson/kensei/shichoson/zaise/shiryo/documents/49yasuokamura.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 長野県/泰阜村/FY2023",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "徳島県",
+    "municipality": "上勝町",
+    "fiscal_year": 2023,
+    "url": "https://www.kamikatsu.jp/docs/2025032700016/file_contents/R5kessan_zaiseijokyousiryoshu.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 徳島県/上勝町/FY2023",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "香川県",
+    "municipality": "宇多津町",
+    "fiscal_year": 2023,
+    "url": "https://www.pref.kagawa.lg.jp/documents/2010/13utazu.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 香川県/宇多津町/FY2023",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "鹿児島県",
+    "municipality": "伊佐市",
+    "fiscal_year": 2023,
+    "url": "https://www.city.isa.kagoshima.jp/wp-content/uploads/2026/05/f14a982a28725bb7ea13f55a7496fea1-1.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 鹿児島県/伊佐市/FY2023",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "北海道",
+    "municipality": "知内町",
+    "fiscal_year": 2024,
+    "url": "https://www.town.shiriuchi.hokkaido.jp/files/00001000/00001041/20260319154314.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 北海道/知内町/FY2024",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "cache-reparse",
+    "prefecture": "北海道",
+    "municipality": "八雲町",
+    "fiscal_year": 2024,
+    "url": "https://www.harp.lg.jp/opendata/dataset/2275/resource/9691/06_%E6%B8%A1%E5%B3%B6%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912024.zip",
+    "outcome": "integrated",
+    "detail": "cache zip reparse (externalReference repair)"
+   },
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "北海道",
+    "municipality": "厚沢部町",
+    "fiscal_year": 2024,
+    "url": "https://www.town.assabu.lg.jp/uploaded/attachment/6170.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 北海道/厚沢部町/FY2024",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "北海道",
+    "municipality": "赤井川村",
+    "fiscal_year": 2024,
+    "url": "https://www.akaigawa.com/manage/wp-content/uploads/2026/03/939379e2178cb5a037f7b9f0b15430d8.xlsx",
+    "fetch": "download_failed",
+    "outcome": "failed",
+    "detail": "fetch failed: HTTP 403 (www/no-www/http variants also HTTP 403 on retry)"
+   },
+   {
+    "judgment": "B",
+    "subtype": "pdf-route",
+    "prefecture": "北海道",
+    "municipality": "猿払村",
+    "fiscal_year": 2024,
+    "url": "https://www.vill.sarufutsu.hokkaido.jp/hotnews/files/00003800/00003818/20260326112217.pdf",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 北海道/猿払村/FY2024",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": null,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "B",
+    "subtype": "original-link-retry",
+    "prefecture": "鳥取県",
+    "municipality": "鳥取市",
+    "fiscal_year": 2024,
+    "url": "https://www.pref.tottori.lg.jp/secure/1420782/01tottori_R6zaiseishryou.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 鳥取県/鳥取市/FY2024",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "judgment": "A",
+    "subtype": "alternative-link",
+    "prefecture": "山口県",
+    "municipality": "柳井市",
+    "fiscal_year": 2024,
+    "url": "https://www.city-yanai.jp/uploaded/attachment/44295.xlsx",
+    "fetch": "downloaded",
+    "outcome": "integrated",
+    "detail": "verified 山口県/柳井市/FY2024",
+    "validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   }
+  ],
+  "validation_reparse_parent_files": [
+   "https://www.harp.lg.jp/opendata/dataset/2271/resource/9510/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912020.zip",
+   "https://www.harp.lg.jp/opendata/dataset/2272/resource/9540/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912021.zip",
+   "https://www.harp.lg.jp/opendata/dataset/2273/resource/9575/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912022.zip",
+   "https://www.harp.lg.jp/opendata/dataset/2274/resource/9605/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912023.zip",
+   "https://www.harp.lg.jp/opendata/dataset/2275/resource/9689/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912024.zip",
+   "https://www.harp.lg.jp/opendata/dataset/2271/resource/9518/12_%E5%8D%81%E5%8B%9D%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912020.zip",
+   "https://www.pref.aomori.lg.jp/soshiki/zaimu/shichoson/files/39hashikamichou-2020zaiseishiryou.xlsx",
+   "https://www.pref.kochi.lg.jp/doc/r02zaiseishiryo/file_contents/file_20223314103739_1.xlsx",
+   "https://www.pref.kochi.lg.jp/doc/r03zaiseishiryo/file_contents/file_20243225163757_6.xlsx",
+   "https://www.pref.kochi.lg.jp/doc/r4zaiseishiryo/file_contents/file_20249253105028_1.xlsx",
+   "https://www.pref.kochi.lg.jp/doc/2025030300249/file_contents/file_20251164154025_1.xlsx",
+   "https://www.pref.kochi.lg.jp/doc/2026021700208/file_contents/file_2026119110516_6.xlsx"
+  ],
+  "validation_note": "12 records （厚真町FY2020-2024, 士幌町FY2020, 階上町FY2020, 須崎市FY2020-2024) expected to pass after dictionary additions; 伊賀市FY2023/2024 1-thousand-yen source inconsistency left as-is (no tolerance, no hand correction)",
+  "c_judgment_untouched": [
+   {
+    "prefecture": "沖縄県",
+    "municipality": "伊是名村",
+    "fiscal_year": 2021
+   },
+   {
+    "prefecture": "奈良県",
+    "municipality": "山添村",
+    "fiscal_year": 2022
+   },
+   {
+    "prefecture": "奈良県",
+    "municipality": "河合町",
+    "fiscal_year": 2022
+   },
+   {
+    "prefecture": "高知県",
+    "municipality": "大川村",
+    "fiscal_year": 2022
+   },
+   {
+    "prefecture": "奈良県",
+    "municipality": "三宅町",
+    "fiscal_year": 2023
+   },
+   {
+    "prefecture": "奈良県",
+    "municipality": "東吉野村",
+    "fiscal_year": 2023
+   },
+   {
+    "prefecture": "高知県",
+    "municipality": "大川村",
+    "fiscal_year": 2023
+   },
+   {
+    "prefecture": "沖縄県",
+    "municipality": "名護市",
+    "fiscal_year": 2023
+   },
+   {
+    "prefecture": "北海道",
+    "municipality": "別海町",
+    "fiscal_year": 2024
+   },
+   {
+    "prefecture": "東京都",
+    "municipality": "江戸川区",
+    "fiscal_year": 2024
+   },
+   {
+    "prefecture": "福岡県",
+    "municipality": "糸島市",
+    "fiscal_year": 2024
+   }
+  ],
+  "exceptions_remaining": 97,
+  "exceptions_by_category": {
+   "様式差異": 81,
+   "検算不一致": 2,
+   "取得不可": 5,
+   "件数不足": 9
+  },
+  "files": [
+   "src/round3.py",
+   "round3_result.json",
+   "round3_feasibility.md",
+   "round3_missing31.md",
+   "round3_validation_format.md"
+  ]
+ },
+ "tier3_itoshima_fy2024": {
+  "date": "2026-12-06",
+  "scope": "Single tier-3 record: Itoshima FY2024, built from the city-published settlement overview because the prefecture-supplied shiryou-shu file contains Iizuka City data.",
+  "source": {
+   "tier": 3,
+   "document_type": "決算概要（決算見込み段階）",
+   "title": "令和6年度糸島市の決算見込みの概要",
+   "url": "https://www.city.itoshima.lg.jp/s002/010/010/020/030/R6nendokessangaiyou.pdf",
+   "stored_pdf": "sources_tier3/itoshima/R6nendokessangaiyou.pdf",
+   "source_zip": "sources_tier3/itoshima/R03itoshimazaisei_s_2_ti39.zip",
+   "md5": "d3dad631af89f6fb63a002e1ae0521fe",
+   "md5_live_match": true
+  },
+  "document_stage": "kessan-mikomi (pre-certification outlook); figures transcribed as published, no hand correction",
+  "cross_check": "The overview FY2023 columns reproduce the existing shiryou-shu-route FY2023 record for Itoshima exactly (revenue 51,446,856 / expenditure 50,777,008 thousand yen and all breakdown rows).",
+  "validation": {
+   "purpose_sum_ok": true,
+   "nature_sum_ok": true,
+   "revenue_total_ok": null,
+   "required_fields_ok": true
+  },
+  "revenue_breakdown_sum_ok": true,
+  "null_fields": {
+   "real_balance_thousand_yen": "printed only rounded to oku-yen (12.6 oku-yen)",
+   "standard_fiscal_scale_thousand_yen": "absent from the overview",
+   "financial_capability_index": "absent from the overview",
+   "future_burden_ratio": "printed as \"no future burden\"",
+   "total_area_km2": "GSI figure not mechanically obtained in this run",
+   "expenditure_by_nature.unemployment_measures_thousand_yen": "printed 0 -> null per shiryou-shu convention",
+   "expenditure_by_nature.prior_year_carryover_charge_thousand_yen": "printed 0 -> null per shiryou-shu convention",
+   "expenditure_by_purpose.prior_year_carryover_charge_thousand_yen": "row absent from the purpose table"
+  },
+  "population": {
+   "resident_population": 104175,
+   "as_of": "2025-01-01",
+   "source": "https://www.pref.fukuoka.lg.jp/uploaded/life/783835_62606467_misc.xls",
+   "page": "https://www.pref.fukuoka.lg.jp/contents/juki-jukinenpou070101.html",
+   "census_population": 98877,
+   "households": 37792,
+   "census_source": "https://www.machimura.maff.go.jp/machi/contents/40/230/details.html (MIC 2020 census)"
+  },
+  "records_before": 8693,
+  "records_after": 8694,
+  "expected_total": 8705,
+  "coverage_pct": 99.87,
+  "all_checks_ok_before": 8691,
+  "all_checks_ok_after": 8692,
+  "files": [
+   "src/tier3_itoshima.py",
+   "tier3_itoshima_result.json",
+   "sources_tier3/itoshima/"
+  ],
+  "backup": "backup_pre_tier3_itoshima/"
+ },
+ "tier3_edogawa_fy2024": {
+  "date": "2026-12-06",
+  "scope": "Single tier-3-route record: Edogawa City FY2024, from the ward-published unified-template shiryou-shu Excel, because the Tokyo Metropolitan Government route file returned HTTP 404.",
+  "correction": "round3_individual_check judged Edogawa as having no shiryou-shu on its own site; that was a miss (the ward page lists the file directly). A correction note was appended to round3_individual_check.md.",
+  "source": {
+   "route_tier": 3,
+   "document_type": "財政状況資料集",
+   "page_url": "https://www.city.edogawa.tokyo.jp/e002/kuseijoho/zaisei/zaiseijokyo/zaiseijoukyoushiryou.html",
+   "file_url": "https://www.city.edogawa.tokyo.jp/documents/265/r6zaiseijokyoshiryoshu.xlsx",
+   "stored_file": "sources_tier3/edogawa/r6zaiseijokyoshiryoshu.xlsx",
+   "md5": "2b72ed38f440cc44038ab03c2f445c67",
+   "size": 585799
+  },
+  "validation": {
+   "purpose_sum_ok": true,
+   "nature_sum_ok": true,
+   "revenue_total_ok": true,
+   "required_fields_ok": true
+  },
+  "records_before": 8694,
+  "records_after": 8695,
+  "expected_total": 8705,
+  "coverage_pct": 99.89,
+  "all_checks_ok_before": 8692,
+  "all_checks_ok_after": 8693,
+  "files": [
+   "src/tier3_edogawa.py",
+   "tier3_edogawa_result.json",
+   "sources_tier3/edogawa/"
+  ],
+  "backup": "backup_pre_tier3_edogawa/"
+ },
+ "tier3_nago_fy2023": {
+  "date": "2026-12-06",
+  "scope": "Single tier-3 record: Nago City FY2023, built from the city-published settlement card (決算カード) because the prefecture-route file is partial.",
+  "correction": "round3_individual_check judged Nago as publishing only newsletter overviews; the city in fact publishes per-year settlement cards. A correction note was appended to round3_individual_check.md.",
+  "source": {
+   "tier": 3,
+   "document_type": "決算カード",
+   "title": "令和5年度名護市決算カード",
+   "page_url": "https://www.city.nago.okinawa.jp/municipal/2018120500056/",
+   "file_url": "https://www.city.nago.okinawa.jp/municipal/2018120500056/file_contents/R5kessancard.pdf",
+   "stored_pdf": "sources_tier3/nago/R5kessancard.pdf",
+   "md5": "5a2e35732bffbcbe10ad930f097583ba"
+  },
+  "cross_check_fy2022": {
+   "card_url": "https://www.city.nago.okinawa.jp/municipal/2018120500056/file_contents/R4kessancard.pdf",
+   "result": "FY2022 card extraction reproduces the existing prefecture-route FY2022 record exactly (totals, breakdowns, indicators); current_account_ratio convention = \"added\" value (94.2, not 95.5)"
+  },
+  "validation": {
+   "purpose_sum_ok": true,
+   "nature_sum_ok": true,
+   "revenue_total_ok": null,
+   "required_fields_ok": true
+  },
+  "revenue_breakdown_sum_ok": true,
+  "population": {
+   "resident_population": 64554,
+   "as_of": "2024-01-01",
+   "source": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/034/700/r7_1-5.pdf",
+   "census_population": 63554,
+   "households": 28453,
+   "census_source": "city settlement card (2020 census)"
+  },
+  "records_before": 8695,
+  "records_after": 8696,
+  "expected_total": 8705,
+  "coverage_pct": 99.9,
+  "all_checks_ok_before": 8693,
+  "all_checks_ok_after": 8694,
+  "files": [
+   "src/tier3_nago.py",
+   "tier3_nago_result.json",
+   "sources_tier3/nago/"
+  ],
+  "backup": "backup_pre_tier3_nago/"
+ },
+ "tier3_higashiyoshino_fy2023": {
+  "date": "2026-12-06",
+  "scope": "Single tier-3-route record: Higashiyoshino Village FY2023, from the village-published unified-template shiryou-shu Excel, because the Nara Prefecture route file is partial.",
+  "correction": "round3_individual_check located the village publication page but could not confirm its file links; the links do exist (all years). A correction note was appended to round3_individual_check.md.",
+  "source": {
+   "route_tier": 3,
+   "document_type": "財政状況資料集",
+   "page_url": "https://vill.higashiyoshino.nara.jp/life/news/2023/p128/",
+   "file_url": "http://www.vill.higashiyoshino.nara.jp/life/wp-content/uploads/sites/2/2023/04/zai05-39higashiyoshino.xlsx",
+   "stored_file": "sources_tier3/higashiyoshino/zai05-39higashiyoshino.xlsx",
+   "md5": "85d11e25e31db0b7b74ac86e430d48eb",
+   "size": 568173
+  },
+  "validation": {
+   "purpose_sum_ok": true,
+   "nature_sum_ok": true,
+   "revenue_total_ok": true,
+   "required_fields_ok": true
+  },
+  "records_before": 8696,
+  "records_after": 8697,
+  "expected_total": 8705,
+  "coverage_pct": 99.91,
+  "all_checks_ok_before": 8694,
+  "all_checks_ok_after": 8695,
+  "files": [
+   "src/tier3_higashiyoshino.py",
+   "tier3_higashiyoshino_result.json",
+   "sources_tier3/higashiyoshino/"
+  ],
+  "backup": "backup_pre_tier3_higashiyoshino/"
+ },
+ "tier3_betsukai_fy2024": {
+  "date": "2026-12-06",
+  "scope": "Single tier-3-route record: Betsukai Town FY2024, from the town-published unified-template shiryou-shu Excel, because the Hokkaido (HARP) route file is partial.",
+  "correction": "round3_individual_check judged Betsukai as publishing no shiryou-shu; the town fiscal publication page lists the Excel for every year. A correction note was appended to round3_individual_check.md.",
+  "source": {
+   "route_tier": 3,
+   "document_type": "財政状況資料集",
+   "page_url": "https://www.betsukai.jp/gyosei/seisaku/zaisei/jokyo/",
+   "file_url": "https://www.betsukai.jp/resources/output/contents/file/release/675/87133/R6zaiseizyoukyuosiryousyuu.xlsx",
+   "stored_file": "sources_tier3/betsukai/R6zaiseizyoukyuosiryousyuu.xlsx",
+   "md5": "f3ac9617ea9053b2677e290895855950",
+   "size": 793881
+  },
+  "validation": {
+   "purpose_sum_ok": true,
+   "nature_sum_ok": true,
+   "revenue_total_ok": true,
+   "required_fields_ok": true
+  },
+  "records_before": 8697,
+  "records_after": 8698,
+  "expected_total": 8705,
+  "coverage_pct": 99.92,
+  "all_checks_ok_before": 8695,
+  "all_checks_ok_after": 8696,
+  "files": [
+   "src/tier3_betsukai.py",
+   "tier3_betsukai_result.json",
+   "sources_tier3/betsukai/"
+  ],
+  "backup": "backup_pre_tier3_betsukai/"
+ },
+ "mic_card_tier1": {
+  "date": "2026-12-06",
+  "scope": "Tier-1 (MIC) settlement-card route: the last 7 missing municipalities (伊是名村FY2021、山添村・河合町FY2022、大川村FY2022・FY2023、三宅町FY2023、赤井川村FY2024), from the MIC per-prefecture 決算カード workbooks.",
+  "correction": "round3_individual_check judged these 7 as having no usable source; the MIC card route had not been tried. Correction notes were appended to round3_individual_check.md.",
+  "route": {
+   "tier": 1,
+   "provider": "総務省（MIC）",
+   "document_type": "決算カード",
+   "top_page": "https://www.soumu.go.jp/iken/zaisei/card.html",
+   "workbooks": [
+    {
+     "file": "FY2021_okinawa_card1.xlsx",
+     "url": "https://www.soumu.go.jp/main_content/000873441.xlsx",
+     "page": "https://www.soumu.go.jp/iken/zaisei/card-22.html",
+     "md5": "48f4f914cbed9c06d495f868a9227e4e",
+     "stored": "sources_mic_card/FY2021_okinawa_card1.xlsx"
+    },
+    {
+     "file": "FY2022_nara_card1.xlsx",
+     "url": "https://www.soumu.go.jp/main_content/000937113.xlsx",
+     "page": "https://www.soumu.go.jp/iken/zaisei/card-23.html",
+     "md5": "a735326d68532f283d0486bc10236253",
+     "stored": "sources_mic_card/FY2022_nara_card1.xlsx"
+    },
+    {
+     "file": "FY2022_kochi_card1.xlsx",
+     "url": "https://www.soumu.go.jp/main_content/000937145.xlsx",
+     "page": "https://www.soumu.go.jp/iken/zaisei/card-23.html",
+     "md5": "a70e71f96eb68cff638f2d33209debf8",
+     "stored": "sources_mic_card/FY2022_kochi_card1.xlsx"
+    },
+    {
+     "file": "FY2023_nara_card1.xlsx",
+     "url": "https://www.soumu.go.jp/main_content/000998978.xlsx",
+     "page": "https://www.soumu.go.jp/iken/zaisei/card-24.html",
+     "md5": "d019a98ec0a6842a6b45c0d8a9f78887",
+     "stored": "sources_mic_card/FY2023_nara_card1.xlsx"
+    },
+    {
+     "file": "FY2023_kochi_card1.xlsx",
+     "url": "https://www.soumu.go.jp/main_content/000998998.xlsx",
+     "page": "https://www.soumu.go.jp/iken/zaisei/card-24.html",
+     "md5": "e5df106bbdc33e632b153efb9dd63606",
+     "stored": "sources_mic_card/FY2023_kochi_card1.xlsx"
+    },
+    {
+     "file": "FY2024_hokkaido_card1.xlsx",
+     "url": "https://www.soumu.go.jp/main_content/001063946.xlsx",
+     "page": "https://www.soumu.go.jp/iken/zaisei/card-25.html",
+     "md5": "a0d9ec636bce17ef59d94484682a754e",
+     "stored": "sources_mic_card/FY2024_hokkaido_card1.xlsx"
+    }
+   ]
+  },
+  "cross_checks": "one existing-record municipality per workbook, 0 diffs each",
+  "targets": [
+   {
+    "prefecture": "沖縄県",
+    "fiscal_year": 2021,
+    "area": "伊是名村",
+    "municipality_code": "473600",
+    "record_validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "prefecture": "奈良県",
+    "fiscal_year": 2022,
+    "area": "山添村",
+    "municipality_code": "293229",
+    "record_validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "prefecture": "奈良県",
+    "fiscal_year": 2022,
+    "area": "河合町",
+    "municipality_code": "294276",
+    "record_validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "prefecture": "高知県",
+    "fiscal_year": 2022,
+    "area": "大川村",
+    "municipality_code": "393649",
+    "record_validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "prefecture": "奈良県",
+    "fiscal_year": 2023,
+    "area": "三宅町",
+    "municipality_code": "293628",
+    "record_validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "prefecture": "高知県",
+    "fiscal_year": 2023,
+    "area": "大川村",
+    "municipality_code": "393649",
+    "record_validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   },
+   {
+    "prefecture": "北海道",
+    "fiscal_year": 2024,
+    "area": "赤井川村",
+    "municipality_code": "014095",
+    "record_validation": {
+     "purpose_sum_ok": true,
+     "nature_sum_ok": true,
+     "revenue_total_ok": true,
+     "required_fields_ok": true
+    }
+   }
+  ],
+  "records_before": 8698,
+  "records_after": 8705,
+  "expected_total": 8705,
+  "coverage_pct": 100.0,
+  "all_checks_ok_before": 8696,
+  "all_checks_ok_after": 8703,
+  "files": [
+   "src/mic_card_fetch.py",
+   "src/mic_card_inspect.py",
+   "src/mic_card.py",
+   "mic_card_result.json",
+   "mic_card_plan.json",
+   "sources_mic_card/"
+  ],
+  "backup": "backup_pre_mic_card/"
+ },
+ "supplement_card_fields": {
+  "date": "2026-12-06",
+  "scope": "143 settlement-card-sourced records (Yamanashi 135, Nago FY2023, MIC card route 7): households and future_burden_ratio gaps",
+  "households": {
+   "definition_check": "Shiryou-shu records' households are constant across FY2020-FY2024 for every municipality (not a yearly register figure). Verified against the 2020 Census Basic Complete Tabulation Table 1-1 (MIC Statistics Bureau, via e-Stat): for all 1,693 municipalities having a shiryou-shu record, households equals the census 総世帯数 (total households) exactly (1,693/1,693; general households match only 22). Census population also matches 1,692/1,693.",
+   "filled": 142,
+   "already_present": 1,
+   "remaining_null": 0,
+   "source": "令和2年国勢調査 人口等基本集計 第1-1表 総世帯数 (総務省統計局)",
+   "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032142402&fileKind=0",
+   "method": "Downloaded the e-Stat Excel once, joined by 5-digit municipality code; each filled record was additionally sanity-checked that its census_population equals the census population in the same row (142/142 passed). Provenance recorded per record under supplement_sources.households. Source file archived at sources_supplement/census2020_table1-1_estat.xlsx."
+  },
+  "future_burden_ratio": {
+   "filled": 0,
+   "checked_nulls": 89,
+   "source": "総務省「令和X年度の決算に基づく健全化判断比率及び資金不足比率の概要」(官報告示) per-year Excel, soumu.go.jp main_content: FY2020 000802550.xls, FY2021 000885693.xls, FY2022 000941189.xls, FY2023 001001455.xlsx, FY2024 001060123.xlsx (archived under sources_supplement/)",
+   "cross_check": "All 8,705 records compared with the MIC tables: 4,351 numeric dataset values match MIC exactly; 4,318 dataset nulls correspond to \"-\" (not calculated) at MIC; 0 conflicts; 35 records unmatched only due to ケ/ヶ name variants (all shiryou-shu group, none in the card group). One pre-existing discrepancy outside scope: Tatsuno-machi (Nagano) FY2022 is 4.1 in the dataset vs \"-\" in the MIC gazette table; left as-is.",
+   "conclusion": "Every one of the 89 card-group nulls is \"-\" (将来負担額なし, ratio not calculated) in the MIC official tables, so per the dataset convention (cf. Itoshima FY2024) they remain null. Nothing to fill."
+  },
+  "index_impact": "index.json regenerated from data files; aggregates identical to before (records 8,705, all_checks_ok 8,703). households and future_burden_ratio are not validation items.",
+  "script": "src/supplement_card_fields.py",
+  "result_file": "supplement_result.json",
+  "backup": "backup_pre_supplement/ (pre-change copies of the 11 changed data files)"
+ },
+ "layer2_pilot_kashiwa_fy2024": {
+  "date": "2026-12-06",
+  "scope": "Kashiwa City FY2024, general account only (一般会計)",
+  "sources": [
+   "https://www.city.kashiwa.lg.jp/documents/3534/6kessannsyo.pdf",
+   "https://www.city.kashiwa.lg.jp/documents/3531/r6k_houkokusyo.pdf",
+   "https://www.city.kashiwa.lg.jp/documents/3528/r6k_gaiyou.pdf"
+  ],
+  "method": "pdfplumber word coordinates; columns by numeric-token right edge; remarks column excluded",
+  "results": {
+   "expenditure": {
+    "moku": 116,
+    "setsu": 1115,
+    "total_spent_yen": 168389488303,
+    "setsu_coverage_pct": 100.0,
+    "internal_mismatches": 0
+   },
+   "revenue": {
+    "moku": 119,
+    "setsu_distinctions": 241,
+    "total_assessed_yen": 179653976956,
+    "total_collected_yen": 175594266737,
+    "internal_mismatches": 0
+   },
+   "layer1_diff_expenditure_thousand_yen": 1128476,
+   "note": "Layer2 is general-account basis; Layer1 is ordinary-account (普通会計) basis. Differences are structural, recorded in LAYER2_PILOT.md."
+  },
+  "artifacts": [
+   "src/layer2_kashiwa.py",
+   "src/layer2_validate.py",
+   "layer2/FY2024-layer2_kashiwa.json",
+   "layer2/FY2024-layer2_kashiwa_validation.json",
+   "LAYER2_PILOT.md"
+  ]
+ },
+ "layer2_batch1_fy2024": {
+  "date": "2026-12-06",
+  "scope": "Layer-2 batch 1: top 30 of the 135 inventory bodies with settlement-book links, by FY2024 Layer-1 expenditure",
+  "registry": "layer2_batch1_sources.json",
+  "report": "LAYER2_BATCH1.md",
+  "adapter": "src/layer2_general.py + src/layer2_batch1_run.py (generalized from the Kashiwa pilot adapter; per-document auto-calibration of amount columns, depth bands and setsu-number band; spread mode for two-page layouts)",
+  "results": {
+   "success": 4,
+   "needs_ocr": 3,
+   "validation_failed": 7,
+   "unavailable": 16
+  },
+  "success_municipalities": [
+   "柏市 (pilot)",
+   "松戸市",
+   "町田市",
+   "岡崎市"
+  ],
+  "success_sets_coverage_pct": 100.0,
+  "success_layer1_expenditure_thousand_yen": 695664162,
+  "national_fy2024_expenditure_thousand_yen": 69109223128,
+  "success_share_of_national_expenditure_pct": 1.0066,
+  "notes": [
+   "Validation rule unchanged: record/validation JSON written only when every 節→目→項→款 rollup and the printed grand total match to the yen; failures are registered as 検算不一致 with reasons and never treated as confirmed.",
+   "要OCR bodies (足立区・板橋区・杉並区) were recorded without forced OCR.",
+   "取得不可16件の内訳：決算書の公表自体がない団体3（西宮市＝概要・カード・財務書類のみ／川崎市＝棚卸し誤検出かつ正規カテゴリにも決算書掲載なし／横須賀市＝令和6年度欄に決算書リンクなし）、出典URL確定済みだがバッチ1未取得10（世田谷区・江東区・葛飾区・川口市・船橋市・品川区・港区・新宿区・郡山市・秋田市。確定URLは台帳の resolved_source_urls_not_fetched に記録）、URL未確定3（江戸川区・藤沢市・久留米市）。",
+   "Layer-1 files were not modified."
+  ]
+ },
+ "layer2_batch2_fy2024": {
+  "date": "2026-12-06",
+  "scope": "Layer-2 batch 2: (1) fetch+parse of the 10 bodies whose source URLs were resolved in batch 1 but not fetched; (2) calibration retry of the 7 batch-1 validation failures",
+  "registry": "layer2_batch1_sources.json (batch2_status/batch2_reason appended per body; documents registered for the 10 fetched bodies)",
+  "report": "LAYER2_BATCH2.md",
+  "detail_ledgers": [
+   "layer2_batch2_work/task1_results.json",
+   "layer2_batch2_work/task2_results.json"
+  ],
+  "adapter": "src/layer2_general.py unchanged (default behaviour preserved); new drivers src/layer2_batch2_fetch.py, src/layer2_batch2_run.py, src/layer2_batch2_task2_run.py (new gated modes: merge_y spread merge, range_single segmentation, indent_depth)",
+  "task1_results": {
+   "success": 2,
+   "validation_failed": 4,
+   "needs_ocr": 4,
+   "fetch_failed": 0,
+   "success_municipalities": [
+    "郡山市",
+    "新宿区"
+   ],
+   "validation_failed_municipalities": [
+    "葛飾区",
+    "船橋市",
+    "品川区",
+    "港区"
+   ],
+   "needs_ocr_municipalities": [
+    "世田谷区",
+    "江東区",
+    "川口市",
+    "秋田市"
+   ],
+   "files_downloaded": 21
+  },
+  "task2_results": {
+   "success": 0,
+   "validation_failed_after_retry": 7,
+   "municipalities": [
+    "相模原市",
+    "豊中市",
+    "旭川市",
+    "北区",
+    "枚方市",
+    "下関市",
+    "豊島区"
+   ],
+   "notes": "Asahikawa expenditure reached full agreement and Shimonoseki kan totals reached zero difference under the new merge_y mode, but no body satisfied the both-kinds-full-agreement rule, so no new outputs were written for task 2"
+  },
+  "cumulative_layer2": {
+   "confirmed_municipalities": 6,
+   "confirmed_list": [
+    "柏市",
+    "松戸市",
+    "町田市",
+    "岡崎市",
+    "新宿区",
+    "郡山市"
+   ],
+   "confirmed_layer1_expenditure_thousand_yen": 1034859275,
+   "national_fy2024_expenditure_thousand_yen": 69109223128,
+   "share_of_national_expenditure_pct": 1.4974,
+   "batch1_end_state": "4 bodies, 695,664,162 thousand yen, 1.0066%"
+  },
+  "notes": "No figures were adjusted toward printed totals anywhere in batch 2; every unresolved body keeps both printed and extracted values in the ledgers. Layer-1 files untouched."
+ },
+ "layer2_batch3_fy2024": {
+  "date": "2026-12-06",
+  "scope": "Layer-2 batch 3: page-top context/header skipping options applied to the 3 bodies left one step short in batch 2 (Asahikawa, Shimonoseki, Minato); secondary merge_y trial for Funabashi (no deep chase)",
+  "registry": "layer2_batch1_sources.json (batch3_status/batch3_reason appended per body)",
+  "report": "LAYER2_BATCH3.md",
+  "detail_ledgers": [
+   "layer2_batch3_work/batch3_run_results.json"
+  ],
+  "adapter": "src/layer2_general.py unchanged (default behaviour preserved); new driver src/layer2_batch3_run.py with gated options: strip_context_lines (pre-segmentation), strip_top_headers (parse pass only, after calibration), split_fused_name_amount (Minato), attach_blank_budget_setsu (Shimonoseki revenue only, inside a copied parse_single)",
+  "results": {
+   "confirmed": 3,
+   "confirmed_municipalities": [
+    "旭川市",
+    "下関市",
+    "港区"
+   ],
+   "secondary_trial_failed": [
+    "船橋市"
+   ],
+   "notes": [
+    "Asahikawa: root cause was a segmentation drop, not a parse drift — merged revenue p.35 was excluded by segment_virtual's other-account guard tripped by the page-top context line （項）2特別会計繰入金; with context lines stripped the page is included and both kinds agree exactly (revenue 148 moku / 488 setsu)",
+    "Shimonoseki: phantom moku nodes were created by the page-number line (bare-number pending) accumulating header fragments; strip_top_headers removed them (expenditure 179->150 moku, full agreement). Revenue's remaining 15 mismatches were blank-budget setsu rows lost as pending name-only setsu; attach_blank_budget_setsu (revenue only) recovered 18 setsu rows and reached full agreement",
+    "Minato: root cause was pdfplumber fusing a setsu name and its amount into one token ('扶助費13,117,546,000'), losing the whole row; split_fused_name_amount restored it (expenditure setsu 848->849, full agreement)",
+    "Funabashi (secondary): merge_y pairing worked for revenue (full agreement, 114 moku / 206 setsu) but expenditure calibration broke because summary-table pages entered the segment (depth_bands empty, setsu band misdetected); not confirmed, stopped without deep chase"
+   ]
+  },
+  "cumulative_layer2": {
+   "confirmed_municipalities": [
+    "柏市",
+    "松戸市",
+    "町田市",
+    "岡崎市",
+    "郡山市",
+    "新宿区",
+    "旭川市",
+    "下関市",
+    "港区"
+   ],
+   "confirmed_count": 9,
+   "layer1_fy2024_expenditure_thousand_yen_sum": 1559521764,
+   "national_fy2024_expenditure_thousand_yen": 69109223128,
+   "coverage_pct": 2.2566
+  },
+  "fetching": "no new downloads in this batch (offline processing of already-fetched PDFs only)"
+ },
+ "layer2_batch4_fy2024": {
+  "date": "2026-12-06",
+  "scope": "Layer-2 batch 4 (autonomous run): Track A Funabashi expenditure closure; Track B calibration retries for the remaining 5 bodies (Toshima, Kita, Toyonaka, Hirakata, Sagamihara); Track C next 30 bodies (ranks 31-60) of the 135 with settlement-book links; Track D OCR track for the 7 needs-OCR bodies",
+  "registry": "layer2_batch1_sources.json (batch4_status/batch4_reason appended for the 13 Track A/B/D bodies); layer2_batch4_sources.json (new registry for the 30 Track C bodies)",
+  "report": "LAYER2_BATCH4.md",
+  "detail_ledgers": [
+   "layer2_batch4_work/ab_results.json",
+   "layer2_batch4_work/c_results.json",
+   "layer2_batch4_work/d_results.json",
+   "layer2_batch4_work/run_results.json",
+   "layer2_batch4_work/d_run_results.json"
+  ],
+  "adapter": "src/layer2_general.py unchanged (default behaviour preserved); new drivers: src/layer2_batch4_ab_run.py (Tracks A/B gated options: depth_bands_from_name_lines, pending_requires_settled, split_mixed_lines, strip_context_lines_safe, split_grand_label, rejoin_fragmented_amounts, expand_context_code_bands, setsu_name_lines), src/layer2_batch4_run.py + src/layer2_batch4_fetch.py (Track C, existing modes only), src/layer2_batch4_ocr_run.py (Track D OCR extractor: pdftoppm 200dpi -> tesseract jpn TSV -> word boxes in PDF points -> default calibrate/parse/validate)",
+  "results": {
+   "track_a_confirmed": [
+    "船橋市"
+   ],
+   "track_b_confirmed": [],
+   "track_c_confirmed": [
+    "福島市",
+    "市原市",
+    "山形市",
+    "富士市"
+   ],
+   "track_d_confirmed": [],
+   "track_c_breakdown": {
+    "confirmed": 4,
+    "validation_failed": 20,
+    "needs_ocr": 2,
+    "no_detail": 1,
+    "unavailable": 3
+   },
+   "notes": [
+    "Funabashi: the summary-page exclusion alone was not enough; four causes (name/amount split hierarchy lines, pending settled=None completion, a 300-yen setsu amount line removed as a page-number line, split grand-total label) fixed with gated options; both kinds agree exactly",
+    "Hirakata: the batch-2 verdict 'no setsu identification possible' was overturned — setsu_name_lines (numbered name-only line + following amount line repeating the name) recovered revenue setsu 0->156 and the kan total matches the printed total exactly; the remaining 4 mismatches are all city-tax kou where moku rows are indistinguishable from setsu rows",
+    "Toshima: split-token rejoining did not change the outcome; updated diagnosis is title/header rows at each kan head polluting hierarchy names (revenue kans collapse to 4). Kita revenue is blocked by glyph duplication inside the pdfplumber text layer itself ('調定調額定'); deduplication is the next precondition",
+    "Sagamihara: x-crop sub-table separation had no effect (sub-tables share the main table's x band); stopped without deep chase as instructed (revenue still +24,623,389,498 yen over printed)",
+    "Track C closest misses: Yamaguchi (expenditure 2 mismatches, both kan totals match printed) and Meguro (revenue 1 mismatch, expenditure setsu not captured). New needs-OCR: Morioka (glyph-mapping corruption, same family as Itabashi/Setagaya) and Shibuya (full scan)",
+    "Sasebo publishes no settlement book with detail (inventory URL was the plain-language summary); Joetsu/Kakogawa/Isesaki FY2024 book URLs could not be resolved (link only to FY2025 / repeated server disconnects)",
+    "Track D: pipeline verified end-to-end but 0 confirmed. Adachi's fetched document contains no detail book at all (OCR itself was accurate). Suginami's batch-1 'image table' diagnosis was wrong: glyphs live in an optional-content layer invisible to poppler rendering, so OCR is impossible in principle; a pdfplumber+dedupe_chars route reads the full text and is the viable path. The other 5 bodies have layouts identified and OCR jobs queued with resumable caches (layer2_batch4_work/ocr/, run_chain.sh); the bottleneck was shared-CPU contention (~860 pages)"
+   ]
+  },
+  "cumulative_layer2": {
+   "confirmed_municipalities": [
+    "柏市",
+    "松戸市",
+    "町田市",
+    "岡崎市",
+    "郡山市",
+    "新宿区",
+    "旭川市",
+    "下関市",
+    "港区",
+    "船橋市",
+    "福島市",
+    "市原市",
+    "山形市",
+    "富士市"
+   ],
+   "confirmed_count": 14,
+   "layer1_fy2024_expenditure_thousand_yen_sum": 2275968107,
+   "national_fy2024_expenditure_thousand_yen": 69109223128,
+   "coverage_pct": 3.2933
+  },
+  "fetching": "Track C fetched new settlement-book PDFs under the rate rules (>=1.1s start interval per host, single connection, max 2 retries, no re-download of already-fetched files); Tracks A/B/D were offline processing of already-fetched PDFs (Track D rendering/OCR only)"
+ }
+}
