@@ -2091,12 +2091,21 @@
   "source_url": "https://www.soumu.go.jp/main_content/000839175.xlsx",
   "extraction_method": "excel_template",
   "fiscal_year": 2020,
-  "municipality_code": null,
+  "municipality_code": "041009",
   "validation": {
    "purpose_sum_ok": true,
    "nature_sum_ok": true,
    "revenue_total_ok": true,
    "required_fields_ok": true
+  },
+  "supplement_sources": {
+   "municipality_code": {
+    "source": "総務省「都道府県コード及び市区町村コード」（令和6年1月1日更新）団体コード（6桁）",
+    "url": "https://www.soumu.go.jp/main_content/000925835.xlsx",
+    "page": "https://www.soumu.go.jp/denshijiti/code.html",
+    "method": "総務省掲載Excelを機械取得し、都道府県名＋市区町村名で照合して補完（政令指定都市20市のみ。照合が一意でない場合は補完しない）",
+    "definition_check": "同表のコードは既存レコードの municipality_code と形式（6桁文字列）が同一であり、FY2024の既存コード保有レコードから無作為抽出した300件で同表と全件一致（名称表記差の七ケ浜町を除く）ことを事前照合済み"
+   }
   }
  }
 ]
