@@ -1,52 +1,63 @@
 {
- "internal_qa": {
+ "schema_version": "layer2-validation/1.0",
+ "municipality": "岡崎市",
+ "municipality_code": "232025",
+ "prefecture": "愛知県",
+ "fiscal_year": 2024,
+ "account": "一般会計",
+ "unit": "yen",
+ "result": "pass",
+ "checks": {
   "expenditure": {
    "ok": true,
-   "stats": {
-    "moku": 175,
-    "kou": 44,
+   "counts": {
     "kan": 14,
+    "kou": 44,
+    "moku": 175,
     "setsu": 1497,
     "moku_with_setsu": 175
    },
    "mismatch_count": 0,
-   "mismatches_sample": [],
-   "grand": {
-    "parsed_kan_sum": 148542565874,
-    "printed_grand_total": 148542565874,
-    "diff": 0
+   "mismatches": [],
+   "grand_total": {
+    "parsed_sum_yen": 148542565874,
+    "printed_total_yen": 148542565874,
+    "diff_yen": 0
+   },
+   "coverage": {
+    "setsu_total_yen": 148542565874,
+    "total_yen": 148542565874,
+    "setsu_coverage_pct": 100.0
    }
   },
   "revenue": {
    "ok": true,
-   "stats": {
-    "moku": 124,
-    "kou": 45,
+   "counts": {
     "kan": 23,
+    "kou": 45,
+    "moku": 124,
     "setsu": 282,
     "moku_with_setsu": 124
    },
    "mismatch_count": 0,
-   "mismatches_sample": [],
-   "grand": {
-    "parsed_kan_sum": 159572507192,
-    "printed_grand_total": 159572507192,
-    "diff": 0
+   "mismatches": [],
+   "grand_total": {
+    "parsed_sum_yen": 159572507192,
+    "printed_total_yen": 159572507192,
+    "diff_yen": 0
+   },
+   "coverage": {
+    "setsu_total_yen": 159572507192,
+    "total_yen": 159572507192,
+    "setsu_coverage_pct": 100.0
    }
-  }
- },
- "coverage": {
-  "expenditure": {
-   "setsu_total_yen": 148542565874,
-   "setsu_coverage_pct": 100.0
-  },
-  "revenue": {
-   "setsu_total_yen": 159572507192,
-   "setsu_coverage_pct": 100.0
   }
  },
  "layer1_reference": {
   "layer1_ordinary_account_expenditure_thousand_yen": 148384455,
   "note": "第1層は普通会計、第2層は一般会計。基盤差があるため一致は期待しない（参考値）。"
- }
+ },
+ "detail_level": "summary",
+ "source_format": "batch",
+ "normalized_note": "2026-12-07 書式統一 (layer2-validation/1.0)。検証数値は元の検証ファイルから無変更で転記し、構造のみ統一した。元の検証ファイルは backup_pre_validation_unify/ に保管。"
 }

@@ -17572,5 +17572,23 @@
     "text": "294,189,453,510295,426,860,339255,841,546,4988,210,354,81718"
    }
   ]
+ },
+ "parse_problems_summary": {
+  "expenditure": {
+   "total": 0,
+   "heading_noise": 0,
+   "substantive": 0
+  },
+  "revenue": {
+   "total": 6,
+   "heading_noise": 0,
+   "substantive": 6
+  },
+  "total": {
+   "total": 6,
+   "heading_noise": 0,
+   "substantive": 6
+  },
+  "note": "2026-12-07 併記。parse_problems の元記録は無変更。heading_noise は頁見出し行（会計名＋頁番号のみで構成され、財政データを含まない行）で、パーサ側では今後 parse_problems に数えない。substantive が実質的な問題件数。"
  }
 }
