@@ -1670,5 +1670,77 @@
    "coverage_pct": 3.2933
   },
   "fetching": "Track C fetched new settlement-book PDFs under the rate rules (>=1.1s start interval per host, single connection, max 2 retries, no re-download of already-fetched files); Tracks A/B/D were offline processing of already-fetched PDFs (Track D rendering/OCR only)"
+ },
+ "fixes_2026_12_07": {
+  "date": "2026-12-07",
+  "scope": "外部レビュー（Claude）で指摘された3点の修正＋parse_problemsノイズ対策",
+  "fix1_designated_city_codes": {
+   "scope": "municipality_code が null だった政令指定都市20市×5年度＝100件のコード補完",
+   "source": "総務省「都道府県コード及び市区町村コード」（令和6年1月1日更新）",
+   "source_url": "https://www.soumu.go.jp/main_content/000925835.xlsx",
+   "source_page": "https://www.soumu.go.jp/denshijiti/code.html",
+   "source_file_local": "sources_supplement/mic_municipality_codes_r6_20240101.xlsx",
+   "method": "都道府県名＋市区町村名で照合し、一意に一致したものだけ補完。各レコードの supplement_sources.municipality_code に出典を記録",
+   "filled": 100,
+   "unresolved": 0,
+   "changed_data_files": 75,
+   "numeric_fields_changed": 0,
+   "script": "src/supplement_designated_city_codes.py",
+   "result_file": "code_supplement_result.json",
+   "backup": "backup_pre_code_supplement/"
+  },
+  "fix2_validation_count_breakdown": {
+   "scope": "第1層検算結果の数え方の明示（従来の『8,703件合格』は未検証4件を含む数え方だった）",
+   "breakdown": {
+    "all_pass": 8699,
+    "fail": 2,
+    "unverified_revenue_only": 4,
+    "total": 8705
+   },
+   "fail_detail": "三重県伊賀市 FY2023・FY2024（公表資料側の1千円差異、未補正）",
+   "unverified_detail": [
+    {
+     "fiscal_year": 2021,
+     "prefecture": "兵庫県",
+     "area": "朝来市"
+    },
+    {
+     "fiscal_year": 2023,
+     "prefecture": "沖縄県",
+     "area": "名護市"
+    },
+    {
+     "fiscal_year": 2024,
+     "prefecture": "福岡県",
+     "area": "糸島市"
+    },
+    {
+     "fiscal_year": 2024,
+     "prefecture": "北海道",
+     "area": "猿払村"
+    }
+   ],
+   "unverified_reason": "いずれもPDF経路で歳入内訳合計が抽出できず、歳入検算（revenue_total_ok）のみ null。他の検算は合格",
+   "recorded_in": "exceptions.json / exceptions.md に『未検証』カテゴリで4件追加。README・METHODOLOGY の表現を書き分けに修正"
+  },
+  "fix3_layer2_validation_schema": {
+   "scope": "第2層 確定14団体の _validation.json を統一スキーマ layer2-validation/1.0 に正規化",
+   "values_changed": 0,
+   "note": "キー名の統一と構造の再配置のみ。柏市の明細は detail に原形保持。元のファイルは backup_pre_validation_unify/ に保管",
+   "schema_doc": "docs/LAYER2_VALIDATION_SCHEMA.md",
+   "script": "src/layer2_normalize_validation.py"
+  },
+  "fix4_parse_problems_noise_filter": {
+   "scope": "ページ見出し行（ランニングヘッド：会計名＋頁番号のみの行）を parse_problems に数えないようパーサを修正し、既存14団体に内訳を併記",
+   "parser_change": "src/layer2_general.py と src/layer2_kashiwa.py に RUNNING_HEAD_PAT フィルタを追加（今後の出力に適用）",
+   "existing_annotation": "各団体データに parse_problems_summary を追加（元記録は無変更）",
+   "effect": {
+    "total": 1242,
+    "heading_noise": 41,
+    "substantive": 1201,
+    "note": "ノイズ41件は全て下関市（『一般会計1一般会計2』形式）。下関市の実質的問題は0件になった"
+   },
+   "script": "src/layer2_filter_problems.py"
+  }
  }
 }

@@ -147,3 +147,10 @@
 - `layer2/text/` — レイアウト保持テキスト（明細書・報告書・概要）
 - `sources_layer2/kashiwa/` — 取得した原票PDF 3点
 - `registry/manifest.json` に `layer2_pilot_kashiwa_fy2024` エントリを追加
+
+
+---
+
+## 追記（2026-12-07）：検証ファイルの書式統一
+
+確定14団体（本パイロット＋バッチ1〜4）の検証ファイルは、パイロット形式とバッチ形式の2系統が混在していたため、統一スキーマ `layer2-validation/1.0` に正規化した。定義は LAYER2_VALIDATION_SCHEMA.md を参照。検証数値は無変更で、柏市の明細（項・款ごとの対照リスト）は新スキーマの `detail` に原形のまま保持している。正規化スクリプトは `src/layer2_normalize_validation.py`、正規化前のファイルは `backup_pre_validation_unify/` に保管。

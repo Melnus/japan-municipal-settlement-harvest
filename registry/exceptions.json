@@ -975,5 +975,37 @@
    "https://www.pref.kochi.lg.jp/soshiki/111701/file_contents/file_20243225171820_1.xlsx",
    "https://www.pref.kochi.lg.jp/soshiki/111701/file_contents/file_20243225163757_26.xlsx"
   ]
+ },
+ {
+  "category": "未検証",
+  "prefecture": "兵庫県",
+  "fiscal_year": 2021,
+  "area": "朝来市",
+  "detail": "歳入検算（歳入内訳合計＝歳入総額）のみ未検証（revenue_total_ok = null）。PDF経路（pdf_text_layer）のため歳入内訳合計（revenue_total_check_thousand_yen）が抽出できなかった。目的別合計・性質別合計・必須項目の検算は合格。",
+  "source_url": null
+ },
+ {
+  "category": "未検証",
+  "prefecture": "沖縄県",
+  "fiscal_year": 2023,
+  "area": "名護市",
+  "detail": "歳入検算（歳入内訳合計＝歳入総額）のみ未検証（revenue_total_ok = null）。PDF経路（pdf_text_layer）のため歳入内訳合計（revenue_total_check_thousand_yen）が抽出できなかった。目的別合計・性質別合計・必須項目の検算は合格。（Tier3：市公表の決算カードPDF由来）",
+  "source_url": null
+ },
+ {
+  "category": "未検証",
+  "prefecture": "福岡県",
+  "fiscal_year": 2024,
+  "area": "糸島市",
+  "detail": "歳入検算（歳入内訳合計＝歳入総額）のみ未検証（revenue_total_ok = null）。PDF経路（pdf_text_layer）のため歳入内訳合計（revenue_total_check_thousand_yen）が抽出できなかった。目的別合計・性質別合計・必須項目の検算は合格。（Tier3：市公表の決算概要PDF由来）",
+  "source_url": null
+ },
+ {
+  "category": "未検証",
+  "prefecture": "北海道",
+  "fiscal_year": 2024,
+  "area": "猿払村",
+  "detail": "歳入検算（歳入内訳合計＝歳入総額）のみ未検証（revenue_total_ok = null）。PDF経路（pdf_text_layer）のため歳入内訳合計（revenue_total_check_thousand_yen）が抽出できなかった。目的別合計・性質別合計・必須項目の検算は合格。",
+  "source_url": null
  }
 ]
