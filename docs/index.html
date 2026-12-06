@@ -20,6 +20,7 @@
   "name": "日本の全市町村決算データベース（japan-municipal-settlement-harvest）",
   "description": "日本全国1,741市町村の決算データを、総務省・都道府県・市町村の公表資料から直接収集し、決算書自身の算術（合計＝内訳の和）で検証して機械可読なJSONにしたデータベース。第1層は財政状況資料集／決算カード由来のFY2020–FY2024・8,705レコード、第2層は決算書の款・項・目・節レベル（FY2024・確定14団体）。",
   "url": "https://melnus.github.io/japan-municipal-settlement-harvest/",
+  "license": "https://github.com/Melnus/japan-municipal-settlement-harvest/blob/main/LICENSE",
   "creator": {
     "@type": "Person",
     "name": "Melnus",
@@ -75,6 +76,7 @@
     <li>作り方の異なる経路同士の突き合わせも行っています。総務省の決算カード（県別ブック240件）の全数再抽出と既存レコードの全項目照合では、<span class="num">8,694</span>件が完全一致、4件は丸め差のみでした。</li>
     <li>第2層は、決算書自身の算術で検証し、歳入・歳出の両方で積み上げが印刷合計と円単位で全一致した団体だけを収録しています。</li>
     <li>数値を合計に合わせに行く補正はしません。食い違いは両方の値を記録します。詳しくは<a href="https://github.com/Melnus/japan-municipal-settlement-harvest/blob/main/docs/METHODOLOGY.md">収集方法と検証方法（METHODOLOGY.md）</a>を参照してください。</li>
+    <li>政令指定都市20市（5年度分・100件）の団体コード（municipality_code）は、総務省「都道府県コード及び市区町村コード」との名称照合により補完し、その出典を各レコードに記録しています。</li>
   </ul>
 
   <h2>既知の例外</h2>
@@ -86,7 +88,15 @@
     <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest/tree/main/layer2">layer2/</a> — 第2層のJSON（確定14団体のデータと検証ファイル）</li>
     <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest/tree/main/docs">docs/</a> — 方針・方法論・第2層バッチ記録などの文書</li>
     <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest/tree/main/registry">registry/</a> — manifest、例外台帳、逸脱候補台帳、対象リストなどの台帳類</li>
+    <li>機械可読な入口（raw直リンク）— <a href="https://raw.githubusercontent.com/Melnus/japan-municipal-settlement-harvest/main/registry/index.json">registry/index.json</a>／<a href="https://raw.githubusercontent.com/Melnus/japan-municipal-settlement-harvest/main/registry/manifest.json">registry/manifest.json</a></li>
     <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest">リポジトリ本体（GitHub）</a> — データ出典は総務省「市町村決算カード」「財政状況資料集」および各都道府県・市町村の公表資料、e-Stat「地方財政状況調査 個別データ」（第1.5層、作業中）です。公表資料の原書（PDF・Excel）はリポジトリには含みません。</li>
+  </ul>
+
+  <h2>データの再利用条件</h2>
+  <ul>
+    <li>本データベースに収録したデータは、総務省・都道府県・各市町村が公表した資料を出典としており、各レコードに出典を記録しています。データの再利用にあたっては、それぞれの出典の利用条件に従ってください。</li>
+    <li>本リポジトリのプログラムおよび文書類は、リポジトリの<a href="https://github.com/Melnus/japan-municipal-settlement-harvest/blob/main/LICENSE">LICENSE</a>（MITライセンス）に従います。</li>
+    <li>本データベースの収集・検証・加工（編集）部分を利用する場合は、出典として本リポジトリ（japan-municipal-settlement-harvest）を明記してください。</li>
   </ul>
 
   <footer>
