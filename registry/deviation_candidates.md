@@ -105,3 +105,5 @@
 | financial_capability_index | None | 0.57 | value_vs_blank |
 | total_area_km2 | None | 215.69 | value_vs_blank |
 | revenue_total_check_thousand_yen | None | 48585544 | value_vs_blank |
+
+> **解決済み（2026-12-07）**: 上記5項目は、総務省決算カード原典に加え、e-Stat個別データ02表・福岡県「財政指標（確報値）」・再計算検算の複数経路で一致を確認したうえで補完した。検証の詳細は `supplement_itoshima_result.json`、レコード側の来歴は `supplement_sources` を参照。この表はスイープ時点（2026-12-06）の記録として保持する。

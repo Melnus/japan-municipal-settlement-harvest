@@ -997,7 +997,7 @@
   "prefecture": "福岡県",
   "fiscal_year": 2024,
   "area": "糸島市",
-  "detail": "歳入検算（歳入内訳合計＝歳入総額）のみ未検証（revenue_total_ok = null）。PDF経路（pdf_text_layer）のため歳入内訳合計（revenue_total_check_thousand_yen）が抽出できなかった。目的別合計・性質別合計・必須項目の検算は合格。（Tier3：市公表の決算概要PDF由来）",
+  "detail": "歳入検算（歳入内訳合計＝歳入総額）のみ未検証（revenue_total_ok = null）。PDF経路（pdf_text_layer）のため歳入内訳合計（revenue_total_check_thousand_yen）が抽出できなかった。目的別合計・性質別合計・必須項目の検算は合格。（Tier3：市公表の決算概要PDF由来）（2026-12-07追記: revenue_total_check_thousand_yen は総務省決算カード等の複数経路で検証し補完済み。ただし revenue_total_ok は本レコードの抽出経路（pdf_text_layer）の検算設計上 null のままであり、本エントリの「未検証」区分は変わらない。）",
   "source_url": null
  },
  {

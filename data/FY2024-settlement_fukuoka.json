@@ -1504,16 +1504,16 @@
   "area": "糸島市",
   "total_revenue_thousand_yen": 48585544,
   "total_expenditure_thousand_yen": 47252434,
-  "real_balance_thousand_yen": null,
-  "standard_fiscal_scale_thousand_yen": null,
-  "financial_capability_index": null,
+  "real_balance_thousand_yen": 1261789,
+  "standard_fiscal_scale_thousand_yen": 22772771,
+  "financial_capability_index": 0.57,
   "current_account_ratio": 88.0,
   "real_debt_service_ratio": 6.4,
   "future_burden_ratio": null,
   "census_population": 98877,
   "resident_population": 104175,
   "resident_population_reiwa_year": 2025,
-  "total_area_km2": null,
+  "total_area_km2": 215.69,
   "households": 37792,
   "expenditure_by_nature": {
    "personnel_thousand_yen": 5826119,
@@ -1549,7 +1549,7 @@
   "source_tier": 3,
   "source_document_type": "決算概要（決算見込み段階）",
   "source_document_title": "令和6年度糸島市の決算見込みの概要",
-  "source_note": "Tier-3 record built from Itoshima City's own published settlement overview (pre-certification outlook stage), because the prefecture-supplied FY2024 shiryou-shu file contains Iizuka City data and the city does not publish the shiryou-shu. Uploaded copy and the city-URL file are byte-identical (md5 d3dad631af89f6fb63a002e1ae0521fe). Figures transcribed as published; no hand correction. Real balance is printed only rounded to oku-yen (12.6) and standard fiscal scale / financial capability index are absent, so those fields are null; future burden ratio is printed as \"no future burden\" -> null. Printed zeros for unemployment measures / prior-year carryover charge follow the shiryou-shu convention (null). resident_population (2025-01-01) supplemented from Fukuoka Prefecture Basic Resident Register annual report; census_population / households are 2020 census values via MAFF (source: MIC 2020 census); total_area_km2 left null (GSI figure not mechanically obtained in this run).",
+  "source_note": "Tier-3 record built from Itoshima City's own published settlement overview (pre-certification outlook stage), because the prefecture-supplied FY2024 shiryou-shu file contains Iizuka City data and the city does not publish the shiryou-shu. Uploaded copy and the city-URL file are byte-identical (md5 d3dad631af89f6fb63a002e1ae0521fe). Figures transcribed as published; no hand correction. Real balance is printed only rounded to oku-yen (12.6) and standard fiscal scale / financial capability index are absent, so those fields are null; future burden ratio is printed as \"no future burden\" -> null. Printed zeros for unemployment measures / prior-year carryover charge follow the shiryou-shu convention (null). resident_population (2025-01-01) supplemented from Fukuoka Prefecture Basic Resident Register annual report; census_population / households are 2020 census values via MAFF (source: MIC 2020 census); total_area_km2 left null (GSI figure not mechanically obtained in this run). [2026-12-07 supplement: real_balance_thousand_yen, standard_fiscal_scale_thousand_yen, financial_capability_index, total_area_km2 and revenue_total_check_thousand_yen were filled after cross-verification of two or more independent publication routes (MIC settlement card / e-Stat individual data / Fukuoka Prefecture fiscal indicators); see supplement_sources and supplement_itoshima_result.json. future_burden_ratio stays null: all routes print \"-\" (no future burden), which this dataset represents as null.]",
   "population_sources": {
    "resident_population": "https://www.pref.fukuoka.lg.jp/uploaded/life/783835_62606467_misc.xls",
    "resident_population_page": "https://www.pref.fukuoka.lg.jp/contents/juki-jukinenpou070101.html",
@@ -1565,6 +1565,76 @@
    "nature_sum_ok": true,
    "revenue_total_ok": null,
    "required_fields_ok": true
+  },
+  "revenue_total_check_thousand_yen": 48585544,
+  "supplement_sources": {
+   "real_balance_thousand_yen": {
+    "source": "総務省 市町村決算カード（福岡県ブック）／e-Stat 地方財政状況調査 個別データ 02表／福岡県 財政指標（令和6年度普通会計決算及び健全化判断比率・確報値）",
+    "urls": [
+     "https://www.soumu.go.jp/main_content/001064025.xlsx",
+     "https://www.pref.fukuoka.lg.jp/uploaded/attachment/270791.xlsx"
+    ],
+    "local_files": [
+     "sources_mic_card/FY2024_fukuoka_card1.xlsx （シート: 29糸島市）",
+     "sources_layer15/FY2024_t02_000040375636.xlsx",
+     "sources_supplement/itoshima_verify/fukuoka_fiscal_indicators_FY2024.xlsx"
+    ],
+    "method": "3経路とも 1,261,789 千円で一致。算術確認: 形式収支 1,333,110 − 翌年度に繰り越すべき財源 71,321 = 1,261,789（カード・e-Stat 02表とも同値）。市公表の決算概要では 12.6億円（概数）のみだったため当初 null",
+    "definition_check": "普通会計の実質収支（千円）。カード令和5年度列 625,194 が資料集経由の FY2023 レコードと完全一致し、同一定義・同一単位であることを確認"
+   },
+   "standard_fiscal_scale_thousand_yen": {
+    "source": "総務省 市町村決算カード（福岡県ブック）／福岡県 財政指標（確報値）",
+    "urls": [
+     "https://www.soumu.go.jp/main_content/001064025.xlsx",
+     "https://www.pref.fukuoka.lg.jp/uploaded/attachment/270791.xlsx"
+    ],
+    "local_files": [
+     "sources_mic_card/FY2024_fukuoka_card1.xlsx （シート: 29糸島市）",
+     "sources_supplement/itoshima_verify/fukuoka_fiscal_indicators_FY2024.xlsx"
+    ],
+    "method": "2経路とも 22,772,771 千円で一致。定義式による検算: 標準税収入額等 14,112,745 ＋ 普通交付税 8,573,806 ＋ 臨時財政対策債発行可能額 86,220 = 22,772,771（カード記載の構成要素から再計算し完全一致）。実質収支比率 5.5%（公表値）とも整合（1,261,789 / 22,772,771 = 5.54%）",
+    "definition_check": "標準財政規模（千円、臨時財政対策債発行可能額を含む）。カード令和5年度列 22,114,636 が資料集経由の FY2023 レコードと完全一致"
+   },
+   "financial_capability_index": {
+    "source": "総務省 市町村決算カード（福岡県ブック）／福岡県 財政指標（確報値）／糸島市 行財政健全化計画 令和6年度進捗実績",
+    "urls": [
+     "https://www.soumu.go.jp/main_content/001064025.xlsx",
+     "https://www.pref.fukuoka.lg.jp/uploaded/attachment/270791.xlsx",
+     "https://www.city.itoshima.lg.jp/s005/gyokakuiR7.7_07.pdf"
+    ],
+    "local_files": [
+     "sources_mic_card/FY2024_fukuoka_card1.xlsx （シート: 29糸島市）",
+     "sources_supplement/itoshima_verify/fukuoka_fiscal_indicators_FY2024.xlsx"
+    ],
+    "method": "公表値 0.57 が3経路で一致。再計算による検算: 基準財政収入額／基準財政需要額の3か年平均 = (11,237,926/19,811,732 + 10,951,758/19,142,411 + 10,550,032/18,547,553) / 3 = 0.569 → 0.57（FY2022〜FY2024 の各年度カードより）",
+    "definition_check": "財政力指数（基準財政収入額／基準財政需要額の3か年平均、小数2位）。カード令和5年度列 0.56 が資料集経由の FY2023 レコードと完全一致"
+   },
+   "total_area_km2": {
+    "source": "総務省 市町村決算カード（福岡県ブック）／財政状況資料集経由の FY2021〜FY2023 レコード",
+    "urls": [
+     "https://www.soumu.go.jp/main_content/001064025.xlsx"
+    ],
+    "local_files": [
+     "sources_mic_card/FY2024_fukuoka_card1.xlsx （シート: 29糸島市）",
+     "data/FY2021-settlement_fukuoka.json, data/FY2022-settlement_fukuoka.json, data/FY2023-settlement_fukuoka.json"
+    ],
+    "method": "カード値 215.69 km²。資料集経由の FY2021・FY2022・FY2023 レコードも全て 215.69 で一致（面積は年度間で不変の量であり、同一値の継続を確認）",
+    "definition_check": "国土地理院「全国都道府県市区町村別面積調」（調査対象年度10月1日現在）に基づく面積（km²）。カードの注記5に同旨の明記あり"
+   },
+   "revenue_total_check_thousand_yen": {
+    "source": "総務省 市町村決算カード（福岡県ブック）／e-Stat 個別データ 02表／福岡県 財政指標（確報値）",
+    "urls": [
+     "https://www.soumu.go.jp/main_content/001064025.xlsx",
+     "https://www.pref.fukuoka.lg.jp/uploaded/attachment/270791.xlsx"
+    ],
+    "local_files": [
+     "sources_mic_card/FY2024_fukuoka_card1.xlsx （シート: 29糸島市）",
+     "sources_layer15/FY2024_t02_000040375636.xlsx",
+     "sources_supplement/itoshima_verify/fukuoka_fiscal_indicators_FY2024.xlsx"
+    ],
+    "method": "普通会計歳入合計の照合値。3経路とも 48,585,544 千円で、レコードの total_revenue_thousand_yen と一致。なお validation.revenue_total_ok は本レコードの抽出経路（pdf_text_layer）の設計上 null のまま（検算関数は Excel テンプレート経路でのみ歳入検算を算出する）であり、合格状態は変わらない",
+    "definition_check": "普通会計歳入総額（千円）。他の資料集経由レコードの revenue_total_check_thousand_yen と同一の位置づけ"
+   }
   }
  },
  {

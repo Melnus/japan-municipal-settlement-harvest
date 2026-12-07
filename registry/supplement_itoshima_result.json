@@ -1,0 +1,135 @@
+{
+ "date": "2026-12-07",
+ "target": {
+  "prefecture": "福岡県",
+  "municipality": "糸島市",
+  "municipality_code": "402303",
+  "fiscal_year": 2024,
+  "record_file": "data/FY2024-settlement_fukuoka.json",
+  "record_origin": "Tier-3（市公表の決算概要PDF）。県供給の資料集ファイルが飯塚市データだったため主要指標が欠測だった"
+ },
+ "user_instruction": "埋められそうならやってほしいが、検証してから。間違ったまま埋めるのが最悪",
+ "rule_applied": "2経路以上で値が一致したフィールドだけを補完する。1経路のみ、または経路間で食い違うものは null のまま残す",
+ "routes_used": {
+  "mic_card": "総務省 市町村決算カード 福岡県ブック sources_mic_card/FY2024_fukuoka_card1.xlsx シート「29糸島市」（原典を直接読み取り。https://www.soumu.go.jp/main_content/001064025.xlsx）",
+  "estat_t02": "e-Stat 地方財政状況調査 個別データ 02表「決算収支の状況」 sources_layer15/FY2024_t02_000040375636.xlsx",
+  "fukuoka_indicators": "福岡県「財政指標（令和6年度普通会計決算及び健全化判断比率）」令和7年11月28日更新版（確報値） https://www.pref.fukuoka.lg.jp/uploaded/attachment/270791.xlsx （保管: sources_supplement/itoshima_verify/fukuoka_fiscal_indicators_FY2024.xlsx, md5 321638d804fd574c6a8b010b16d1deda）",
+  "recomputation": "公表された構成要素からの再計算（定義式）",
+  "city_documents": "糸島市 行財政健全化計画 令和6年度進捗実績（財政力指数）／糸島市 健全化判断比率等公表PDF（R06kenzenka.pdf）",
+  "kenzenka_official": "総務省 健全化判断比率等告示表 FY2024（sources_supplement/mic_kenzenka_fy2024.xlsx）",
+  "prior_year_records": "資料集経由の FY2020〜FY2023 糸島市レコード（定義・単位の同一性と面積の照合用）"
+ },
+ "fields": [
+  {
+   "field": "real_balance_thousand_yen",
+   "candidate_value": 1261789,
+   "unit": "千円",
+   "routes": {
+    "mic_card": 1261789,
+    "estat_t02": 1261789,
+    "fukuoka_indicators": 1261789,
+    "recomputation": "形式収支 1,333,110 − 翌年度に繰り越すべき財源 71,321 = 1,261,789（カード・e-Statとも同値）"
+   },
+   "agreement": true,
+   "filled": true,
+   "note": "市公表の決算概要では 12.6億円の概数表示のみだったため当初 null"
+  },
+  {
+   "field": "standard_fiscal_scale_thousand_yen",
+   "candidate_value": 22772771,
+   "unit": "千円（臨時財政対策債発行可能額を含む）",
+   "routes": {
+    "mic_card": 22772771,
+    "fukuoka_indicators": 22772771,
+    "recomputation": "標準税収入額等 14,112,745 ＋ 普通交付税 8,573,806 ＋ 臨時財政対策債発行可能額 86,220 = 22,772,771（カード記載要素からの定義式検算、完全一致）。実質収支比率の公表値 5.5% とも整合（1,261,789/22,772,771=5.54%）"
+   },
+   "agreement": true,
+   "filled": true,
+   "note": "定義同一性の確認: カード令和5年度列 22,114,636 が資料集経由 FY2023 レコードと完全一致"
+  },
+  {
+   "field": "financial_capability_index",
+   "candidate_value": 0.57,
+   "unit": "指数（基準財政収入額／基準財政需要額の3か年平均、小数2位）",
+   "routes": {
+    "mic_card": 0.57,
+    "fukuoka_indicators": 0.57,
+    "city_documents": 0.57,
+    "recomputation": "(11,237,926/19,811,732 + 10,951,758/19,142,411 + 10,550,032/18,547,553)/3 = 0.569 → 0.57（FY2022〜FY2024 各年度カードの基準財政収入額・需要額より）"
+   },
+   "agreement": true,
+   "filled": true,
+   "note": "定義同一性の確認: カード令和5年度列 0.56 が資料集経由 FY2023 レコードと完全一致"
+  },
+  {
+   "field": "total_area_km2",
+   "candidate_value": 215.69,
+   "unit": "km²（国土地理院「全国都道府県市区町村別面積調」、調査対象年度10月1日現在）",
+   "routes": {
+    "mic_card": 215.69,
+    "prior_year_records": "FY2021・FY2022・FY2023 の資料集経由レコードが全て 215.69"
+   },
+   "agreement": true,
+   "filled": true,
+   "note": "面積は年度間で不変の量であり、別経路（資料集）由来の3年度分と同一値であることを確認。FY2020 レコードのみ旧面積調ベースで 215.7"
+  },
+  {
+   "field": "revenue_total_check_thousand_yen",
+   "candidate_value": 48585544,
+   "unit": "千円",
+   "routes": {
+    "mic_card": 48585544,
+    "estat_t02": 48585544,
+    "fukuoka_indicators": 48585544
+   },
+   "agreement": true,
+   "filled": true,
+   "note": "レコードにキーが無く null 相当だった照合用フィールド。3経路とも total_revenue_thousand_yen と一致。validation.revenue_total_ok は抽出経路（pdf_text_layer）の検算設計上 null のまま（検算関数は Excel テンプレート経路でのみ歳入検算を算出）で、合格状態は不変。exceptions の「未検証」区分も変更していない（detail に追記のみ）"
+  }
+ ],
+ "not_filled": [
+  {
+   "field": "future_burden_ratio",
+   "candidate_value": null,
+   "routes": {
+    "mic_card": "-",
+    "kenzenka_official": "-",
+    "fukuoka_indicators": "-",
+    "city_documents": "-"
+   },
+   "filled": false,
+   "reason": "全経路が「−」（将来負担なし）。本データセットでは null が「将来負担なし」の表現であり（第1層の全件照合で確認済みの慣行）、欠測ではないため null のまま維持するのが正しい"
+  },
+  {
+   "field": "expenditure_by_nature.prior_year_carryover_charge_thousand_yen / expenditure_by_purpose.prior_year_carryover_charge_thousand_yen / expenditure_by_nature.unemployment_measures_thousand_yen",
+   "candidate_value": null,
+   "routes": {
+    "mic_card": "-（=0）"
+   },
+   "filled": false,
+   "reason": "カード上はいずれも「−」（金額ゼロ）。本データセットの全レコード共通の慣行（公表ゼロは null）に従い null のまま。県内60団体すべて同じ扱いであることを確認済み"
+  }
+ ],
+ "route_found_unusable": {
+  "fukuoka_shiryou_shu": "福岡県「令和6年度財政状況資料集」ページの糸島市ファイル（https://www.pref.fukuoka.lg.jp/uploaded/attachment/298578.xlsx、877,366 bytes、md5 89947b187b3a3d8e716e8a7ffc8564e0、2026-12-07取得）は、現在も中身が飯塚市（歳入総額 83,313,814 千円）であり、この経路では糸島市の検証はできなかった。保管: sources_supplement/itoshima_verify/fukuoka_shiryoshu_itoshima_FY2024.xlsx"
+ },
+ "validation_after": {
+  "purpose_sum_ok": true,
+  "nature_sum_ok": true,
+  "revenue_total_ok": null,
+  "required_fields_ok": true
+ },
+ "validation_changed": false,
+ "validation_method": "src/full_run.py の validate() を補完後のレコードに再実行し、補完前の validation と完全一致を確認",
+ "other_records_changed": 0,
+ "changed_files": [
+  "data/FY2024-settlement_fukuoka.json",
+  "manifest.json",
+  "deviation_candidates.json",
+  "deviation_candidates.md",
+  "exceptions.json",
+  "exceptions.md"
+ ],
+ "script": "src/supplement_itoshima_fields.py",
+ "backup": "backup_pre_itoshima_fill/"
+}

@@ -201,7 +201,21 @@
      "kind": "value_vs_blank"
     }
    ],
-   "rounding_diffs": []
+   "rounding_diffs": [],
+   "resolution": {
+    "date": "2026-12-07",
+    "action": "複数経路で検証のうえ5項目すべてを補完（data/FY2024-settlement_fukuoka.json）。詳細は supplement_itoshima_result.json",
+    "filled_fields": [
+     "real_balance_thousand_yen",
+     "standard_fiscal_scale_thousand_yen",
+     "financial_capability_index",
+     "total_area_km2",
+     "revenue_total_check_thousand_yen"
+    ],
+    "verification_routes": "総務省決算カード（原典シート直接読取）／e-Stat個別データ02表／福岡県 財政指標（確報値）／再計算検算",
+    "remaining_diffs": [],
+    "note": "本エントリの diffs は 2026-12-06 スイープ時点の記録として保持する。スイープ統計（summary）は当時の数値のまま変更しない。"
+   }
   }
  ],
  "rounding_only_records": [
