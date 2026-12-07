@@ -29,7 +29,7 @@ REGISTRY = os.path.join(BASE, "layer2_batch2_work", "task1_registry.json")
 WORK = os.path.join(BASE, "layer2_batch2_work")
 os.makedirs(WORK, exist_ok=True)
 LOG_PATH = os.path.join(WORK, "fetch_log.json")
-UA = {"User-Agent": "Mozilla/5.0 (compatible; municipal-settlement-harvest; +local research)"}
+UA = {"User-Agent": "Mozilla/5.0 (municipal-settlement-harvest; +https://github.com/Melnus/japan-municipal-settlement-harvest)"}
 
 _last_start = {}
 

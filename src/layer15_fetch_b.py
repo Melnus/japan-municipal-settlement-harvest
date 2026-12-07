@@ -25,7 +25,7 @@ import requests
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_DIR = os.path.join(ROOT, "sources_layer15")
 LOG_PATH = os.path.join(ROOT, "layer15_work", "fetch_log_b.json")
-HEADERS = {"User-Agent": "Mozilla/5.0 (municipal-settlement-harvest layer1.5 fetch B)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (municipal-settlement-harvest; +https://github.com/Melnus/japan-municipal-settlement-harvest)"}
 MIN_INTERVAL = 1.1
 PRIORITY_TABLES = {"02", "04", "05", "07", "08", "09", "10", "11", "12", "13", "14", "20"}
 

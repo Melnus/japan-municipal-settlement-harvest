@@ -21,7 +21,7 @@ LIST_URL = (
     "&month=0&toukei=00200251&tstat=000001077755&tclass1=000001077756"
     "&tclass2=000001077757&tclass3val=0"
 )
-HEADERS = {"User-Agent": "Mozilla/5.0 (municipal-settlement-harvest layer1.5 inventory)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (municipal-settlement-harvest; +https://github.com/Melnus/japan-municipal-settlement-harvest)"}
 MIN_INTERVAL = 1.1
 
 _last_start = [0.0]

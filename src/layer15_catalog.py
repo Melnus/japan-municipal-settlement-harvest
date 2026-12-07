@@ -26,7 +26,7 @@ LIST_URL = (
     "&year={year}0&month=0&toukei=00200251&tstat=000001077755"
     "&tclass1=000001077756&tclass2=000001077757&tclass3val=0&page={page}"
 )
-UA = {"User-Agent": "Mozilla/5.0 (municipal settlement harvest; rate-limited 1req/1.1s)"}
+UA = {"User-Agent": "Mozilla/5.0 (municipal-settlement-harvest; +https://github.com/Melnus/japan-municipal-settlement-harvest)"}
 INTERVAL = 1.15
 
 _last = [0.0]

@@ -38,7 +38,7 @@ REGISTRY = os.path.join(WORK, "registry.json")
 LOG_PATH = os.path.join(WORK, "fetch_log.json")
 RES_PATH = os.path.join(WORK, "fetch_results.json")
 EXTRA = os.path.join(WORK, "extra_docs.json")
-UA = {"User-Agent": "Mozilla/5.0 (compatible; municipal-settlement-harvest; +local research)"}
+UA = {"User-Agent": "Mozilla/5.0 (municipal-settlement-harvest; +https://github.com/Melnus/japan-municipal-settlement-harvest)"}
 
 # rank, prefecture, municipality, code, slug, layer1 expenditure (thousand yen),
 # inventory url, evidence page url

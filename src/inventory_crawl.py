@@ -31,7 +31,7 @@ def decode(content, ctype):
 def main():
     mic=json.load(open(MIC_LINKS))
     results={}
-    s=requests.Session(); s.headers['User-Agent']='Mozilla/5.0 (Harvester research)'
+    s=requests.Session(); s.headers['User-Agent']='Mozilla/5.0 (municipal-settlement-harvest; +https://github.com/Melnus/japan-municipal-settlement-harvest)'
     for pref,info in mic.items():
         url=info['page_url'].strip()
         rec={'page_url':url,'mic_zip_url':info.get('zip_url')}

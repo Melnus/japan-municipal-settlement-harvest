@@ -27,7 +27,7 @@ SRC = BASE_DIR / "sources_layer15"
 SRC.mkdir(exist_ok=True)
 LOG_PATH = WORK / "fetch_log_c.json"
 DL_URL = "https://www.e-stat.go.jp/stat-search/file-download?statInfId={sid}&fileKind={kind}"
-UA = {"User-Agent": "Mozilla/5.0 (municipal settlement harvest; rate-limited 1req/1.1s)"}
+UA = {"User-Agent": "Mozilla/5.0 (municipal-settlement-harvest; +https://github.com/Melnus/japan-municipal-settlement-harvest)"}
 INTERVAL = 1.15
 JST = timezone(timedelta(hours=9))
 

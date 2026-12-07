@@ -96,7 +96,7 @@ def fetch(url):
             throttle(host)
             try:
                 r = requests.get(url, timeout=20, stream=True,
-                                 headers={"User-Agent": "Mozilla/5.0 (link probe; public data)"})
+                                 headers={"User-Agent": "Mozilla/5.0 (municipal-settlement-harvest; +https://github.com/Melnus/japan-municipal-settlement-harvest)"})
                 meta["status"] = r.status_code
                 meta["final_url"] = r.url
                 ctype = r.headers.get("content-type", "")

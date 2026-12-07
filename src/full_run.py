@@ -13,7 +13,9 @@ Design (per the round-1 instruction):
   missing municipalities in the count check.
 - No per-municipality manual fixes. Anything failing download / parse /
   validation is registered in exceptions.json for round 2.
-Politeness: max 4 concurrent connections, retries <= 2.
+Politeness: per host at most 1 concurrent connection, with >=1.1s between
+request starts to the same host; parallelism (max 4 workers) happens only
+across different hosts; retries <= 2.
 By Melnus."""
 import json, os, re, sys, time, hashlib, zipfile, io
 from concurrent.futures import ThreadPoolExecutor
@@ -31,7 +33,7 @@ sys.path.insert(0, os.path.join(BASE, 'src'))
 from parse_xlsx import parse_excel
 from parse_pdf import parse_pdf
 
-UA = {'User-Agent': 'Mozilla/5.0 (Harvester research)'}
+UA = {'User-Agent': 'Mozilla/5.0 (municipal-settlement-harvest; +https://github.com/Melnus/japan-municipal-settlement-harvest)'}
 TIMEOUT = 90
 MAX_BYTES = 80 * 1024 * 1024
 

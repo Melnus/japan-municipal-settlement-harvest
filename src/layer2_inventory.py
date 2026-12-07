@@ -155,7 +155,7 @@ def sitemap_candidate_urls(origin):
             link_probe.throttle(host)
             try:
                 r = requests.get(url, timeout=20, headers={
-                    "User-Agent": "Mozilla/5.0 (link probe; public data)"})
+                    "User-Agent": "Mozilla/5.0 (municipal-settlement-harvest; +https://github.com/Melnus/japan-municipal-settlement-harvest)"})
             except requests.RequestException:
                 continue
         if r.status_code != 200 or b"<loc>" not in r.content[:200000]:
