@@ -13,7 +13,7 @@
      "revenue_ok": 179,
      "required_ok": 179,
      "all_checks_ok": 179,
-     "file": "data/FY2020-settlement_hokkaido.json"
+     "file": "layer1/FY2020-settlement_hokkaido.json"
     },
     "青森県": {
      "expected": 40,
@@ -23,7 +23,7 @@
      "revenue_ok": 40,
      "required_ok": 40,
      "all_checks_ok": 40,
-     "file": "data/FY2020-settlement_aomori.json"
+     "file": "layer1/FY2020-settlement_aomori.json"
     },
     "岩手県": {
      "expected": 33,
@@ -33,7 +33,7 @@
      "revenue_ok": 33,
      "required_ok": 33,
      "all_checks_ok": 33,
-     "file": "data/FY2020-settlement_iwate.json"
+     "file": "layer1/FY2020-settlement_iwate.json"
     },
     "宮城県": {
      "expected": 35,
@@ -43,7 +43,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2020-settlement_miyagi.json"
+     "file": "layer1/FY2020-settlement_miyagi.json"
     },
     "秋田県": {
      "expected": 25,
@@ -53,7 +53,7 @@
      "revenue_ok": 25,
      "required_ok": 25,
      "all_checks_ok": 25,
-     "file": "data/FY2020-settlement_akita.json"
+     "file": "layer1/FY2020-settlement_akita.json"
     },
     "山形県": {
      "expected": 35,
@@ -63,7 +63,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2020-settlement_yamagata.json"
+     "file": "layer1/FY2020-settlement_yamagata.json"
     },
     "福島県": {
      "expected": 59,
@@ -73,7 +73,7 @@
      "revenue_ok": 59,
      "required_ok": 59,
      "all_checks_ok": 59,
-     "file": "data/FY2020-settlement_fukushima.json"
+     "file": "layer1/FY2020-settlement_fukushima.json"
     },
     "茨城県": {
      "expected": 44,
@@ -83,7 +83,7 @@
      "revenue_ok": 44,
      "required_ok": 44,
      "all_checks_ok": 44,
-     "file": "data/FY2020-settlement_ibaraki.json"
+     "file": "layer1/FY2020-settlement_ibaraki.json"
     },
     "栃木県": {
      "expected": 25,
@@ -93,7 +93,7 @@
      "revenue_ok": 25,
      "required_ok": 25,
      "all_checks_ok": 25,
-     "file": "data/FY2020-settlement_tochigi.json"
+     "file": "layer1/FY2020-settlement_tochigi.json"
     },
     "群馬県": {
      "expected": 35,
@@ -103,7 +103,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2020-settlement_gunma.json"
+     "file": "layer1/FY2020-settlement_gunma.json"
     },
     "埼玉県": {
      "expected": 63,
@@ -113,7 +113,7 @@
      "revenue_ok": 63,
      "required_ok": 63,
      "all_checks_ok": 63,
-     "file": "data/FY2020-settlement_saitama.json"
+     "file": "layer1/FY2020-settlement_saitama.json"
     },
     "千葉県": {
      "expected": 54,
@@ -123,7 +123,7 @@
      "revenue_ok": 54,
      "required_ok": 54,
      "all_checks_ok": 54,
-     "file": "data/FY2020-settlement_chiba.json"
+     "file": "layer1/FY2020-settlement_chiba.json"
     },
     "東京都": {
      "expected": 62,
@@ -133,7 +133,7 @@
      "revenue_ok": 62,
      "required_ok": 62,
      "all_checks_ok": 62,
-     "file": "data/FY2020-settlement_tokyo.json"
+     "file": "layer1/FY2020-settlement_tokyo.json"
     },
     "神奈川県": {
      "expected": 33,
@@ -143,7 +143,7 @@
      "revenue_ok": 33,
      "required_ok": 33,
      "all_checks_ok": 33,
-     "file": "data/FY2020-settlement_kanagawa.json"
+     "file": "layer1/FY2020-settlement_kanagawa.json"
     },
     "新潟県": {
      "expected": 30,
@@ -153,7 +153,7 @@
      "revenue_ok": 30,
      "required_ok": 30,
      "all_checks_ok": 30,
-     "file": "data/FY2020-settlement_niigata.json"
+     "file": "layer1/FY2020-settlement_niigata.json"
     },
     "富山県": {
      "expected": 15,
@@ -163,7 +163,7 @@
      "revenue_ok": 15,
      "required_ok": 15,
      "all_checks_ok": 15,
-     "file": "data/FY2020-settlement_toyama.json"
+     "file": "layer1/FY2020-settlement_toyama.json"
     },
     "石川県": {
      "expected": 19,
@@ -173,7 +173,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2020-settlement_ishikawa.json"
+     "file": "layer1/FY2020-settlement_ishikawa.json"
     },
     "福井県": {
      "expected": 17,
@@ -183,7 +183,7 @@
      "revenue_ok": 17,
      "required_ok": 17,
      "all_checks_ok": 17,
-     "file": "data/FY2020-settlement_fukui.json"
+     "file": "layer1/FY2020-settlement_fukui.json"
     },
     "山梨県": {
      "expected": 27,
@@ -193,7 +193,7 @@
      "revenue_ok": 27,
      "required_ok": 27,
      "all_checks_ok": 27,
-     "file": "data/FY2020-settlement_yamanashi.json"
+     "file": "layer1/FY2020-settlement_yamanashi.json"
     },
     "長野県": {
      "expected": 77,
@@ -203,7 +203,7 @@
      "revenue_ok": 77,
      "required_ok": 77,
      "all_checks_ok": 77,
-     "file": "data/FY2020-settlement_nagano.json"
+     "file": "layer1/FY2020-settlement_nagano.json"
     },
     "岐阜県": {
      "expected": 42,
@@ -213,7 +213,7 @@
      "revenue_ok": 42,
      "required_ok": 42,
      "all_checks_ok": 42,
-     "file": "data/FY2020-settlement_gifu.json"
+     "file": "layer1/FY2020-settlement_gifu.json"
     },
     "静岡県": {
      "expected": 35,
@@ -223,7 +223,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2020-settlement_shizuoka.json"
+     "file": "layer1/FY2020-settlement_shizuoka.json"
     },
     "愛知県": {
      "expected": 54,
@@ -233,7 +233,7 @@
      "revenue_ok": 54,
      "required_ok": 54,
      "all_checks_ok": 54,
-     "file": "data/FY2020-settlement_aichi.json"
+     "file": "layer1/FY2020-settlement_aichi.json"
     },
     "三重県": {
      "expected": 29,
@@ -243,7 +243,7 @@
      "revenue_ok": 29,
      "required_ok": 29,
      "all_checks_ok": 29,
-     "file": "data/FY2020-settlement_mie.json"
+     "file": "layer1/FY2020-settlement_mie.json"
     },
     "滋賀県": {
      "expected": 19,
@@ -253,7 +253,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2020-settlement_shiga.json"
+     "file": "layer1/FY2020-settlement_shiga.json"
     },
     "京都府": {
      "expected": 26,
@@ -263,7 +263,7 @@
      "revenue_ok": 26,
      "required_ok": 26,
      "all_checks_ok": 26,
-     "file": "data/FY2020-settlement_kyoto.json"
+     "file": "layer1/FY2020-settlement_kyoto.json"
     },
     "大阪府": {
      "expected": 43,
@@ -273,7 +273,7 @@
      "revenue_ok": 43,
      "required_ok": 43,
      "all_checks_ok": 43,
-     "file": "data/FY2020-settlement_osaka.json"
+     "file": "layer1/FY2020-settlement_osaka.json"
     },
     "兵庫県": {
      "expected": 41,
@@ -283,7 +283,7 @@
      "revenue_ok": 41,
      "required_ok": 41,
      "all_checks_ok": 41,
-     "file": "data/FY2020-settlement_hyogo.json"
+     "file": "layer1/FY2020-settlement_hyogo.json"
     },
     "奈良県": {
      "expected": 39,
@@ -293,7 +293,7 @@
      "revenue_ok": 39,
      "required_ok": 39,
      "all_checks_ok": 39,
-     "file": "data/FY2020-settlement_nara.json"
+     "file": "layer1/FY2020-settlement_nara.json"
     },
     "和歌山県": {
      "expected": 30,
@@ -303,7 +303,7 @@
      "revenue_ok": 30,
      "required_ok": 30,
      "all_checks_ok": 30,
-     "file": "data/FY2020-settlement_wakayama.json"
+     "file": "layer1/FY2020-settlement_wakayama.json"
     },
     "鳥取県": {
      "expected": 19,
@@ -313,7 +313,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2020-settlement_tottori.json"
+     "file": "layer1/FY2020-settlement_tottori.json"
     },
     "島根県": {
      "expected": 19,
@@ -323,7 +323,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2020-settlement_shimane.json"
+     "file": "layer1/FY2020-settlement_shimane.json"
     },
     "岡山県": {
      "expected": 27,
@@ -333,7 +333,7 @@
      "revenue_ok": 27,
      "required_ok": 27,
      "all_checks_ok": 27,
-     "file": "data/FY2020-settlement_okayama.json"
+     "file": "layer1/FY2020-settlement_okayama.json"
     },
     "広島県": {
      "expected": 23,
@@ -343,7 +343,7 @@
      "revenue_ok": 23,
      "required_ok": 23,
      "all_checks_ok": 23,
-     "file": "data/FY2020-settlement_hiroshima.json"
+     "file": "layer1/FY2020-settlement_hiroshima.json"
     },
     "山口県": {
      "expected": 19,
@@ -353,7 +353,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2020-settlement_yamaguchi.json"
+     "file": "layer1/FY2020-settlement_yamaguchi.json"
     },
     "徳島県": {
      "expected": 24,
@@ -363,7 +363,7 @@
      "revenue_ok": 24,
      "required_ok": 24,
      "all_checks_ok": 24,
-     "file": "data/FY2020-settlement_tokushima.json"
+     "file": "layer1/FY2020-settlement_tokushima.json"
     },
     "香川県": {
      "expected": 17,
@@ -373,7 +373,7 @@
      "revenue_ok": 17,
      "required_ok": 17,
      "all_checks_ok": 17,
-     "file": "data/FY2020-settlement_kagawa.json"
+     "file": "layer1/FY2020-settlement_kagawa.json"
     },
     "愛媛県": {
      "expected": 20,
@@ -383,7 +383,7 @@
      "revenue_ok": 20,
      "required_ok": 20,
      "all_checks_ok": 20,
-     "file": "data/FY2020-settlement_ehime.json"
+     "file": "layer1/FY2020-settlement_ehime.json"
     },
     "高知県": {
      "expected": 34,
@@ -393,7 +393,7 @@
      "revenue_ok": 34,
      "required_ok": 34,
      "all_checks_ok": 34,
-     "file": "data/FY2020-settlement_kochi.json"
+     "file": "layer1/FY2020-settlement_kochi.json"
     },
     "福岡県": {
      "expected": 60,
@@ -403,7 +403,7 @@
      "revenue_ok": 60,
      "required_ok": 60,
      "all_checks_ok": 60,
-     "file": "data/FY2020-settlement_fukuoka.json"
+     "file": "layer1/FY2020-settlement_fukuoka.json"
     },
     "佐賀県": {
      "expected": 20,
@@ -413,7 +413,7 @@
      "revenue_ok": 20,
      "required_ok": 20,
      "all_checks_ok": 20,
-     "file": "data/FY2020-settlement_saga.json"
+     "file": "layer1/FY2020-settlement_saga.json"
     },
     "長崎県": {
      "expected": 21,
@@ -423,7 +423,7 @@
      "revenue_ok": 21,
      "required_ok": 21,
      "all_checks_ok": 21,
-     "file": "data/FY2020-settlement_nagasaki.json"
+     "file": "layer1/FY2020-settlement_nagasaki.json"
     },
     "熊本県": {
      "expected": 45,
@@ -433,7 +433,7 @@
      "revenue_ok": 45,
      "required_ok": 45,
      "all_checks_ok": 45,
-     "file": "data/FY2020-settlement_kumamoto.json"
+     "file": "layer1/FY2020-settlement_kumamoto.json"
     },
     "大分県": {
      "expected": 18,
@@ -443,7 +443,7 @@
      "revenue_ok": 18,
      "required_ok": 18,
      "all_checks_ok": 18,
-     "file": "data/FY2020-settlement_oita.json"
+     "file": "layer1/FY2020-settlement_oita.json"
     },
     "宮崎県": {
      "expected": 26,
@@ -453,7 +453,7 @@
      "revenue_ok": 26,
      "required_ok": 26,
      "all_checks_ok": 26,
-     "file": "data/FY2020-settlement_miyazaki.json"
+     "file": "layer1/FY2020-settlement_miyazaki.json"
     },
     "鹿児島県": {
      "expected": 43,
@@ -463,7 +463,7 @@
      "revenue_ok": 43,
      "required_ok": 43,
      "all_checks_ok": 43,
-     "file": "data/FY2020-settlement_kagoshima.json"
+     "file": "layer1/FY2020-settlement_kagoshima.json"
     },
     "沖縄県": {
      "expected": 41,
@@ -473,7 +473,7 @@
      "revenue_ok": 41,
      "required_ok": 41,
      "all_checks_ok": 41,
-     "file": "data/FY2020-settlement_okinawa.json"
+     "file": "layer1/FY2020-settlement_okinawa.json"
     }
    }
   },
@@ -489,7 +489,7 @@
      "revenue_ok": 179,
      "required_ok": 179,
      "all_checks_ok": 179,
-     "file": "data/FY2021-settlement_hokkaido.json"
+     "file": "layer1/FY2021-settlement_hokkaido.json"
     },
     "青森県": {
      "expected": 40,
@@ -499,7 +499,7 @@
      "revenue_ok": 40,
      "required_ok": 40,
      "all_checks_ok": 40,
-     "file": "data/FY2021-settlement_aomori.json"
+     "file": "layer1/FY2021-settlement_aomori.json"
     },
     "岩手県": {
      "expected": 33,
@@ -509,7 +509,7 @@
      "revenue_ok": 33,
      "required_ok": 33,
      "all_checks_ok": 33,
-     "file": "data/FY2021-settlement_iwate.json"
+     "file": "layer1/FY2021-settlement_iwate.json"
     },
     "宮城県": {
      "expected": 35,
@@ -519,7 +519,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2021-settlement_miyagi.json"
+     "file": "layer1/FY2021-settlement_miyagi.json"
     },
     "秋田県": {
      "expected": 25,
@@ -529,7 +529,7 @@
      "revenue_ok": 25,
      "required_ok": 25,
      "all_checks_ok": 25,
-     "file": "data/FY2021-settlement_akita.json"
+     "file": "layer1/FY2021-settlement_akita.json"
     },
     "山形県": {
      "expected": 35,
@@ -539,7 +539,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2021-settlement_yamagata.json"
+     "file": "layer1/FY2021-settlement_yamagata.json"
     },
     "福島県": {
      "expected": 59,
@@ -549,7 +549,7 @@
      "revenue_ok": 59,
      "required_ok": 59,
      "all_checks_ok": 59,
-     "file": "data/FY2021-settlement_fukushima.json"
+     "file": "layer1/FY2021-settlement_fukushima.json"
     },
     "茨城県": {
      "expected": 44,
@@ -559,7 +559,7 @@
      "revenue_ok": 44,
      "required_ok": 44,
      "all_checks_ok": 44,
-     "file": "data/FY2021-settlement_ibaraki.json"
+     "file": "layer1/FY2021-settlement_ibaraki.json"
     },
     "栃木県": {
      "expected": 25,
@@ -569,7 +569,7 @@
      "revenue_ok": 25,
      "required_ok": 25,
      "all_checks_ok": 25,
-     "file": "data/FY2021-settlement_tochigi.json"
+     "file": "layer1/FY2021-settlement_tochigi.json"
     },
     "群馬県": {
      "expected": 35,
@@ -579,7 +579,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2021-settlement_gunma.json"
+     "file": "layer1/FY2021-settlement_gunma.json"
     },
     "埼玉県": {
      "expected": 63,
@@ -589,7 +589,7 @@
      "revenue_ok": 63,
      "required_ok": 63,
      "all_checks_ok": 63,
-     "file": "data/FY2021-settlement_saitama.json"
+     "file": "layer1/FY2021-settlement_saitama.json"
     },
     "千葉県": {
      "expected": 54,
@@ -599,7 +599,7 @@
      "revenue_ok": 54,
      "required_ok": 54,
      "all_checks_ok": 54,
-     "file": "data/FY2021-settlement_chiba.json"
+     "file": "layer1/FY2021-settlement_chiba.json"
     },
     "東京都": {
      "expected": 62,
@@ -609,7 +609,7 @@
      "revenue_ok": 62,
      "required_ok": 62,
      "all_checks_ok": 62,
-     "file": "data/FY2021-settlement_tokyo.json"
+     "file": "layer1/FY2021-settlement_tokyo.json"
     },
     "神奈川県": {
      "expected": 33,
@@ -619,7 +619,7 @@
      "revenue_ok": 33,
      "required_ok": 33,
      "all_checks_ok": 33,
-     "file": "data/FY2021-settlement_kanagawa.json"
+     "file": "layer1/FY2021-settlement_kanagawa.json"
     },
     "新潟県": {
      "expected": 30,
@@ -629,7 +629,7 @@
      "revenue_ok": 30,
      "required_ok": 30,
      "all_checks_ok": 30,
-     "file": "data/FY2021-settlement_niigata.json"
+     "file": "layer1/FY2021-settlement_niigata.json"
     },
     "富山県": {
      "expected": 15,
@@ -639,7 +639,7 @@
      "revenue_ok": 15,
      "required_ok": 15,
      "all_checks_ok": 15,
-     "file": "data/FY2021-settlement_toyama.json"
+     "file": "layer1/FY2021-settlement_toyama.json"
     },
     "石川県": {
      "expected": 19,
@@ -649,7 +649,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2021-settlement_ishikawa.json"
+     "file": "layer1/FY2021-settlement_ishikawa.json"
     },
     "福井県": {
      "expected": 17,
@@ -659,7 +659,7 @@
      "revenue_ok": 17,
      "required_ok": 17,
      "all_checks_ok": 17,
-     "file": "data/FY2021-settlement_fukui.json"
+     "file": "layer1/FY2021-settlement_fukui.json"
     },
     "山梨県": {
      "expected": 27,
@@ -669,7 +669,7 @@
      "revenue_ok": 27,
      "required_ok": 27,
      "all_checks_ok": 27,
-     "file": "data/FY2021-settlement_yamanashi.json"
+     "file": "layer1/FY2021-settlement_yamanashi.json"
     },
     "長野県": {
      "expected": 77,
@@ -679,7 +679,7 @@
      "revenue_ok": 77,
      "required_ok": 77,
      "all_checks_ok": 77,
-     "file": "data/FY2021-settlement_nagano.json"
+     "file": "layer1/FY2021-settlement_nagano.json"
     },
     "岐阜県": {
      "expected": 42,
@@ -689,7 +689,7 @@
      "revenue_ok": 42,
      "required_ok": 42,
      "all_checks_ok": 42,
-     "file": "data/FY2021-settlement_gifu.json"
+     "file": "layer1/FY2021-settlement_gifu.json"
     },
     "静岡県": {
      "expected": 35,
@@ -699,7 +699,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2021-settlement_shizuoka.json"
+     "file": "layer1/FY2021-settlement_shizuoka.json"
     },
     "愛知県": {
      "expected": 54,
@@ -709,7 +709,7 @@
      "revenue_ok": 54,
      "required_ok": 54,
      "all_checks_ok": 54,
-     "file": "data/FY2021-settlement_aichi.json"
+     "file": "layer1/FY2021-settlement_aichi.json"
     },
     "三重県": {
      "expected": 29,
@@ -719,7 +719,7 @@
      "revenue_ok": 29,
      "required_ok": 29,
      "all_checks_ok": 29,
-     "file": "data/FY2021-settlement_mie.json"
+     "file": "layer1/FY2021-settlement_mie.json"
     },
     "滋賀県": {
      "expected": 19,
@@ -729,7 +729,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2021-settlement_shiga.json"
+     "file": "layer1/FY2021-settlement_shiga.json"
     },
     "京都府": {
      "expected": 26,
@@ -739,7 +739,7 @@
      "revenue_ok": 26,
      "required_ok": 26,
      "all_checks_ok": 26,
-     "file": "data/FY2021-settlement_kyoto.json"
+     "file": "layer1/FY2021-settlement_kyoto.json"
     },
     "大阪府": {
      "expected": 43,
@@ -749,7 +749,7 @@
      "revenue_ok": 43,
      "required_ok": 43,
      "all_checks_ok": 43,
-     "file": "data/FY2021-settlement_osaka.json"
+     "file": "layer1/FY2021-settlement_osaka.json"
     },
     "兵庫県": {
      "expected": 41,
@@ -759,7 +759,7 @@
      "revenue_ok": 40,
      "required_ok": 41,
      "all_checks_ok": 41,
-     "file": "data/FY2021-settlement_hyogo.json"
+     "file": "layer1/FY2021-settlement_hyogo.json"
     },
     "奈良県": {
      "expected": 39,
@@ -769,7 +769,7 @@
      "revenue_ok": 39,
      "required_ok": 39,
      "all_checks_ok": 39,
-     "file": "data/FY2021-settlement_nara.json"
+     "file": "layer1/FY2021-settlement_nara.json"
     },
     "和歌山県": {
      "expected": 30,
@@ -779,7 +779,7 @@
      "revenue_ok": 30,
      "required_ok": 30,
      "all_checks_ok": 30,
-     "file": "data/FY2021-settlement_wakayama.json"
+     "file": "layer1/FY2021-settlement_wakayama.json"
     },
     "鳥取県": {
      "expected": 19,
@@ -789,7 +789,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2021-settlement_tottori.json"
+     "file": "layer1/FY2021-settlement_tottori.json"
     },
     "島根県": {
      "expected": 19,
@@ -799,7 +799,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2021-settlement_shimane.json"
+     "file": "layer1/FY2021-settlement_shimane.json"
     },
     "岡山県": {
      "expected": 27,
@@ -809,7 +809,7 @@
      "revenue_ok": 27,
      "required_ok": 27,
      "all_checks_ok": 27,
-     "file": "data/FY2021-settlement_okayama.json"
+     "file": "layer1/FY2021-settlement_okayama.json"
     },
     "広島県": {
      "expected": 23,
@@ -819,7 +819,7 @@
      "revenue_ok": 23,
      "required_ok": 23,
      "all_checks_ok": 23,
-     "file": "data/FY2021-settlement_hiroshima.json"
+     "file": "layer1/FY2021-settlement_hiroshima.json"
     },
     "山口県": {
      "expected": 19,
@@ -829,7 +829,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2021-settlement_yamaguchi.json"
+     "file": "layer1/FY2021-settlement_yamaguchi.json"
     },
     "徳島県": {
      "expected": 24,
@@ -839,7 +839,7 @@
      "revenue_ok": 24,
      "required_ok": 24,
      "all_checks_ok": 24,
-     "file": "data/FY2021-settlement_tokushima.json"
+     "file": "layer1/FY2021-settlement_tokushima.json"
     },
     "香川県": {
      "expected": 17,
@@ -849,7 +849,7 @@
      "revenue_ok": 17,
      "required_ok": 17,
      "all_checks_ok": 17,
-     "file": "data/FY2021-settlement_kagawa.json"
+     "file": "layer1/FY2021-settlement_kagawa.json"
     },
     "愛媛県": {
      "expected": 20,
@@ -859,7 +859,7 @@
      "revenue_ok": 20,
      "required_ok": 20,
      "all_checks_ok": 20,
-     "file": "data/FY2021-settlement_ehime.json"
+     "file": "layer1/FY2021-settlement_ehime.json"
     },
     "高知県": {
      "expected": 34,
@@ -869,7 +869,7 @@
      "revenue_ok": 34,
      "required_ok": 34,
      "all_checks_ok": 34,
-     "file": "data/FY2021-settlement_kochi.json"
+     "file": "layer1/FY2021-settlement_kochi.json"
     },
     "福岡県": {
      "expected": 60,
@@ -879,7 +879,7 @@
      "revenue_ok": 60,
      "required_ok": 60,
      "all_checks_ok": 60,
-     "file": "data/FY2021-settlement_fukuoka.json"
+     "file": "layer1/FY2021-settlement_fukuoka.json"
     },
     "佐賀県": {
      "expected": 20,
@@ -889,7 +889,7 @@
      "revenue_ok": 20,
      "required_ok": 20,
      "all_checks_ok": 20,
-     "file": "data/FY2021-settlement_saga.json"
+     "file": "layer1/FY2021-settlement_saga.json"
     },
     "長崎県": {
      "expected": 21,
@@ -899,7 +899,7 @@
      "revenue_ok": 21,
      "required_ok": 21,
      "all_checks_ok": 21,
-     "file": "data/FY2021-settlement_nagasaki.json"
+     "file": "layer1/FY2021-settlement_nagasaki.json"
     },
     "熊本県": {
      "expected": 45,
@@ -909,7 +909,7 @@
      "revenue_ok": 45,
      "required_ok": 45,
      "all_checks_ok": 45,
-     "file": "data/FY2021-settlement_kumamoto.json"
+     "file": "layer1/FY2021-settlement_kumamoto.json"
     },
     "大分県": {
      "expected": 18,
@@ -919,7 +919,7 @@
      "revenue_ok": 18,
      "required_ok": 18,
      "all_checks_ok": 18,
-     "file": "data/FY2021-settlement_oita.json"
+     "file": "layer1/FY2021-settlement_oita.json"
     },
     "宮崎県": {
      "expected": 26,
@@ -929,7 +929,7 @@
      "revenue_ok": 26,
      "required_ok": 26,
      "all_checks_ok": 26,
-     "file": "data/FY2021-settlement_miyazaki.json"
+     "file": "layer1/FY2021-settlement_miyazaki.json"
     },
     "鹿児島県": {
      "expected": 43,
@@ -939,7 +939,7 @@
      "revenue_ok": 43,
      "required_ok": 43,
      "all_checks_ok": 43,
-     "file": "data/FY2021-settlement_kagoshima.json"
+     "file": "layer1/FY2021-settlement_kagoshima.json"
     },
     "沖縄県": {
      "expected": 41,
@@ -949,7 +949,7 @@
      "revenue_ok": 41,
      "required_ok": 41,
      "all_checks_ok": 41,
-     "file": "data/FY2021-settlement_okinawa.json"
+     "file": "layer1/FY2021-settlement_okinawa.json"
     }
    }
   },
@@ -965,7 +965,7 @@
      "revenue_ok": 179,
      "required_ok": 179,
      "all_checks_ok": 179,
-     "file": "data/FY2022-settlement_hokkaido.json"
+     "file": "layer1/FY2022-settlement_hokkaido.json"
     },
     "青森県": {
      "expected": 40,
@@ -975,7 +975,7 @@
      "revenue_ok": 40,
      "required_ok": 40,
      "all_checks_ok": 40,
-     "file": "data/FY2022-settlement_aomori.json"
+     "file": "layer1/FY2022-settlement_aomori.json"
     },
     "岩手県": {
      "expected": 33,
@@ -985,7 +985,7 @@
      "revenue_ok": 33,
      "required_ok": 33,
      "all_checks_ok": 33,
-     "file": "data/FY2022-settlement_iwate.json"
+     "file": "layer1/FY2022-settlement_iwate.json"
     },
     "宮城県": {
      "expected": 35,
@@ -995,7 +995,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2022-settlement_miyagi.json"
+     "file": "layer1/FY2022-settlement_miyagi.json"
     },
     "秋田県": {
      "expected": 25,
@@ -1005,7 +1005,7 @@
      "revenue_ok": 25,
      "required_ok": 25,
      "all_checks_ok": 25,
-     "file": "data/FY2022-settlement_akita.json"
+     "file": "layer1/FY2022-settlement_akita.json"
     },
     "山形県": {
      "expected": 35,
@@ -1015,7 +1015,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2022-settlement_yamagata.json"
+     "file": "layer1/FY2022-settlement_yamagata.json"
     },
     "福島県": {
      "expected": 59,
@@ -1025,7 +1025,7 @@
      "revenue_ok": 59,
      "required_ok": 59,
      "all_checks_ok": 59,
-     "file": "data/FY2022-settlement_fukushima.json"
+     "file": "layer1/FY2022-settlement_fukushima.json"
     },
     "茨城県": {
      "expected": 44,
@@ -1035,7 +1035,7 @@
      "revenue_ok": 44,
      "required_ok": 44,
      "all_checks_ok": 44,
-     "file": "data/FY2022-settlement_ibaraki.json"
+     "file": "layer1/FY2022-settlement_ibaraki.json"
     },
     "栃木県": {
      "expected": 25,
@@ -1045,7 +1045,7 @@
      "revenue_ok": 25,
      "required_ok": 25,
      "all_checks_ok": 25,
-     "file": "data/FY2022-settlement_tochigi.json"
+     "file": "layer1/FY2022-settlement_tochigi.json"
     },
     "群馬県": {
      "expected": 35,
@@ -1055,7 +1055,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2022-settlement_gunma.json"
+     "file": "layer1/FY2022-settlement_gunma.json"
     },
     "埼玉県": {
      "expected": 63,
@@ -1065,7 +1065,7 @@
      "revenue_ok": 63,
      "required_ok": 63,
      "all_checks_ok": 63,
-     "file": "data/FY2022-settlement_saitama.json"
+     "file": "layer1/FY2022-settlement_saitama.json"
     },
     "千葉県": {
      "expected": 54,
@@ -1075,7 +1075,7 @@
      "revenue_ok": 54,
      "required_ok": 54,
      "all_checks_ok": 54,
-     "file": "data/FY2022-settlement_chiba.json"
+     "file": "layer1/FY2022-settlement_chiba.json"
     },
     "東京都": {
      "expected": 62,
@@ -1085,7 +1085,7 @@
      "revenue_ok": 62,
      "required_ok": 62,
      "all_checks_ok": 62,
-     "file": "data/FY2022-settlement_tokyo.json"
+     "file": "layer1/FY2022-settlement_tokyo.json"
     },
     "神奈川県": {
      "expected": 33,
@@ -1095,7 +1095,7 @@
      "revenue_ok": 33,
      "required_ok": 33,
      "all_checks_ok": 33,
-     "file": "data/FY2022-settlement_kanagawa.json"
+     "file": "layer1/FY2022-settlement_kanagawa.json"
     },
     "新潟県": {
      "expected": 30,
@@ -1105,7 +1105,7 @@
      "revenue_ok": 30,
      "required_ok": 30,
      "all_checks_ok": 30,
-     "file": "data/FY2022-settlement_niigata.json"
+     "file": "layer1/FY2022-settlement_niigata.json"
     },
     "富山県": {
      "expected": 15,
@@ -1115,7 +1115,7 @@
      "revenue_ok": 15,
      "required_ok": 15,
      "all_checks_ok": 15,
-     "file": "data/FY2022-settlement_toyama.json"
+     "file": "layer1/FY2022-settlement_toyama.json"
     },
     "石川県": {
      "expected": 19,
@@ -1125,7 +1125,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2022-settlement_ishikawa.json"
+     "file": "layer1/FY2022-settlement_ishikawa.json"
     },
     "福井県": {
      "expected": 17,
@@ -1135,7 +1135,7 @@
      "revenue_ok": 17,
      "required_ok": 17,
      "all_checks_ok": 17,
-     "file": "data/FY2022-settlement_fukui.json"
+     "file": "layer1/FY2022-settlement_fukui.json"
     },
     "山梨県": {
      "expected": 27,
@@ -1145,7 +1145,7 @@
      "revenue_ok": 27,
      "required_ok": 27,
      "all_checks_ok": 27,
-     "file": "data/FY2022-settlement_yamanashi.json"
+     "file": "layer1/FY2022-settlement_yamanashi.json"
     },
     "長野県": {
      "expected": 77,
@@ -1155,7 +1155,7 @@
      "revenue_ok": 77,
      "required_ok": 77,
      "all_checks_ok": 77,
-     "file": "data/FY2022-settlement_nagano.json"
+     "file": "layer1/FY2022-settlement_nagano.json"
     },
     "岐阜県": {
      "expected": 42,
@@ -1165,7 +1165,7 @@
      "revenue_ok": 42,
      "required_ok": 42,
      "all_checks_ok": 42,
-     "file": "data/FY2022-settlement_gifu.json"
+     "file": "layer1/FY2022-settlement_gifu.json"
     },
     "静岡県": {
      "expected": 35,
@@ -1175,7 +1175,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2022-settlement_shizuoka.json"
+     "file": "layer1/FY2022-settlement_shizuoka.json"
     },
     "愛知県": {
      "expected": 54,
@@ -1185,7 +1185,7 @@
      "revenue_ok": 54,
      "required_ok": 54,
      "all_checks_ok": 54,
-     "file": "data/FY2022-settlement_aichi.json"
+     "file": "layer1/FY2022-settlement_aichi.json"
     },
     "三重県": {
      "expected": 29,
@@ -1195,7 +1195,7 @@
      "revenue_ok": 29,
      "required_ok": 29,
      "all_checks_ok": 29,
-     "file": "data/FY2022-settlement_mie.json"
+     "file": "layer1/FY2022-settlement_mie.json"
     },
     "滋賀県": {
      "expected": 19,
@@ -1205,7 +1205,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2022-settlement_shiga.json"
+     "file": "layer1/FY2022-settlement_shiga.json"
     },
     "京都府": {
      "expected": 26,
@@ -1215,7 +1215,7 @@
      "revenue_ok": 26,
      "required_ok": 26,
      "all_checks_ok": 26,
-     "file": "data/FY2022-settlement_kyoto.json"
+     "file": "layer1/FY2022-settlement_kyoto.json"
     },
     "大阪府": {
      "expected": 43,
@@ -1225,7 +1225,7 @@
      "revenue_ok": 43,
      "required_ok": 43,
      "all_checks_ok": 43,
-     "file": "data/FY2022-settlement_osaka.json"
+     "file": "layer1/FY2022-settlement_osaka.json"
     },
     "兵庫県": {
      "expected": 41,
@@ -1235,7 +1235,7 @@
      "revenue_ok": 41,
      "required_ok": 41,
      "all_checks_ok": 41,
-     "file": "data/FY2022-settlement_hyogo.json"
+     "file": "layer1/FY2022-settlement_hyogo.json"
     },
     "奈良県": {
      "expected": 39,
@@ -1245,7 +1245,7 @@
      "revenue_ok": 39,
      "required_ok": 39,
      "all_checks_ok": 39,
-     "file": "data/FY2022-settlement_nara.json"
+     "file": "layer1/FY2022-settlement_nara.json"
     },
     "和歌山県": {
      "expected": 30,
@@ -1255,7 +1255,7 @@
      "revenue_ok": 30,
      "required_ok": 30,
      "all_checks_ok": 30,
-     "file": "data/FY2022-settlement_wakayama.json"
+     "file": "layer1/FY2022-settlement_wakayama.json"
     },
     "鳥取県": {
      "expected": 19,
@@ -1265,7 +1265,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2022-settlement_tottori.json"
+     "file": "layer1/FY2022-settlement_tottori.json"
     },
     "島根県": {
      "expected": 19,
@@ -1275,7 +1275,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2022-settlement_shimane.json"
+     "file": "layer1/FY2022-settlement_shimane.json"
     },
     "岡山県": {
      "expected": 27,
@@ -1285,7 +1285,7 @@
      "revenue_ok": 27,
      "required_ok": 27,
      "all_checks_ok": 27,
-     "file": "data/FY2022-settlement_okayama.json"
+     "file": "layer1/FY2022-settlement_okayama.json"
     },
     "広島県": {
      "expected": 23,
@@ -1295,7 +1295,7 @@
      "revenue_ok": 23,
      "required_ok": 23,
      "all_checks_ok": 23,
-     "file": "data/FY2022-settlement_hiroshima.json"
+     "file": "layer1/FY2022-settlement_hiroshima.json"
     },
     "山口県": {
      "expected": 19,
@@ -1305,7 +1305,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2022-settlement_yamaguchi.json"
+     "file": "layer1/FY2022-settlement_yamaguchi.json"
     },
     "徳島県": {
      "expected": 24,
@@ -1315,7 +1315,7 @@
      "revenue_ok": 24,
      "required_ok": 24,
      "all_checks_ok": 24,
-     "file": "data/FY2022-settlement_tokushima.json"
+     "file": "layer1/FY2022-settlement_tokushima.json"
     },
     "香川県": {
      "expected": 17,
@@ -1325,7 +1325,7 @@
      "revenue_ok": 17,
      "required_ok": 17,
      "all_checks_ok": 17,
-     "file": "data/FY2022-settlement_kagawa.json"
+     "file": "layer1/FY2022-settlement_kagawa.json"
     },
     "愛媛県": {
      "expected": 20,
@@ -1335,7 +1335,7 @@
      "revenue_ok": 20,
      "required_ok": 20,
      "all_checks_ok": 20,
-     "file": "data/FY2022-settlement_ehime.json"
+     "file": "layer1/FY2022-settlement_ehime.json"
     },
     "高知県": {
      "expected": 34,
@@ -1345,7 +1345,7 @@
      "revenue_ok": 34,
      "required_ok": 34,
      "all_checks_ok": 34,
-     "file": "data/FY2022-settlement_kochi.json"
+     "file": "layer1/FY2022-settlement_kochi.json"
     },
     "福岡県": {
      "expected": 60,
@@ -1355,7 +1355,7 @@
      "revenue_ok": 60,
      "required_ok": 60,
      "all_checks_ok": 60,
-     "file": "data/FY2022-settlement_fukuoka.json"
+     "file": "layer1/FY2022-settlement_fukuoka.json"
     },
     "佐賀県": {
      "expected": 20,
@@ -1365,7 +1365,7 @@
      "revenue_ok": 20,
      "required_ok": 20,
      "all_checks_ok": 20,
-     "file": "data/FY2022-settlement_saga.json"
+     "file": "layer1/FY2022-settlement_saga.json"
     },
     "長崎県": {
      "expected": 21,
@@ -1375,7 +1375,7 @@
      "revenue_ok": 21,
      "required_ok": 21,
      "all_checks_ok": 21,
-     "file": "data/FY2022-settlement_nagasaki.json"
+     "file": "layer1/FY2022-settlement_nagasaki.json"
     },
     "熊本県": {
      "expected": 45,
@@ -1385,7 +1385,7 @@
      "revenue_ok": 45,
      "required_ok": 45,
      "all_checks_ok": 45,
-     "file": "data/FY2022-settlement_kumamoto.json"
+     "file": "layer1/FY2022-settlement_kumamoto.json"
     },
     "大分県": {
      "expected": 18,
@@ -1395,7 +1395,7 @@
      "revenue_ok": 18,
      "required_ok": 18,
      "all_checks_ok": 18,
-     "file": "data/FY2022-settlement_oita.json"
+     "file": "layer1/FY2022-settlement_oita.json"
     },
     "宮崎県": {
      "expected": 26,
@@ -1405,7 +1405,7 @@
      "revenue_ok": 26,
      "required_ok": 26,
      "all_checks_ok": 26,
-     "file": "data/FY2022-settlement_miyazaki.json"
+     "file": "layer1/FY2022-settlement_miyazaki.json"
     },
     "鹿児島県": {
      "expected": 43,
@@ -1415,7 +1415,7 @@
      "revenue_ok": 43,
      "required_ok": 43,
      "all_checks_ok": 43,
-     "file": "data/FY2022-settlement_kagoshima.json"
+     "file": "layer1/FY2022-settlement_kagoshima.json"
     },
     "沖縄県": {
      "expected": 41,
@@ -1425,7 +1425,7 @@
      "revenue_ok": 41,
      "required_ok": 41,
      "all_checks_ok": 41,
-     "file": "data/FY2022-settlement_okinawa.json"
+     "file": "layer1/FY2022-settlement_okinawa.json"
     }
    }
   },
@@ -1441,7 +1441,7 @@
      "revenue_ok": 179,
      "required_ok": 179,
      "all_checks_ok": 179,
-     "file": "data/FY2023-settlement_hokkaido.json"
+     "file": "layer1/FY2023-settlement_hokkaido.json"
     },
     "青森県": {
      "expected": 40,
@@ -1451,7 +1451,7 @@
      "revenue_ok": 40,
      "required_ok": 40,
      "all_checks_ok": 40,
-     "file": "data/FY2023-settlement_aomori.json"
+     "file": "layer1/FY2023-settlement_aomori.json"
     },
     "岩手県": {
      "expected": 33,
@@ -1461,7 +1461,7 @@
      "revenue_ok": 33,
      "required_ok": 33,
      "all_checks_ok": 33,
-     "file": "data/FY2023-settlement_iwate.json"
+     "file": "layer1/FY2023-settlement_iwate.json"
     },
     "宮城県": {
      "expected": 35,
@@ -1471,7 +1471,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2023-settlement_miyagi.json"
+     "file": "layer1/FY2023-settlement_miyagi.json"
     },
     "秋田県": {
      "expected": 25,
@@ -1481,7 +1481,7 @@
      "revenue_ok": 25,
      "required_ok": 25,
      "all_checks_ok": 25,
-     "file": "data/FY2023-settlement_akita.json"
+     "file": "layer1/FY2023-settlement_akita.json"
     },
     "山形県": {
      "expected": 35,
@@ -1491,7 +1491,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2023-settlement_yamagata.json"
+     "file": "layer1/FY2023-settlement_yamagata.json"
     },
     "福島県": {
      "expected": 59,
@@ -1501,7 +1501,7 @@
      "revenue_ok": 59,
      "required_ok": 59,
      "all_checks_ok": 59,
-     "file": "data/FY2023-settlement_fukushima.json"
+     "file": "layer1/FY2023-settlement_fukushima.json"
     },
     "茨城県": {
      "expected": 44,
@@ -1511,7 +1511,7 @@
      "revenue_ok": 44,
      "required_ok": 44,
      "all_checks_ok": 44,
-     "file": "data/FY2023-settlement_ibaraki.json"
+     "file": "layer1/FY2023-settlement_ibaraki.json"
     },
     "栃木県": {
      "expected": 25,
@@ -1521,7 +1521,7 @@
      "revenue_ok": 25,
      "required_ok": 25,
      "all_checks_ok": 25,
-     "file": "data/FY2023-settlement_tochigi.json"
+     "file": "layer1/FY2023-settlement_tochigi.json"
     },
     "群馬県": {
      "expected": 35,
@@ -1531,7 +1531,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2023-settlement_gunma.json"
+     "file": "layer1/FY2023-settlement_gunma.json"
     },
     "埼玉県": {
      "expected": 63,
@@ -1541,7 +1541,7 @@
      "revenue_ok": 63,
      "required_ok": 63,
      "all_checks_ok": 63,
-     "file": "data/FY2023-settlement_saitama.json"
+     "file": "layer1/FY2023-settlement_saitama.json"
     },
     "千葉県": {
      "expected": 54,
@@ -1551,7 +1551,7 @@
      "revenue_ok": 54,
      "required_ok": 54,
      "all_checks_ok": 54,
-     "file": "data/FY2023-settlement_chiba.json"
+     "file": "layer1/FY2023-settlement_chiba.json"
     },
     "東京都": {
      "expected": 62,
@@ -1561,7 +1561,7 @@
      "revenue_ok": 62,
      "required_ok": 62,
      "all_checks_ok": 62,
-     "file": "data/FY2023-settlement_tokyo.json"
+     "file": "layer1/FY2023-settlement_tokyo.json"
     },
     "神奈川県": {
      "expected": 33,
@@ -1571,7 +1571,7 @@
      "revenue_ok": 33,
      "required_ok": 33,
      "all_checks_ok": 33,
-     "file": "data/FY2023-settlement_kanagawa.json"
+     "file": "layer1/FY2023-settlement_kanagawa.json"
     },
     "新潟県": {
      "expected": 30,
@@ -1581,7 +1581,7 @@
      "revenue_ok": 30,
      "required_ok": 30,
      "all_checks_ok": 30,
-     "file": "data/FY2023-settlement_niigata.json"
+     "file": "layer1/FY2023-settlement_niigata.json"
     },
     "富山県": {
      "expected": 15,
@@ -1591,7 +1591,7 @@
      "revenue_ok": 15,
      "required_ok": 15,
      "all_checks_ok": 15,
-     "file": "data/FY2023-settlement_toyama.json"
+     "file": "layer1/FY2023-settlement_toyama.json"
     },
     "石川県": {
      "expected": 19,
@@ -1601,7 +1601,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2023-settlement_ishikawa.json"
+     "file": "layer1/FY2023-settlement_ishikawa.json"
     },
     "福井県": {
      "expected": 17,
@@ -1611,7 +1611,7 @@
      "revenue_ok": 17,
      "required_ok": 17,
      "all_checks_ok": 17,
-     "file": "data/FY2023-settlement_fukui.json"
+     "file": "layer1/FY2023-settlement_fukui.json"
     },
     "山梨県": {
      "expected": 27,
@@ -1621,7 +1621,7 @@
      "revenue_ok": 27,
      "required_ok": 27,
      "all_checks_ok": 27,
-     "file": "data/FY2023-settlement_yamanashi.json"
+     "file": "layer1/FY2023-settlement_yamanashi.json"
     },
     "長野県": {
      "expected": 77,
@@ -1631,7 +1631,7 @@
      "revenue_ok": 77,
      "required_ok": 77,
      "all_checks_ok": 77,
-     "file": "data/FY2023-settlement_nagano.json"
+     "file": "layer1/FY2023-settlement_nagano.json"
     },
     "岐阜県": {
      "expected": 42,
@@ -1641,7 +1641,7 @@
      "revenue_ok": 42,
      "required_ok": 42,
      "all_checks_ok": 42,
-     "file": "data/FY2023-settlement_gifu.json"
+     "file": "layer1/FY2023-settlement_gifu.json"
     },
     "静岡県": {
      "expected": 35,
@@ -1651,7 +1651,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2023-settlement_shizuoka.json"
+     "file": "layer1/FY2023-settlement_shizuoka.json"
     },
     "愛知県": {
      "expected": 54,
@@ -1661,7 +1661,7 @@
      "revenue_ok": 54,
      "required_ok": 54,
      "all_checks_ok": 54,
-     "file": "data/FY2023-settlement_aichi.json"
+     "file": "layer1/FY2023-settlement_aichi.json"
     },
     "三重県": {
      "expected": 29,
@@ -1671,7 +1671,7 @@
      "revenue_ok": 28,
      "required_ok": 29,
      "all_checks_ok": 28,
-     "file": "data/FY2023-settlement_mie.json"
+     "file": "layer1/FY2023-settlement_mie.json"
     },
     "滋賀県": {
      "expected": 19,
@@ -1681,7 +1681,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2023-settlement_shiga.json"
+     "file": "layer1/FY2023-settlement_shiga.json"
     },
     "京都府": {
      "expected": 26,
@@ -1691,7 +1691,7 @@
      "revenue_ok": 26,
      "required_ok": 26,
      "all_checks_ok": 26,
-     "file": "data/FY2023-settlement_kyoto.json"
+     "file": "layer1/FY2023-settlement_kyoto.json"
     },
     "大阪府": {
      "expected": 43,
@@ -1701,7 +1701,7 @@
      "revenue_ok": 43,
      "required_ok": 43,
      "all_checks_ok": 43,
-     "file": "data/FY2023-settlement_osaka.json"
+     "file": "layer1/FY2023-settlement_osaka.json"
     },
     "兵庫県": {
      "expected": 41,
@@ -1711,7 +1711,7 @@
      "revenue_ok": 41,
      "required_ok": 41,
      "all_checks_ok": 41,
-     "file": "data/FY2023-settlement_hyogo.json"
+     "file": "layer1/FY2023-settlement_hyogo.json"
     },
     "奈良県": {
      "expected": 39,
@@ -1721,7 +1721,7 @@
      "revenue_ok": 39,
      "required_ok": 39,
      "all_checks_ok": 39,
-     "file": "data/FY2023-settlement_nara.json"
+     "file": "layer1/FY2023-settlement_nara.json"
     },
     "和歌山県": {
      "expected": 30,
@@ -1731,7 +1731,7 @@
      "revenue_ok": 30,
      "required_ok": 30,
      "all_checks_ok": 30,
-     "file": "data/FY2023-settlement_wakayama.json"
+     "file": "layer1/FY2023-settlement_wakayama.json"
     },
     "鳥取県": {
      "expected": 19,
@@ -1741,7 +1741,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2023-settlement_tottori.json"
+     "file": "layer1/FY2023-settlement_tottori.json"
     },
     "島根県": {
      "expected": 19,
@@ -1751,7 +1751,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2023-settlement_shimane.json"
+     "file": "layer1/FY2023-settlement_shimane.json"
     },
     "岡山県": {
      "expected": 27,
@@ -1761,7 +1761,7 @@
      "revenue_ok": 27,
      "required_ok": 27,
      "all_checks_ok": 27,
-     "file": "data/FY2023-settlement_okayama.json"
+     "file": "layer1/FY2023-settlement_okayama.json"
     },
     "広島県": {
      "expected": 23,
@@ -1771,7 +1771,7 @@
      "revenue_ok": 23,
      "required_ok": 23,
      "all_checks_ok": 23,
-     "file": "data/FY2023-settlement_hiroshima.json"
+     "file": "layer1/FY2023-settlement_hiroshima.json"
     },
     "山口県": {
      "expected": 19,
@@ -1781,7 +1781,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2023-settlement_yamaguchi.json"
+     "file": "layer1/FY2023-settlement_yamaguchi.json"
     },
     "徳島県": {
      "expected": 24,
@@ -1791,7 +1791,7 @@
      "revenue_ok": 24,
      "required_ok": 24,
      "all_checks_ok": 24,
-     "file": "data/FY2023-settlement_tokushima.json"
+     "file": "layer1/FY2023-settlement_tokushima.json"
     },
     "香川県": {
      "expected": 17,
@@ -1801,7 +1801,7 @@
      "revenue_ok": 17,
      "required_ok": 17,
      "all_checks_ok": 17,
-     "file": "data/FY2023-settlement_kagawa.json"
+     "file": "layer1/FY2023-settlement_kagawa.json"
     },
     "愛媛県": {
      "expected": 20,
@@ -1811,7 +1811,7 @@
      "revenue_ok": 20,
      "required_ok": 20,
      "all_checks_ok": 20,
-     "file": "data/FY2023-settlement_ehime.json"
+     "file": "layer1/FY2023-settlement_ehime.json"
     },
     "高知県": {
      "expected": 34,
@@ -1821,7 +1821,7 @@
      "revenue_ok": 34,
      "required_ok": 34,
      "all_checks_ok": 34,
-     "file": "data/FY2023-settlement_kochi.json"
+     "file": "layer1/FY2023-settlement_kochi.json"
     },
     "福岡県": {
      "expected": 60,
@@ -1831,7 +1831,7 @@
      "revenue_ok": 60,
      "required_ok": 60,
      "all_checks_ok": 60,
-     "file": "data/FY2023-settlement_fukuoka.json"
+     "file": "layer1/FY2023-settlement_fukuoka.json"
     },
     "佐賀県": {
      "expected": 20,
@@ -1841,7 +1841,7 @@
      "revenue_ok": 20,
      "required_ok": 20,
      "all_checks_ok": 20,
-     "file": "data/FY2023-settlement_saga.json"
+     "file": "layer1/FY2023-settlement_saga.json"
     },
     "長崎県": {
      "expected": 21,
@@ -1851,7 +1851,7 @@
      "revenue_ok": 21,
      "required_ok": 21,
      "all_checks_ok": 21,
-     "file": "data/FY2023-settlement_nagasaki.json"
+     "file": "layer1/FY2023-settlement_nagasaki.json"
     },
     "熊本県": {
      "expected": 45,
@@ -1861,7 +1861,7 @@
      "revenue_ok": 45,
      "required_ok": 45,
      "all_checks_ok": 45,
-     "file": "data/FY2023-settlement_kumamoto.json"
+     "file": "layer1/FY2023-settlement_kumamoto.json"
     },
     "大分県": {
      "expected": 18,
@@ -1871,7 +1871,7 @@
      "revenue_ok": 18,
      "required_ok": 18,
      "all_checks_ok": 18,
-     "file": "data/FY2023-settlement_oita.json"
+     "file": "layer1/FY2023-settlement_oita.json"
     },
     "宮崎県": {
      "expected": 26,
@@ -1881,7 +1881,7 @@
      "revenue_ok": 26,
      "required_ok": 26,
      "all_checks_ok": 26,
-     "file": "data/FY2023-settlement_miyazaki.json"
+     "file": "layer1/FY2023-settlement_miyazaki.json"
     },
     "鹿児島県": {
      "expected": 43,
@@ -1891,7 +1891,7 @@
      "revenue_ok": 43,
      "required_ok": 43,
      "all_checks_ok": 43,
-     "file": "data/FY2023-settlement_kagoshima.json"
+     "file": "layer1/FY2023-settlement_kagoshima.json"
     },
     "沖縄県": {
      "expected": 41,
@@ -1901,7 +1901,7 @@
      "revenue_ok": 40,
      "required_ok": 41,
      "all_checks_ok": 41,
-     "file": "data/FY2023-settlement_okinawa.json"
+     "file": "layer1/FY2023-settlement_okinawa.json"
     }
    }
   },
@@ -1917,7 +1917,7 @@
      "revenue_ok": 178,
      "required_ok": 179,
      "all_checks_ok": 179,
-     "file": "data/FY2024-settlement_hokkaido.json"
+     "file": "layer1/FY2024-settlement_hokkaido.json"
     },
     "青森県": {
      "expected": 40,
@@ -1927,7 +1927,7 @@
      "revenue_ok": 40,
      "required_ok": 40,
      "all_checks_ok": 40,
-     "file": "data/FY2024-settlement_aomori.json"
+     "file": "layer1/FY2024-settlement_aomori.json"
     },
     "岩手県": {
      "expected": 33,
@@ -1937,7 +1937,7 @@
      "revenue_ok": 33,
      "required_ok": 33,
      "all_checks_ok": 33,
-     "file": "data/FY2024-settlement_iwate.json"
+     "file": "layer1/FY2024-settlement_iwate.json"
     },
     "宮城県": {
      "expected": 35,
@@ -1947,7 +1947,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2024-settlement_miyagi.json"
+     "file": "layer1/FY2024-settlement_miyagi.json"
     },
     "秋田県": {
      "expected": 25,
@@ -1957,7 +1957,7 @@
      "revenue_ok": 25,
      "required_ok": 25,
      "all_checks_ok": 25,
-     "file": "data/FY2024-settlement_akita.json"
+     "file": "layer1/FY2024-settlement_akita.json"
     },
     "山形県": {
      "expected": 35,
@@ -1967,7 +1967,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2024-settlement_yamagata.json"
+     "file": "layer1/FY2024-settlement_yamagata.json"
     },
     "福島県": {
      "expected": 59,
@@ -1977,7 +1977,7 @@
      "revenue_ok": 59,
      "required_ok": 59,
      "all_checks_ok": 59,
-     "file": "data/FY2024-settlement_fukushima.json"
+     "file": "layer1/FY2024-settlement_fukushima.json"
     },
     "茨城県": {
      "expected": 44,
@@ -1987,7 +1987,7 @@
      "revenue_ok": 44,
      "required_ok": 44,
      "all_checks_ok": 44,
-     "file": "data/FY2024-settlement_ibaraki.json"
+     "file": "layer1/FY2024-settlement_ibaraki.json"
     },
     "栃木県": {
      "expected": 25,
@@ -1997,7 +1997,7 @@
      "revenue_ok": 25,
      "required_ok": 25,
      "all_checks_ok": 25,
-     "file": "data/FY2024-settlement_tochigi.json"
+     "file": "layer1/FY2024-settlement_tochigi.json"
     },
     "群馬県": {
      "expected": 35,
@@ -2007,7 +2007,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2024-settlement_gunma.json"
+     "file": "layer1/FY2024-settlement_gunma.json"
     },
     "埼玉県": {
      "expected": 63,
@@ -2017,7 +2017,7 @@
      "revenue_ok": 63,
      "required_ok": 63,
      "all_checks_ok": 63,
-     "file": "data/FY2024-settlement_saitama.json"
+     "file": "layer1/FY2024-settlement_saitama.json"
     },
     "千葉県": {
      "expected": 54,
@@ -2027,7 +2027,7 @@
      "revenue_ok": 54,
      "required_ok": 54,
      "all_checks_ok": 54,
-     "file": "data/FY2024-settlement_chiba.json"
+     "file": "layer1/FY2024-settlement_chiba.json"
     },
     "東京都": {
      "expected": 62,
@@ -2037,7 +2037,7 @@
      "revenue_ok": 62,
      "required_ok": 62,
      "all_checks_ok": 62,
-     "file": "data/FY2024-settlement_tokyo.json"
+     "file": "layer1/FY2024-settlement_tokyo.json"
     },
     "神奈川県": {
      "expected": 33,
@@ -2047,7 +2047,7 @@
      "revenue_ok": 33,
      "required_ok": 33,
      "all_checks_ok": 33,
-     "file": "data/FY2024-settlement_kanagawa.json"
+     "file": "layer1/FY2024-settlement_kanagawa.json"
     },
     "新潟県": {
      "expected": 30,
@@ -2057,7 +2057,7 @@
      "revenue_ok": 30,
      "required_ok": 30,
      "all_checks_ok": 30,
-     "file": "data/FY2024-settlement_niigata.json"
+     "file": "layer1/FY2024-settlement_niigata.json"
     },
     "富山県": {
      "expected": 15,
@@ -2067,7 +2067,7 @@
      "revenue_ok": 15,
      "required_ok": 15,
      "all_checks_ok": 15,
-     "file": "data/FY2024-settlement_toyama.json"
+     "file": "layer1/FY2024-settlement_toyama.json"
     },
     "石川県": {
      "expected": 19,
@@ -2077,7 +2077,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2024-settlement_ishikawa.json"
+     "file": "layer1/FY2024-settlement_ishikawa.json"
     },
     "福井県": {
      "expected": 17,
@@ -2087,7 +2087,7 @@
      "revenue_ok": 17,
      "required_ok": 17,
      "all_checks_ok": 17,
-     "file": "data/FY2024-settlement_fukui.json"
+     "file": "layer1/FY2024-settlement_fukui.json"
     },
     "山梨県": {
      "expected": 27,
@@ -2097,7 +2097,7 @@
      "revenue_ok": 27,
      "required_ok": 27,
      "all_checks_ok": 27,
-     "file": "data/FY2024-settlement_yamanashi.json"
+     "file": "layer1/FY2024-settlement_yamanashi.json"
     },
     "長野県": {
      "expected": 77,
@@ -2107,7 +2107,7 @@
      "revenue_ok": 77,
      "required_ok": 77,
      "all_checks_ok": 77,
-     "file": "data/FY2024-settlement_nagano.json"
+     "file": "layer1/FY2024-settlement_nagano.json"
     },
     "岐阜県": {
      "expected": 42,
@@ -2117,7 +2117,7 @@
      "revenue_ok": 42,
      "required_ok": 42,
      "all_checks_ok": 42,
-     "file": "data/FY2024-settlement_gifu.json"
+     "file": "layer1/FY2024-settlement_gifu.json"
     },
     "静岡県": {
      "expected": 35,
@@ -2127,7 +2127,7 @@
      "revenue_ok": 35,
      "required_ok": 35,
      "all_checks_ok": 35,
-     "file": "data/FY2024-settlement_shizuoka.json"
+     "file": "layer1/FY2024-settlement_shizuoka.json"
     },
     "愛知県": {
      "expected": 54,
@@ -2137,7 +2137,7 @@
      "revenue_ok": 54,
      "required_ok": 54,
      "all_checks_ok": 54,
-     "file": "data/FY2024-settlement_aichi.json"
+     "file": "layer1/FY2024-settlement_aichi.json"
     },
     "三重県": {
      "expected": 29,
@@ -2147,7 +2147,7 @@
      "revenue_ok": 28,
      "required_ok": 29,
      "all_checks_ok": 28,
-     "file": "data/FY2024-settlement_mie.json"
+     "file": "layer1/FY2024-settlement_mie.json"
     },
     "滋賀県": {
      "expected": 19,
@@ -2157,7 +2157,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2024-settlement_shiga.json"
+     "file": "layer1/FY2024-settlement_shiga.json"
     },
     "京都府": {
      "expected": 26,
@@ -2167,7 +2167,7 @@
      "revenue_ok": 26,
      "required_ok": 26,
      "all_checks_ok": 26,
-     "file": "data/FY2024-settlement_kyoto.json"
+     "file": "layer1/FY2024-settlement_kyoto.json"
     },
     "大阪府": {
      "expected": 43,
@@ -2177,7 +2177,7 @@
      "revenue_ok": 43,
      "required_ok": 43,
      "all_checks_ok": 43,
-     "file": "data/FY2024-settlement_osaka.json"
+     "file": "layer1/FY2024-settlement_osaka.json"
     },
     "兵庫県": {
      "expected": 41,
@@ -2187,7 +2187,7 @@
      "revenue_ok": 41,
      "required_ok": 41,
      "all_checks_ok": 41,
-     "file": "data/FY2024-settlement_hyogo.json"
+     "file": "layer1/FY2024-settlement_hyogo.json"
     },
     "奈良県": {
      "expected": 39,
@@ -2197,7 +2197,7 @@
      "revenue_ok": 39,
      "required_ok": 39,
      "all_checks_ok": 39,
-     "file": "data/FY2024-settlement_nara.json"
+     "file": "layer1/FY2024-settlement_nara.json"
     },
     "和歌山県": {
      "expected": 30,
@@ -2207,7 +2207,7 @@
      "revenue_ok": 30,
      "required_ok": 30,
      "all_checks_ok": 30,
-     "file": "data/FY2024-settlement_wakayama.json"
+     "file": "layer1/FY2024-settlement_wakayama.json"
     },
     "鳥取県": {
      "expected": 19,
@@ -2217,7 +2217,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2024-settlement_tottori.json"
+     "file": "layer1/FY2024-settlement_tottori.json"
     },
     "島根県": {
      "expected": 19,
@@ -2227,7 +2227,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2024-settlement_shimane.json"
+     "file": "layer1/FY2024-settlement_shimane.json"
     },
     "岡山県": {
      "expected": 27,
@@ -2237,7 +2237,7 @@
      "revenue_ok": 27,
      "required_ok": 27,
      "all_checks_ok": 27,
-     "file": "data/FY2024-settlement_okayama.json"
+     "file": "layer1/FY2024-settlement_okayama.json"
     },
     "広島県": {
      "expected": 23,
@@ -2247,7 +2247,7 @@
      "revenue_ok": 23,
      "required_ok": 23,
      "all_checks_ok": 23,
-     "file": "data/FY2024-settlement_hiroshima.json"
+     "file": "layer1/FY2024-settlement_hiroshima.json"
     },
     "山口県": {
      "expected": 19,
@@ -2257,7 +2257,7 @@
      "revenue_ok": 19,
      "required_ok": 19,
      "all_checks_ok": 19,
-     "file": "data/FY2024-settlement_yamaguchi.json"
+     "file": "layer1/FY2024-settlement_yamaguchi.json"
     },
     "徳島県": {
      "expected": 24,
@@ -2267,7 +2267,7 @@
      "revenue_ok": 24,
      "required_ok": 24,
      "all_checks_ok": 24,
-     "file": "data/FY2024-settlement_tokushima.json"
+     "file": "layer1/FY2024-settlement_tokushima.json"
     },
     "香川県": {
      "expected": 17,
@@ -2277,7 +2277,7 @@
      "revenue_ok": 17,
      "required_ok": 17,
      "all_checks_ok": 17,
-     "file": "data/FY2024-settlement_kagawa.json"
+     "file": "layer1/FY2024-settlement_kagawa.json"
     },
     "愛媛県": {
      "expected": 20,
@@ -2287,7 +2287,7 @@
      "revenue_ok": 20,
      "required_ok": 20,
      "all_checks_ok": 20,
-     "file": "data/FY2024-settlement_ehime.json"
+     "file": "layer1/FY2024-settlement_ehime.json"
     },
     "高知県": {
      "expected": 34,
@@ -2297,7 +2297,7 @@
      "revenue_ok": 34,
      "required_ok": 34,
      "all_checks_ok": 34,
-     "file": "data/FY2024-settlement_kochi.json"
+     "file": "layer1/FY2024-settlement_kochi.json"
     },
     "福岡県": {
      "expected": 60,
@@ -2307,7 +2307,7 @@
      "revenue_ok": 59,
      "required_ok": 60,
      "all_checks_ok": 60,
-     "file": "data/FY2024-settlement_fukuoka.json"
+     "file": "layer1/FY2024-settlement_fukuoka.json"
     },
     "佐賀県": {
      "expected": 20,
@@ -2317,7 +2317,7 @@
      "revenue_ok": 20,
      "required_ok": 20,
      "all_checks_ok": 20,
-     "file": "data/FY2024-settlement_saga.json"
+     "file": "layer1/FY2024-settlement_saga.json"
     },
     "長崎県": {
      "expected": 21,
@@ -2327,7 +2327,7 @@
      "revenue_ok": 21,
      "required_ok": 21,
      "all_checks_ok": 21,
-     "file": "data/FY2024-settlement_nagasaki.json"
+     "file": "layer1/FY2024-settlement_nagasaki.json"
     },
     "熊本県": {
      "expected": 45,
@@ -2337,7 +2337,7 @@
      "revenue_ok": 45,
      "required_ok": 45,
      "all_checks_ok": 45,
-     "file": "data/FY2024-settlement_kumamoto.json"
+     "file": "layer1/FY2024-settlement_kumamoto.json"
     },
     "大分県": {
      "expected": 18,
@@ -2347,7 +2347,7 @@
      "revenue_ok": 18,
      "required_ok": 18,
      "all_checks_ok": 18,
-     "file": "data/FY2024-settlement_oita.json"
+     "file": "layer1/FY2024-settlement_oita.json"
     },
     "宮崎県": {
      "expected": 26,
@@ -2357,7 +2357,7 @@
      "revenue_ok": 26,
      "required_ok": 26,
      "all_checks_ok": 26,
-     "file": "data/FY2024-settlement_miyazaki.json"
+     "file": "layer1/FY2024-settlement_miyazaki.json"
     },
     "鹿児島県": {
      "expected": 43,
@@ -2367,7 +2367,7 @@
      "revenue_ok": 43,
      "required_ok": 43,
      "all_checks_ok": 43,
-     "file": "data/FY2024-settlement_kagoshima.json"
+     "file": "layer1/FY2024-settlement_kagoshima.json"
     },
     "沖縄県": {
      "expected": 41,
@@ -2377,7 +2377,7 @@
      "revenue_ok": 41,
      "required_ok": 41,
      "all_checks_ok": 41,
-     "file": "data/FY2024-settlement_okinawa.json"
+     "file": "layer1/FY2024-settlement_okinawa.json"
     }
    }
   }

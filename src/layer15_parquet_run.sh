@@ -15,12 +15,12 @@ fi
 for y in 2020 2021 2022 2023 2024 2025; do
   for kind in main ext; do
     if [ "$kind" = ext ]; then suffix="-ext"; else suffix=""; fi
-    res="layer15_parquet/FY$y/index/FY$y$suffix-result.json"
+    res="layer15/FY$y/index/FY$y$suffix-result.json"
     if [ -f "$res" ]; then echo "[skip] FY$y $kind"; continue; fi
     echo "[run ] FY$y $kind $(date -Is)"
     $PYTHON src/layer15_parquet_convert.py "$y" "$kind" || echo "[FAIL] FY$y $kind"
   done
-  s3="layer15_parquet/FY$y/index/FY$y-stage3.json"
+  s3="layer15/FY$y/index/FY$y-stage3.json"
   if [ ! -f "$s3" ]; then $PYTHON src/layer15_parquet_stage3.py "$y" || echo "[FAIL] FY$y stage3"; fi
 done
 echo "ALL DONE $(date -Is)"

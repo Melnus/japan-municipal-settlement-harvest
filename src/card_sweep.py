@@ -6,7 +6,7 @@ FY2020-FY2024 (MIC pages card-21..card-25) through full_run.fetch
 (per-host gate: 1 concurrent, >=1.1s between request starts, <=2
 retries), parses every municipality sheet with the proven
 round2.parse_kessan_card_sheet, and compares each card record against
-the existing layer-1 record in data/ (READ-ONLY: data/ is never
+the existing layer-1 record in layer1/ (READ-ONLY: layer1/ is never
 written). Differences are recorded with BOTH values in a deviation
 candidate ledger; nothing is corrected.
 
@@ -252,7 +252,7 @@ def main():
         n_dev = len(res['deviations'])
         summary = {
             'date': datetime.date.today().isoformat(),
-            'route': '総務省 市町村決算カード 県別ブック (card-21..card-25) を照合層として使用。既存 data/ は読み取りのみ、一切上書きしていない。',
+            'route': '総務省 市町村決算カード 県別ブック (card-21..card-25) を照合層として使用。既存 layer1/ は読み取りのみ、一切上書きしていない。',
             'classification_rule': (
                 '金額・人口（千円・人、整数公表）は差があれば実差異。'
                 '小数1位公表の比率・面積は |差|<=0.05 を丸め差 (rounding_only) とし実差異に数えない。'

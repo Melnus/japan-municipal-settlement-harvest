@@ -13,7 +13,7 @@ split into purpose (款) / sub (項相当, null for 総額 and single-name colum
 Values are kept as-is (unit: thousand yen, per MIC_AND_OTHER_DATABASES.md);
 numeric strings become ints, empty cells become null. Nothing is imputed.
 
-prefecture/area are taken from Layer 1 (data/FY{year}-settlement_*.json) when
+prefecture/area are taken from Layer 1 (layer1/FY{year}-settlement_*.json) when
 the municipality_code matches, so Layer 1.5 joins cleanly on
 municipality_code; otherwise the e-Stat 県名/団体名 are used and flagged.
 """

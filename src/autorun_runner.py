@@ -10,7 +10,7 @@ mode and stops at a staged diff report:
     (sources_mic_card/, cached) -> sheet parse
     (round2.parse_kessan_card_sheet, the proven card parser) ->
     arithmetic validation (full_run.validate) -> staged records under
-    staging/autorun/FY<year>/data/ -> diff vs the previous FY's data/
+    staging/autorun/FY<year>/layer1/ -> diff vs the previous FY's layer1/
     records -> DIFF_REPORT.md + RUN_REPORT.md.
 
   e-Stat route (Layer 1.5):
@@ -20,7 +20,7 @@ mode and stops at a staged diff report:
     is flagged as such in the run report.
 
 Guardrails (by design):
-  - data/ and manifest.json are NEVER written by this runner; staged
+  - layer1/ and manifest.json are NEVER written by this runner; staged
     output lives under staging/autorun/ until a human approves the
     merge.
   - Nothing is pushed to GitHub and nothing is published.
@@ -362,7 +362,7 @@ def main():
         report.append('```')
         report.append('')
     report.append('次の手順（人の承認が必要）：ステージング内容を確認し、'
-                  '問題なければ data/ への統合と manifest 更新、'
+                  '問題なければ layer1/ への統合と manifest 更新、'
                   'リポジトリへの差分 push を別途実施する。'
                   'このランナーは公開を自動で行わない。')
     outdir = os.path.join(STAGING,

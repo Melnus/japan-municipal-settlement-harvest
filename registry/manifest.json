@@ -15,7 +15,7 @@
    "records": 35,
    "expected_municipalities": 35,
    "supplement": "仙台市 (designated city) taken from MIC-hosted Excel",
-   "output": "data/FY2024-settlement_miyagi.json"
+   "output": "layer1/FY2024-settlement_miyagi.json"
   },
   {
    "prefecture": "千葉県",
@@ -23,14 +23,14 @@
    "records": 54,
    "expected_municipalities": 54,
    "supplement": "千葉市 (designated city) taken from MIC-hosted Excel",
-   "output": "data/FY2024-settlement_chiba.json"
+   "output": "layer1/FY2024-settlement_chiba.json"
   },
   {
    "prefecture": "佐賀県",
    "route": "per-municipality PDF on prefecture page (PDF and Excel published side by side)",
    "records": 20,
    "expected_municipalities": 20,
-   "output": "data/FY2024-settlement_saga.json"
+   "output": "layer1/FY2024-settlement_saga.json"
   }
  ],
  "validation": {
@@ -63,9 +63,9 @@
    "src/inventory_crawl.py"
   ],
   "data": [
-   "data/FY2024-settlement_miyagi.json",
-   "data/FY2024-settlement_chiba.json",
-   "data/FY2024-settlement_saga.json"
+   "layer1/FY2024-settlement_miyagi.json",
+   "layer1/FY2024-settlement_chiba.json",
+   "layer1/FY2024-settlement_saga.json"
   ],
   "raw": "raw/ (downloaded source files per prefecture)"
  },
@@ -885,7 +885,7 @@
     "prefecture": "北海道",
     "municipality": "八雲町",
     "fiscal_year": 2024,
-    "url": "https://www.harp.lg.jp/opendata/dataset/2275/resource/9691/06_%E6%B8%A1%E5%B3%B6%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912024.zip",
+    "url": "https://www.harp.lg.jp/openlayer1/dataset/2275/resource/9691/06_%E6%B8%A1%E5%B3%B6%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912024.zip",
     "outcome": "integrated",
     "detail": "cache zip reparse (externalReference repair)"
    },
@@ -970,12 +970,12 @@
    }
   ],
   "validation_reparse_parent_files": [
-   "https://www.harp.lg.jp/opendata/dataset/2271/resource/9510/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912020.zip",
-   "https://www.harp.lg.jp/opendata/dataset/2272/resource/9540/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912021.zip",
-   "https://www.harp.lg.jp/opendata/dataset/2273/resource/9575/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912022.zip",
-   "https://www.harp.lg.jp/opendata/dataset/2274/resource/9605/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912023.zip",
-   "https://www.harp.lg.jp/opendata/dataset/2275/resource/9689/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912024.zip",
-   "https://www.harp.lg.jp/opendata/dataset/2271/resource/9518/12_%E5%8D%81%E5%8B%9D%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912020.zip",
+   "https://www.harp.lg.jp/openlayer1/dataset/2271/resource/9510/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912020.zip",
+   "https://www.harp.lg.jp/openlayer1/dataset/2272/resource/9540/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912021.zip",
+   "https://www.harp.lg.jp/openlayer1/dataset/2273/resource/9575/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912022.zip",
+   "https://www.harp.lg.jp/openlayer1/dataset/2274/resource/9605/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912023.zip",
+   "https://www.harp.lg.jp/openlayer1/dataset/2275/resource/9689/04_%E8%83%86%E6%8C%AF%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912024.zip",
+   "https://www.harp.lg.jp/openlayer1/dataset/2271/resource/9518/12_%E5%8D%81%E5%8B%9D%E3%80%90%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E8%B3%87%E6%96%99%E9%9B%86%E3%80%912020.zip",
    "https://www.pref.aomori.lg.jp/soshiki/zaimu/shichoson/files/39hashikamichou-2020zaiseishiryou.xlsx",
    "https://www.pref.kochi.lg.jp/doc/r02zaiseishiryo/file_contents/file_20223314103739_1.xlsx",
    "https://www.pref.kochi.lg.jp/doc/r03zaiseishiryo/file_contents/file_20243225163757_6.xlsx",
@@ -1909,12 +1909,12 @@
    "estat_survey_2026": "published 2026-11-27 — detected; catalog of 132 datasets written to layer15_work/catalog_autorun_2026.json",
    "run_report": "staging/autorun/estat/RUN_REPORT.md"
   },
-  "guardrails": "runner never writes data/ or manifest.json, never pushes to GitHub; staged output only, merge/publish after human approval"
+  "guardrails": "runner never writes layer1/ or manifest.json, never pushes to GitHub; staged output only, merge/publish after human approval"
  },
  "layer15_parquet": {
   "date": "2026-12-10",
   "scope": "第1.5層 (e-Stat 地方財政状況調査 個別データ) の Parquet 収録形態。本体 (優先表) + 拡張 (残りの全表)、FY2020-FY2025。元の JSON (layer15/) は本リポジトリへの収録対象外で、Parquet が収録形態。",
-  "layout": "layer15_parquet/FY<年度>/ に bodies / columns / cells の Parquet 3点 (本体・拡張で各3点) と index/ (団体単位の索引・出典・SHA256・変換結果)。仕分け単位は市町村 (団体コード6桁)、県はフォルダではなく属性。patterns/prefecture_patterns.json は県属性で集計したビュー。",
+  "layout": "layer15/FY<年度>/ に bodies / columns / cells の Parquet 3点 (本体・拡張で各3点) と index/ (団体単位の索引・出典・SHA256・変換結果)。仕分け単位は市町村 (団体コード6桁)、県はフォルダではなく属性。patterns/prefecture_patterns.json は県属性で集計したビュー。",
   "format": "Apache Parquet (zstd)。団体単位の長形式 (bodies / columns / cells)。",
   "sizes": {
    "source_json_bytes_total": 19609232671,

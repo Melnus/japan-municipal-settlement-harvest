@@ -3,7 +3,7 @@
 # Canonical copy kept in src/; the format_trial originals were the test versions.
 """Full conversion of one Layer 1.5 JSON file (one year x main|ext) to Parquet.
 
-Per SORTING_RULES_draft.md layout into layer15_parquet/FY<year>/.
+Per SORTING_RULES_draft.md layout into layer15/FY<year>/.
 Stage 1 (internal consistency, computed in the conversion pass) and
 Stage 2 (full cell-by-cell Parquet vs JSON comparison) are included.
 Stage 3 (joins) is stage3.py. Results -> index/*-result.json + log section

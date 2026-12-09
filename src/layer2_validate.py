@@ -3,7 +3,7 @@
 
 1) Internal arithmetic: setsu sums vs moku totals, moku sums vs the printed
    項合計/款合計 rows of the settlement book.
-2) Cross-check against the Layer-1 record (data/FY2024-settlement_chiba.json,
+2) Cross-check against the Layer-1 record (layer1/FY2024-settlement_chiba.json,
    Kashiwa, 普通会計 basis): per-款 vs 目的別, and a 節->性質別 reconstruction
    vs 性質別. Differences are recorded as-is; the two bases differ
    （一般会計 vs 普通会計） so exact agreement is NOT expected. By Melnus.

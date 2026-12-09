@@ -12,7 +12,7 @@
 - (都道府県名, 市区町村名) で公式表と照合し、一意に一致した場合だけ補完する。
 - 数値フィールドは一切変更しない。補完の出典は supplement_sources に記録する
   (世帯数補完 supplement_card_fields.py と同じ流儀)。
-- 実行前に backup_pre_code_supplement/ へ data/ のバックアップを取ること
+- 実行前に backup_pre_code_supplement/ へ layer1/ のバックアップを取ること
   (本スクリプトはバックアップの存在を検証してから書き込む)。
 """
 import json
