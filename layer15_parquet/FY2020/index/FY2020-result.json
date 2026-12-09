@@ -1,0 +1,43 @@
+{
+ "year": 2020,
+ "kind": "main",
+ "source_file": "layer15/FY2020-layer15.json",
+ "format": "legacy",
+ "started": "2026-12-09T16:19:29.229872",
+ "stage1_internal": {
+  "records": 1741,
+  "duplicate_codes": 0,
+  "codes_sorted_ascending": true,
+  "rows_total": 358646,
+  "cells_total": 7501969,
+  "parts_appearances_total": null,
+  "distinct_parts": 6,
+  "value_type_census": {
+   "int": 7501969
+  },
+  "rows_with_keyset_mismatch": null,
+  "inconsistencies": [],
+  "inconsistency_counts": {}
+ },
+ "source_size_bytes": 277405103,
+ "source_sha256": "866ba7ae414115ea8ecf5f569d3e60e1f57814bf803ae74e3eb7a4b849b9e018",
+ "parquet_sizes": {
+  "FY2020-layer15-bodies.parquet": 24461,
+  "FY2020-layer15-columns.parquet": 7429,
+  "FY2020-layer15-cells.parquet": 10151092
+ },
+ "convert_seconds": 29.0,
+ "stage2_verify": {
+  "parquet_cells_rows": 7501969,
+  "cells_compared": 7501969,
+  "cell_mismatches": 0,
+  "first_mismatches": [],
+  "leftover_expected": 0,
+  "leftover_parquet": 0,
+  "bodies_codes_match_in_order": true,
+  "bodies_rows": 1741,
+  "seconds": 33.0
+ },
+ "finished": "2026-12-09T16:20:31.276868",
+ "total_seconds": 62.0
+}

@@ -1910,5 +1910,62 @@
    "run_report": "staging/autorun/estat/RUN_REPORT.md"
   },
   "guardrails": "runner never writes data/ or manifest.json, never pushes to GitHub; staged output only, merge/publish after human approval"
+ },
+ "layer15_parquet": {
+  "date": "2026-12-10",
+  "scope": "第1.5層 (e-Stat 地方財政状況調査 個別データ) の Parquet 収録形態。本体 (優先表) + 拡張 (残りの全表)、FY2020-FY2025。元の JSON (layer15/) は本リポジトリへの収録対象外で、Parquet が収録形態。",
+  "layout": "layer15_parquet/FY<年度>/ に bodies / columns / cells の Parquet 3点 (本体・拡張で各3点) と index/ (団体単位の索引・出典・SHA256・変換結果)。仕分け単位は市町村 (団体コード6桁)、県はフォルダではなく属性。patterns/prefecture_patterns.json は県属性で集計したビュー。",
+  "format": "Apache Parquet (zstd)。団体単位の長形式 (bodies / columns / cells)。",
+  "sizes": {
+   "source_json_bytes_total": 19609232671,
+   "parquet_bytes_total": 307474457,
+   "parquet_ratio_pct": 1.57,
+   "directory_bytes_total_incl_index": 475323666,
+   "parquet_files": 36,
+   "max_file_bytes": 41945292,
+   "max_file": "FY2020/FY2020-layer15-ext-cells.parquet",
+   "per_year_parquet_bytes": {
+    "FY2020": 52240463,
+    "FY2021": 51314289,
+    "FY2022": 51036523,
+    "FY2023": 52980604,
+    "FY2024": 53118096,
+    "FY2025": 46784482
+   }
+  },
+  "records": {
+   "main_bodies": {
+    "FY2020": 1741,
+    "FY2021": 1741,
+    "FY2022": 1741,
+    "FY2023": 3073,
+    "FY2024": 3062,
+    "FY2025": 3053
+   },
+   "ext_bodies": {
+    "FY2020": 3108,
+    "FY2021": 3100,
+    "FY2022": 3087,
+    "FY2023": 3073,
+    "FY2024": 3062,
+    "FY2025": 3053
+   },
+   "cells_total": 395428621,
+   "note": "市町村 1,741 団体は本体・全年度でそろっている。FY2023 以降の本体と拡張には広域連合・一部事務組合等を含む。"
+  },
+  "verification": {
+   "stage1_pre_conversion": "全ファイルで団体コード重複 0・コード昇順・値の型は int/null のみ・キー集合=列定義の不一致行 0。既存照合 (拡張↔本体の検算不一致 18 件) は両値記録済み・未補正のまま引き継ぎ。",
+   "stage2_post_conversion": "全12ファイルで全セル全件比較、不一致 0。bodies のコード列も順序まで一致。",
+   "stage3_joins": "第1.5層市町村↔第1層は全年度で双方向の欠け 0 (FY2025 は第1層未公表のため FY2024 第1層と照合)。拡張↔本体は FY2023-25 で完全一致。FY2020-22 の差分は拡張のみに組合等 (org_type 6/7) が 1,346-1,367 件という既知の構成差で、本体のみは全年度 0。",
+   "carried_over_unresolved": "FY2025 拡張の 5 表 (33・40・41・42・93) は様式変更のため未解析 (原ファイルは保持)。拡張↔本体の検算不一致 18 件は未補正。"
+  },
+  "routine": [
+   "src/layer15_parquet_convert.py",
+   "src/layer15_parquet_stage3.py",
+   "src/layer15_parquet_cellmap.py",
+   "src/layer15_parquet_run.sh"
+  ],
+  "sorting_rules": "layer15_work/format_trial/SORTING_RULES_draft.md (確定版) に準拠",
+  "log": "layer15_work/format_trial/FULL_CONVERSION_LOG.md"
  }
 }

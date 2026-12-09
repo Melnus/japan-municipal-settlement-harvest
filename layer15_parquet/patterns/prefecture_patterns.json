@@ -1,0 +1,535 @@
+{
+ "description": "Aggregate view by prefecture attribute (not a physical split): counts of body records in layer15_parquet bodies files, FY2020-2025, main + ext combined. Derived from bodies parquet files only.",
+ "prefectures": {
+  "三重県": {
+   "bodies_records_all_years_kinds": 612,
+   "by_org_type": {
+    "3": 60,
+    "9": 12,
+    "4": 96,
+    "5": 180,
+    "6": 255,
+    "7": 9
+   }
+  },
+  "京都府": {
+   "bodies_records_all_years_kinds": 528,
+   "by_org_type": {
+    "1": 12,
+    "4": 156,
+    "3": 12,
+    "5": 132,
+    "6": 189,
+    "7": 27
+   }
+  },
+  "佐賀県": {
+   "bodies_records_all_years_kinds": 453,
+   "by_org_type": {
+    "9": 12,
+    "3": 12,
+    "4": 96,
+    "5": 120,
+    "6": 195,
+    "7": 18
+   }
+  },
+  "兵庫県": {
+   "bodies_records_all_years_kinds": 806,
+   "by_org_type": {
+    "1": 12,
+    "8": 48,
+    "4": 228,
+    "3": 36,
+    "9": 24,
+    "5": 144,
+    "6": 294,
+    "7": 20
+   }
+  },
+  "北海道": {
+   "bodies_records_all_years_kinds": 3128,
+   "by_org_type": {
+    "1": 12,
+    "8": 24,
+    "3": 72,
+    "4": 312,
+    "5": 1728,
+    "6": 962,
+    "7": 18
+   }
+  },
+  "千葉県": {
+   "bodies_records_all_years_kinds": 934,
+   "by_org_type": {
+    "1": 12,
+    "4": 240,
+    "3": 168,
+    "8": 24,
+    "5": 204,
+    "6": 259,
+    "7": 27
+   }
+  },
+  "和歌山県": {
+   "bodies_records_all_years_kinds": 725,
+   "by_org_type": {
+    "8": 12,
+    "4": 96,
+    "5": 252,
+    "6": 356,
+    "7": 9
+   }
+  },
+  "埼玉県": {
+   "bodies_records_all_years_kinds": 1161,
+   "by_org_type": {
+    "1": 12,
+    "8": 36,
+    "9": 48,
+    "4": 218,
+    "3": 166,
+    "5": 276,
+    "6": 369,
+    "7": 36
+   }
+  },
+  "大分県": {
+   "bodies_records_all_years_kinds": 325,
+   "by_org_type": {
+    "8": 12,
+    "3": 12,
+    "4": 144,
+    "5": 48,
+    "6": 91,
+    "7": 18
+   }
+  },
+  "大阪府": {
+   "bodies_records_all_years_kinds": 791,
+   "by_org_type": {
+    "1": 24,
+    "9": 24,
+    "8": 84,
+    "3": 130,
+    "4": 134,
+    "5": 120,
+    "6": 252,
+    "7": 23
+   }
+  },
+  "奈良県": {
+   "bodies_records_all_years_kinds": 708,
+   "by_org_type": {
+    "8": 12,
+    "4": 108,
+    "3": 24,
+    "5": 324,
+    "6": 204,
+    "7": 36
+   }
+  },
+  "宮城県": {
+   "bodies_records_all_years_kinds": 576,
+   "by_org_type": {
+    "1": 12,
+    "3": 24,
+    "4": 132,
+    "5": 252,
+    "6": 147,
+    "7": 9
+   }
+  },
+  "宮崎県": {
+   "bodies_records_all_years_kinds": 430,
+   "by_org_type": {
+    "8": 12,
+    "3": 24,
+    "4": 72,
+    "5": 204,
+    "6": 100,
+    "7": 18
+   }
+  },
+  "富山県": {
+   "bodies_records_all_years_kinds": 369,
+   "by_org_type": {
+    "8": 12,
+    "3": 12,
+    "4": 96,
+    "5": 60,
+    "6": 180,
+    "7": 9
+   }
+  },
+  "山口県": {
+   "bodies_records_all_years_kinds": 350,
+   "by_org_type": {
+    "8": 12,
+    "3": 60,
+    "4": 84,
+    "5": 72,
+    "6": 113,
+    "7": 9
+   }
+  },
+  "山形県": {
+   "bodies_records_all_years_kinds": 602,
+   "by_org_type": {
+    "8": 12,
+    "4": 122,
+    "3": 22,
+    "5": 264,
+    "6": 153,
+    "7": 29
+   }
+  },
+  "山梨県": {
+   "bodies_records_all_years_kinds": 702,
+   "by_org_type": {
+    "8": 12,
+    "4": 144,
+    "5": 168,
+    "7": 189,
+    "6": 189
+   }
+  },
+  "岐阜県": {
+   "bodies_records_all_years_kinds": 830,
+   "by_org_type": {
+    "8": 12,
+    "3": 36,
+    "4": 204,
+    "5": 252,
+    "6": 299,
+    "7": 27
+   }
+  },
+  "岡山県": {
+   "bodies_records_all_years_kinds": 672,
+   "by_org_type": {
+    "1": 12,
+    "8": 12,
+    "4": 156,
+    "5": 144,
+    "6": 330,
+    "7": 18
+   }
+  },
+  "岩手県": {
+   "bodies_records_all_years_kinds": 624,
+   "by_org_type": {
+    "8": 12,
+    "4": 132,
+    "3": 24,
+    "5": 228,
+    "6": 210,
+    "7": 18
+   }
+  },
+  "島根県": {
+   "bodies_records_all_years_kinds": 347,
+   "by_org_type": {
+    "8": 12,
+    "4": 72,
+    "3": 12,
+    "5": 132,
+    "6": 110,
+    "7": 9
+   }
+  },
+  "広島県": {
+   "bodies_records_all_years_kinds": 376,
+   "by_org_type": {
+    "1": 12,
+    "8": 24,
+    "4": 96,
+    "3": 36,
+    "5": 108,
+    "6": 82,
+    "7": 18
+   }
+  },
+  "徳島県": {
+   "bodies_records_all_years_kinds": 524,
+   "by_org_type": {
+    "3": 12,
+    "4": 84,
+    "5": 192,
+    "6": 218,
+    "7": 18
+   }
+  },
+  "愛媛県": {
+   "bodies_records_all_years_kinds": 411,
+   "by_org_type": {
+    "8": 12,
+    "3": 34,
+    "4": 86,
+    "5": 108,
+    "6": 162,
+    "7": 9
+   }
+  },
+  "愛知県": {
+   "bodies_records_all_years_kinds": 1037,
+   "by_org_type": {
+    "1": 12,
+    "8": 46,
+    "9": 14,
+    "3": 108,
+    "4": 276,
+    "5": 192,
+    "6": 352,
+    "7": 37
+   }
+  },
+  "新潟県": {
+   "bodies_records_all_years_kinds": 547,
+   "by_org_type": {
+    "1": 12,
+    "9": 24,
+    "4": 204,
+    "5": 120,
+    "6": 169,
+    "7": 18
+   }
+  },
+  "東京都": {
+   "bodies_records_all_years_kinds": 1014,
+   "by_org_type": {
+    "2": 276,
+    "8": 12,
+    "3": 192,
+    "4": 108,
+    "5": 156,
+    "6": 216,
+    "7": 54
+   }
+  },
+  "栃木県": {
+   "bodies_records_all_years_kinds": 411,
+   "by_org_type": {
+    "8": 12,
+    "3": 60,
+    "4": 96,
+    "5": 132,
+    "6": 102,
+    "7": 9
+   }
+  },
+  "沖縄県": {
+   "bodies_records_all_years_kinds": 701,
+   "by_org_type": {
+    "8": 12,
+    "3": 48,
+    "4": 72,
+    "5": 360,
+    "6": 198,
+    "7": 11
+   }
+  },
+  "滋賀県": {
+   "bodies_records_all_years_kinds": 406,
+   "by_org_type": {
+    "8": 12,
+    "3": 48,
+    "4": 96,
+    "5": 72,
+    "6": 169,
+    "7": 9
+   }
+  },
+  "熊本県": {
+   "bodies_records_all_years_kinds": 759,
+   "by_org_type": {
+    "1": 12,
+    "3": 12,
+    "4": 144,
+    "5": 372,
+    "6": 210,
+    "7": 9
+   }
+  },
+  "石川県": {
+   "bodies_records_all_years_kinds": 389,
+   "by_org_type": {
+    "8": 12,
+    "4": 96,
+    "3": 24,
+    "5": 96,
+    "6": 152,
+    "7": 9
+   }
+  },
+  "神奈川県": {
+   "bodies_records_all_years_kinds": 594,
+   "by_org_type": {
+    "1": 36,
+    "8": 12,
+    "9": 60,
+    "3": 72,
+    "4": 48,
+    "5": 168,
+    "6": 180,
+    "7": 18
+   }
+  },
+  "福井県": {
+   "bodies_records_all_years_kinds": 384,
+   "by_org_type": {
+    "8": 12,
+    "4": 96,
+    "5": 96,
+    "7": 27,
+    "6": 153
+   }
+  },
+  "福岡県": {
+   "bodies_records_all_years_kinds": 1316,
+   "by_org_type": {
+    "1": 24,
+    "3": 62,
+    "8": 12,
+    "4": 250,
+    "5": 372,
+    "6": 569,
+    "7": 27
+   }
+  },
+  "福島県": {
+   "bodies_records_all_years_kinds": 907,
+   "by_org_type": {
+    "8": 36,
+    "3": 12,
+    "4": 108,
+    "5": 552,
+    "6": 181,
+    "7": 18
+   }
+  },
+  "秋田県": {
+   "bodies_records_all_years_kinds": 462,
+   "by_org_type": {
+    "8": 12,
+    "4": 144,
+    "5": 144,
+    "6": 153,
+    "7": 9
+   }
+  },
+  "群馬県": {
+   "bodies_records_all_years_kinds": 620,
+   "by_org_type": {
+    "8": 24,
+    "3": 10,
+    "9": 24,
+    "4": 86,
+    "5": 276,
+    "6": 191,
+    "7": 9
+   }
+  },
+  "茨城県": {
+   "bodies_records_all_years_kinds": 821,
+   "by_org_type": {
+    "8": 12,
+    "3": 70,
+    "4": 290,
+    "9": 12,
+    "5": 144,
+    "6": 260,
+    "7": 33
+   }
+  },
+  "長崎県": {
+   "bodies_records_all_years_kinds": 333,
+   "by_org_type": {
+    "8": 24,
+    "4": 120,
+    "3": 12,
+    "5": 96,
+    "6": 72,
+    "7": 9
+   }
+  },
+  "長野県": {
+   "bodies_records_all_years_kinds": 1522,
+   "by_org_type": {
+    "8": 22,
+    "9": 2,
+    "3": 12,
+    "4": 192,
+    "5": 696,
+    "6": 517,
+    "7": 81
+   }
+  },
+  "青森県": {
+   "bodies_records_all_years_kinds": 695,
+   "by_org_type": {
+    "8": 24,
+    "3": 12,
+    "4": 84,
+    "5": 360,
+    "6": 197,
+    "7": 18
+   }
+  },
+  "静岡県": {
+   "bodies_records_all_years_kinds": 810,
+   "by_org_type": {
+    "1": 24,
+    "9": 24,
+    "4": 156,
+    "3": 72,
+    "5": 144,
+    "7": 54,
+    "6": 336
+   }
+  },
+  "香川県": {
+   "bodies_records_all_years_kinds": 366,
+   "by_org_type": {
+    "8": 12,
+    "3": 12,
+    "4": 72,
+    "5": 108,
+    "6": 144,
+    "7": 18
+   }
+  },
+  "高知県": {
+   "bodies_records_all_years_kinds": 675,
+   "by_org_type": {
+    "8": 12,
+    "4": 120,
+    "5": 276,
+    "6": 249,
+    "7": 18
+   }
+  },
+  "鳥取県": {
+   "bodies_records_all_years_kinds": 336,
+   "by_org_type": {
+    "8": 12,
+    "3": 12,
+    "4": 24,
+    "5": 180,
+    "6": 90,
+    "7": 18
+   }
+  },
+  "鹿児島県": {
+   "bodies_records_all_years_kinds": 805,
+   "by_org_type": {
+    "8": 12,
+    "3": 22,
+    "4": 194,
+    "5": 288,
+    "6": 279,
+    "7": 10
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "dataset": "layer15 FY2023 priority (main) tables",
+ "source_file": "layer15/FY2023-layer15.json",
+ "source_size_bytes": 575036476,
+ "source_sha256": "64ebcd47716828cf2935c28ff8b62f4301d6e833fdc2dd9dcb3ec3502acb8bb4",
+ "fiscal_year": 2023,
+ "bodies": 3073,
+ "rows_total": 1180032,
+ "cells_total": 13259995,
+ "parts_appearances_total": 73752,
+ "distinct_parts": 24,
+ "inconsistencies": [],
+ "format_note": "parts format; main FY2023-2025 cross tables are part lists with per-part table_no 07-13",
+ "layout_note": "Per SORTING_RULES_draft.md: municipality is the unit; prefecture is a column attribute, not a folder."
+}

@@ -1,0 +1,15 @@
+{
+ "dataset": "layer15 FY2022 priority (main) tables",
+ "source_file": "layer15/FY2022-layer15.json",
+ "source_size_bytes": 277401323,
+ "source_sha256": "f2eb0123784cb2ac910bd45e019b949fdf0b9e8ed31130f81fb5bf8c6f3d6d85",
+ "fiscal_year": 2022,
+ "bodies": 1741,
+ "rows_total": 358646,
+ "cells_total": 7501969,
+ "parts_appearances_total": null,
+ "distinct_parts": 6,
+ "inconsistencies": [],
+ "format_note": "legacy main format (FY2020-2022): no parts in source; stat_inf_id is null, column_key = value label, cross-table rows keep (purpose, detail, is_purpose_total, column_label) as canonical JSON in row_name",
+ "layout_note": "Per SORTING_RULES_draft.md: municipality is the unit; prefecture is a column attribute, not a folder."
+}

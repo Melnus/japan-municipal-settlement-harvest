@@ -1,0 +1,15 @@
+{
+ "dataset": "layer15 FY2020 priority (main) tables",
+ "source_file": "layer15/FY2020-layer15.json",
+ "source_size_bytes": 277405103,
+ "source_sha256": "866ba7ae414115ea8ecf5f569d3e60e1f57814bf803ae74e3eb7a4b849b9e018",
+ "fiscal_year": 2020,
+ "bodies": 1741,
+ "rows_total": 358646,
+ "cells_total": 7501969,
+ "parts_appearances_total": null,
+ "distinct_parts": 6,
+ "inconsistencies": [],
+ "format_note": "legacy main format (FY2020-2022): no parts in source; stat_inf_id is null, column_key = value label, cross-table rows keep (purpose, detail, is_purpose_total, column_label) as canonical JSON in row_name",
+ "layout_note": "Per SORTING_RULES_draft.md: municipality is the unit; prefecture is a column attribute, not a folder."
+}

@@ -1,0 +1,54 @@
+{
+ "year": 2023,
+ "ext_vs_main": {
+  "a_total": 3073,
+  "b_total": 3073,
+  "a_unique": 3073,
+  "b_unique": 3073,
+  "a_duplicates": 0,
+  "b_duplicates": 0,
+  "matched": 3073,
+  "only_in_a": 0,
+  "only_in_b": 0,
+  "only_in_a_sample": [],
+  "only_in_b_sample": [],
+  "only_in_ext_by_org_type": {}
+ },
+ "layer1": {
+  "year_used": 2023,
+  "note": "same-year Layer 1",
+  "files": 47,
+  "records": 1741,
+  "null_codes": 0,
+  "non_str_or_len_ne_6": 0
+ },
+ "ext_muni_vs_layer1": {
+  "a_total": 1741,
+  "b_total": 1741,
+  "a_unique": 1741,
+  "b_unique": 1741,
+  "a_duplicates": 0,
+  "b_duplicates": 0,
+  "matched": 1741,
+  "only_in_a": 0,
+  "only_in_b": 0,
+  "only_in_a_sample": [],
+  "only_in_b_sample": []
+ },
+ "main_muni_vs_layer1": {
+  "a_total": 1741,
+  "b_total": 1741,
+  "a_unique": 1741,
+  "b_unique": 1741,
+  "a_duplicates": 0,
+  "b_duplicates": 0,
+  "matched": 1741,
+  "only_in_a": 0,
+  "only_in_b": 0,
+  "only_in_a_sample": [],
+  "only_in_b_sample": []
+ },
+ "code_type_check": {
+  "l15_all_str_len6": true
+ }
+}
