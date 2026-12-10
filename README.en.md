@@ -73,6 +73,13 @@ The four levels of the municipal account classification, from the broadest categ
 
 The original published documents (PDF / Excel) are not included in this repository. The collected data is stored in this repository as-is. All layers are stored in Parquet format (Layer 1 under `layer1/`, Layer 1.5 under `layer15/`, Layer 2 under `layer2/`); the earlier JSON versions remain in the Git history.
 
+## Related tool
+
+**office2parquet**, a library for moving between office spreadsheets and Parquet, is published in a separate repository. It can open this dataset's Parquet files on the spreadsheet side, and write a spreadsheet table out to Parquet with pinned column types (a Google Sheets add-on version, and `@melnus/office2parquet` on npm). The conversion in this repository is done by the scripts in `src/`; the library is the spreadsheet-side counterpart.
+
+- https://github.com/Melnus/parquet-library
+- https://www.npmjs.com/package/@melnus/office2parquet
+
 ## Licence
 
 - The collected data is provided under **CC BY 4.0** (Attribution). You may use the data provided you credit this repository (japan-municipal-settlement-harvest) as the source. See `DATA_LICENSE.md` for details

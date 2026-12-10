@@ -59,6 +59,13 @@ WHERE municipality_code = '122173' AND field_path = 'total_expenditure_thousand_
 
 ブラウザだけで中身を確認できる単一ファイルHTMLのリーダー（検索・絞り込み・Parquet／JSON／CSV書き出し対応）も試作しています。
 
+## 関連する道具
+
+表計算ソフトと Parquet の間を行き来するためのライブラリ **office2parquet** を別リポジトリで公開しています。本データセットの Parquet を表計算側で開いたり、表計算の表を型を固定したまま Parquet に書き出したりできます（Google Sheets アドオン版と、npm の `@melnus/office2parquet`）。本リポジトリの変換自体は `src/` のスクリプトで行っており、ライブラリはその表計算側の対になる道具です。
+
+- https://github.com/Melnus/parquet-library
+- https://www.npmjs.com/package/@melnus/office2parquet
+
 ## データ出典
 
 - 総務省「市町村決算カード」「財政状況資料集」および各都道府県・市町村の公表資料
