@@ -1,0 +1,27 @@
+{
+ "year": 2024,
+ "layer2_vs_layer1": {
+  "a_total": 14,
+  "b_total": 1741,
+  "a_unique": 14,
+  "b_unique": 1741,
+  "a_duplicates": 0,
+  "b_duplicates": 0,
+  "matched": 14,
+  "only_in_a": 0,
+  "only_in_b": 1727,
+  "only_in_a_sample": [],
+  "only_in_b_sample": [
+   "011002",
+   "012025",
+   "012033",
+   "012050",
+   "012068",
+   "012076",
+   "012084",
+   "012092",
+   "012106",
+   "012114"
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "year": 2023,
+ "layer1_vs_layer15_main_municipalities": {
+  "a_total": 1741,
+  "b_total": 1741,
+  "a_unique": 1741,
+  "b_unique": 1741,
+  "a_duplicates": 0,
+  "b_duplicates": 0,
+  "matched": 1741,
+  "only_in_a": 0,
+  "only_in_b": 0,
+  "only_in_a_sample": [],
+  "only_in_b_sample": []
+ },
+ "layer15_main_bodies_total": 3073
+}

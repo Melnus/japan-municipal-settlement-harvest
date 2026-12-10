@@ -1,0 +1,42 @@
+{
+ "dataset": "layer2 FY2024 (settlement books, section level)",
+ "source_size_bytes": 5861248,
+ "source_sha256": {
+  "FY2024-layer2_asahikawa.json": "34a355512b0eba673dfa39575a9d82dd5613d69cad057726c17006eac325f84c",
+  "FY2024-layer2_asahikawa_validation.json": "55e2d63f10fd6b8ae570c4ec5f9f9c362005feba2413aad6b71d8adea121dba2",
+  "FY2024-layer2_fuji.json": "41b7bcb8c8fcb8cb3aa45578f04082d993c3569eb0106464ab65e9860cbab31f",
+  "FY2024-layer2_fuji_validation.json": "0ec7c6cec3c1513a18db2b54a3d52ec5ef055faf5e2b37257e55b8be1b1a35f9",
+  "FY2024-layer2_fukushima.json": "d209519cdb9a5946aba5ce0b475a4bdcf89e8a33d0a4b23599ca1c2be5296c4d",
+  "FY2024-layer2_fukushima_validation.json": "3427fe3e75569686c02274318b3b7fc903da62de1a7ea9ae9fdd45d45a973852",
+  "FY2024-layer2_funabashi.json": "ccddcafa11c5d0bf71b90f05acdc336d5b9f6ab268a0f4d6850338d1c6ceee7b",
+  "FY2024-layer2_funabashi_validation.json": "72b83b2a739dd1739df3e8ffe39d643687eb83dc2e65330f5a4d0e1ed825f47a",
+  "FY2024-layer2_ichihara.json": "60412f55c0a4806bd7b6f75bb8549fecba5435ddba5ef78bc8abad7248627749",
+  "FY2024-layer2_ichihara_validation.json": "7cd78480f5f4be5aafa70d9502199ab066ca6cb22b0f52f4f658559791ab2d61",
+  "FY2024-layer2_kashiwa.json": "b7dd74e91f4b6ef4aeb4d2e290da348d2216a6704655f9a3483e18fb71d5f608",
+  "FY2024-layer2_kashiwa_validation.json": "d4ca39813684fbe33f6d8076cdc935aa3ca66a3ea88cb025f0a865584cc19488",
+  "FY2024-layer2_koriyama.json": "550772f658063cfc33e83393007d824d7297b2cffa1e055e35dccb6456c64406",
+  "FY2024-layer2_koriyama_validation.json": "80069f31ee8cb959cc42d355bbfa57e44228b9c2c7f70ee1ceec3397b45a153b",
+  "FY2024-layer2_machida.json": "f297dfaad72f47ab28ac4201c107ce094b3e3d61f6dec779d574d2c82c771704",
+  "FY2024-layer2_machida_validation.json": "a1e6d277b36cc39f613fb2d92111f526166e963f5b6d049b16ec201a426b560e",
+  "FY2024-layer2_matsudo.json": "e5cb92a73f383e5b1531849a44d0c8992f4f431e40fdb16b6fec4163f5ddd377",
+  "FY2024-layer2_matsudo_validation.json": "f272809eba733475fd44381ff894ca6309d95eb3f481f88d4421f7ef4bf641d4",
+  "FY2024-layer2_minato.json": "72de2df099d05fb3994b7a27096dd9c4bdd19b29249316ed8391e9fd49419245",
+  "FY2024-layer2_minato_validation.json": "7838b4d21f64a8e3c3c5b69f56d97b61a739b530e15da727ef5ddc994d8db321",
+  "FY2024-layer2_okazaki.json": "f6e16d59e71f692857406cd581583b4baf947765fb044c4dc491ffd25c7cc3cd",
+  "FY2024-layer2_okazaki_validation.json": "1d389b416524e7edccc7ec0f021feede9fc55c700599e9073491972a88101f59",
+  "FY2024-layer2_shimonoseki.json": "bb8cc89cf1a5082684e16808986e3e82f6d71d354cac3e3ca0ef300b7d81226a",
+  "FY2024-layer2_shimonoseki_validation.json": "249e5288025805b813a3c11e4050b9af312ea13e7c018f9edd3d2310751ba989",
+  "FY2024-layer2_shinjuku.json": "a29502ad6534e56662d1cdfe10a234ffaffc584baab9355bd9884752af575b91",
+  "FY2024-layer2_shinjuku_validation.json": "29a22e5fd9f9b5d09fb85aca7fdcde8efd2247bc5f178b10c44b448bf58212f3",
+  "FY2024-layer2_yamagata.json": "f65c1e480998f94cbb4e7d607d57bfad941a67dd48e46a21979a81bc16a10de1",
+  "FY2024-layer2_yamagata_validation.json": "ca28423ba9b8a464ce66192ca060ea2cc1d0c8aa0ce515aeb1938fd9e5376745"
+ },
+ "fiscal_year": 2024,
+ "bodies": 14,
+ "nodes_total": 25318,
+ "cells_total": 5703,
+ "validation_results": {
+  "pass": 14
+ },
+ "layout_note": "Per SORTING_RULES: municipality is the unit; prefecture is a column attribute, not a folder."
+}

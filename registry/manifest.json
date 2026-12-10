@@ -1967,5 +1967,75 @@
   ],
   "sorting_rules": "layer15_work/format_trial/SORTING_RULES_draft.md (確定版) に準拠",
   "log": "layer15_work/format_trial/FULL_CONVERSION_LOG.md"
+ },
+ "layer1_parquet": {
+  "date": "2026-12-10",
+  "scope": "第1層 (財政状況資料集/決算カード) の Parquet 収録形態。全層 Parquet 統一の一環。FY2020-FY2024 × 全1,741市町村 = 8,705レコード。元の JSON はローカル正本として保持し、本リポジトリへの収録形態は Parquet。JSON 版は Git の履歴に残る。",
+  "layout": "layer1/FY<年度>/ に bodies / columns / cells の Parquet 3点と index/ (団体索引・変換メタ・stage1/2 結果・stage3 結果)。仕分け単位は団体コード (6桁文字列)。変換の要約は layer1/SUMMARY.md、経過は layer1/CONVERSION_LOG.md。",
+  "format": "Apache Parquet。bodies = レコードの同一性 + 出典ファイル + レコード単位 SHA256。columns = 項目辞書 (項目パスごとの出現数・null数・型)。cells = 残り全項目を型タグ付きで無損失に平坦化した長形式 (municipality_code, field_path, value_type, value_int / value_float / value_text / value_bool)。",
+  "sizes": {
+   "source_json_files": 235,
+   "source_json_bytes_total": 19216124,
+   "parquet_bytes_total": 2217828,
+   "parquet_ratio_pct": 11.5,
+   "directory_bytes_total_incl_index": 4442034,
+   "parquet_files": 15
+  },
+  "records": {
+   "records_total": 8705,
+   "per_year": {
+    "FY2020": 1741,
+    "FY2021": 1741,
+    "FY2022": 1741,
+    "FY2023": 1741,
+    "FY2024": 1741
+   },
+   "cells_total": 419416,
+   "leaf_values_compared_stage2": 454236
+  },
+  "verification": {
+   "stage1_pre_conversion": "原典 JSON の検算状態をそのまま保持: 合格 8,699 / 不合格 2 (伊賀市 FY2023・FY2024、revenue_total_ok=false) / 未検証 4 (revenue_total_ok=null)。団体コード重複 0、全件6桁文字列。",
+   "stage2_post_conversion": "全レコードを Parquet から再構成し型込みで厳密比較 (deep compare): 454,236 葉値 (cells 419,416 + bodies 項目) で不一致 0。再構成レコードの SHA256 が bodies の記録と全件一致。",
+   "stage3_joins": "第1層の団体コード ↔ 第1.5層本体の市町村 (org_type 6/7 を除く) が全年度 1,741 / 1,741 一致、片側のみのコード 0。"
+  },
+  "routine": [
+   "src/layer1_parquet_convert.py",
+   "src/parquet_common.py",
+   "src/layer12_parquet_stage3.py"
+  ],
+  "log": "layer1/CONVERSION_LOG.md"
+ },
+ "layer2_parquet": {
+  "date": "2026-12-10",
+  "scope": "第2層 (決算書・款項目節レベル) の Parquet 収録形態。全層 Parquet 統一の一環。FY2024、確定14団体のデータ文書 + 検証文書 (計28文書)。元の JSON はローカル正本として保持し、本リポジトリへの収録形態は Parquet。JSON 版は Git の履歴に残る。",
+  "layout": "layer2/FY2024/ に bodies / nodes / cells / validation-bodies / columns の Parquet 5点と index/ (団体索引・変換メタ・stage1/2 結果・stage3 結果)。変換の要約は layer2/SUMMARY.md、経過は layer2/CONVERSION_LOG.md。",
+  "format": "Apache Parquet。nodes = 歳入・歳出の款/項/目/節ツリー (1ノード1行、団体コード・side・level・パス・金額列付き)。cells = ツリー以外の内容 (出典、印刷合計、parse_problems、検証文書の内容)。validation-bodies = 検証文書側の団体索引。",
+  "sizes": {
+   "source_json_bytes_total": 5861248,
+   "parquet_bytes_total": 579609,
+   "parquet_ratio_pct": 9.9,
+   "directory_bytes_total_incl_index": 602001,
+   "parquet_files": 5
+  },
+  "records": {
+   "bodies": 14,
+   "documents": 28,
+   "nodes_total": 25318,
+   "nodes_breakdown": "歳出: 款181 / 項510 / 目1,813 / 節15,855。歳入: 款341 / 項602 / 目1,759 / 節4,257。",
+   "cells_total": 5703,
+   "leaf_values_compared_stage2": 181003
+  },
+  "verification": {
+   "stage1_pre_conversion": "検証文書との突合: レベル別・歳入歳出別ノード数が14団体すべてで一致、parse_problems 合計が parse_problems_summary と一致、歳出の目の支出済額合計が検証文書の parsed 合計と一致、検証結果は pass × 14。",
+   "stage2_post_conversion": "28文書すべてを Parquet から再構成し型込みで厳密比較: 181,003 葉値で不一致 0。",
+   "stage3_joins": "第2層の団体コード ↔ 第1層 FY2024 のコードが 14 / 14 一致。",
+   "carried_over_source_property": "14団体すべてで、JSON ツリー側の歳入・目の調定額合計が検証文書の parsed_sum_yen を下回る (例: 柏市 tree ¥175,594,266,737 vs 検証 ¥179,653,976,956、43項中14項で相違)。原データ側の性質であり変換の問題ではない。両値を stage1 結果に記録したまま引き継ぎ、補正していない。変換初回の stage2 失敗 (変換器のツリー再構築バグ、修正・再実行済み) も CONVERSION_LOG.md に記録として残してある。"
+  },
+  "routine": [
+   "src/layer2_parquet_convert.py",
+   "src/parquet_common.py",
+   "src/layer12_parquet_stage3.py"
+  ],
+  "log": "layer2/CONVERSION_LOG.md"
  }
 }
