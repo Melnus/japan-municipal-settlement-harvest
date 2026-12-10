@@ -1,0 +1,87 @@
+# japan-municipal-settlement-harvest
+
+A database of settlement (final accounts) data for every municipality in Japan, collected and verified in machine-readable form.
+
+Municipal settlements are published at inconsistent levels of detail and in inconsistent formats from one municipality to another, and are repeatedly transcribed and aggregated on their way into national and prefectural statistics. This project collects the published material directly from the edge, and builds a database while verifying it against the arithmetic of the settlement documents themselves (totals = the sum of their breakdowns).
+
+## Contents
+
+### Layer 1: Fiscal Status Compendia / Settlement Cards (`layer1/`)
+
+- FY2020–FY2024 × all 1,741 municipalities = **8,705 records**
+- Total revenue and expenditure, breakdowns by purpose and by nature of expenditure, real balance, financial capability index, current account ratio, real debt service ratio, future burden ratio, population, households, and area
+- Verification: arithmetic checks (sum of the purpose breakdown = total expenditure; sum of the nature breakdown = total expenditure, etc.) were run on every record — **8,699 records pass all checks / 2 fail (Iga City, FY2023 and FY2024) / 4 unverified (the revenue check only could not be performed)**
+- Items with no source are recorded as null and are never filled in by conjecture
+- Storage format is Parquet (per fiscal year: a long format of bodies / columns / cells, plus indexes). Converted from the source JSON (235 files by prefecture × fiscal year, 19,216,124 bytes) to 15 Parquet files totalling 2,217,828 bytes. The conversion used the same three-stage verification as Layer 1.5 — before conversion, after conversion, and at join time — with zero mismatches across all values, and each record's verification state (pass / fail / unverified) preserved as-is. The source JSON is retained as the canonical copy; the JSON version also remains available in the Git history
+
+The Parquet files require no special tooling. With DuckDB, for example:
+
+```sql
+-- Layer 1, FY2024: total expenditure of Kashiwa City (122173), in thousand yen
+SELECT field_path, value_int
+FROM read_parquet('layer1/FY2024/FY2024-layer1-cells.parquet')
+WHERE municipality_code = '122173' AND field_path = 'total_expenditure_thousand_yen';
+```
+
+### Layer 1.5: Individual Data of the Local Public Finance Situation Survey (`layer15/`)
+
+- Survey-table data from e-Stat (government statistics code 00200251). All fiscal years FY2020–FY2025 have been ingested
+- Two parts: the main set (priority tables: revenue and expenditure breakdowns, local taxes, allocation tax, funds and local bonds, and the purpose × nature cross tables) and the extension (all remaining tables)
+- The unit is the body code; all 1,741 municipalities are present for every fiscal year (the total number of bodies, including partial-affairs associations and wide-area unions, is 3,053–3,108 depending on the year)
+- Storage format is Parquet (a long format of bodies / columns / cells per body), with sources and SHA256 recorded per body in an index. A three-stage verification — before conversion, after conversion, and at join time — was performed; the all-cell comparison found zero mismatches
+- In the cross-check against the main set, 18 mismatches were found in 62,676 comparisons; none were corrected, and both values are recorded (layer15_ext_deviation_candidates). The five FY2025 tables whose formats changed (33, 40, 41, 42, 93) were initially left unparsed; they were parsed against the survey-2026 forms and integrated on 2026-12-10 (see `CHANGELOG.md`)
+
+Reading the Parquet files requires no special tooling. With DuckDB, for example:
+
+```sql
+-- One municipality's rows from the FY2024 main set
+-- (cells columns: municipality_code, table_no, row_name, column_key, value)
+SELECT table_no, row_name, column_key, value
+FROM read_parquet('layer15/FY2024/FY2024-layer15-cells.parquet')
+WHERE municipality_code = '122173'  -- Kashiwa City, Chiba
+LIMIT 10;
+```
+
+### Layer 2: Settlement Books (kan / kō / moku / setsu level) (`layer2/`)
+
+The four levels of the municipal account classification, from the broadest category down to the line item: *kan* （款， top-level category) → *kō* （項， sub-category) → *moku* （目， item) → *setsu* （節， line item, by nature of expenditure).
+
+- Parsed itemised statements (jiko-betsu meisai-sho) from the settlement books published by each municipality
+- For FY2024, contains the **14 bodies** for which the rollup from setsu → moku → kō → kan matched the printed totals of the settlement book to the yen (3.29% of national expenditure)
+- Data for bodies that did not pass the arithmetic check is not included
+- Storage format is Parquet (under `FY2024/`: bodies / nodes / cells / validation-bodies / columns, plus indexes). Converted from the source JSON (5,861,248 bytes) to 5 Parquet files totalling 579,609 bytes, under the same three-stage verification as Layer 1, with zero mismatches across all values. The source JSON is retained as the canonical copy; the JSON version also remains available in the Git history
+
+## Known exceptions
+
+- Iga City, FY2023 and FY2024: there is a ¥1,000 discrepancy between the sum of the nature-of-expenditure breakdown and total expenditure. Because the discrepancy is on the supply side (in the published material itself), both values are recorded without correction and the records are kept as exceptions
+- Other discrepancies are recorded, together with the reasons for each determination, in registry/deviation_candidates.json (the deviation-candidate ledger)
+
+## Repository layout
+
+- `layer1/` … Layer 1 Parquet (by fiscal year; bodies / columns / cells plus indexes)
+- `layer15/` … Layer 1.5 Parquet (by fiscal year; bodies / columns / cells plus indexes)
+- `layer2/` … Layer 2 Parquet (by fiscal year; bodies / nodes / cells plus indexes)
+- `docs/` … Policy, collection and verification methods, surveys, and Layer 2 batch reports
+- `registry/` … The manifest, index, exception ledger, deviation-candidate ledger, and Layer 2 target lists and inventories
+- `src/` … The full set of scripts used for collection, parsing, and verification
+- `CHANGELOG.md` … Corrections and additions to the published data, with ranges and reasons
+
+## Data sources
+
+- Ministry of Internal Affairs and Communications (MIC), "Municipal Settlement Cards" and "Fiscal Status Compendia", and material published by prefectures and municipalities
+- e-Stat, "Individual Data of the Local Public Finance Situation Survey" (Layer 1.5)
+
+The original published documents (PDF / Excel) are not included in this repository. The collected data is stored in this repository as-is. All layers are stored in Parquet format (Layer 1 under `layer1/`, Layer 1.5 under `layer15/`, Layer 2 under `layer2/`); the earlier JSON versions remain in the Git history.
+
+## Licence
+
+- The collected data is provided under **CC BY 4.0** (Attribution). You may use the data provided you credit this repository (japan-municipal-settlement-harvest) as the source. See `DATA_LICENSE.md` for details
+- Program code (including `src/`) is under **MIT** (the repository's `LICENSE`)
+
+## Author
+
+Melnus
+
+---
+
+*English translation of the Japanese README (`README.md`). Where the two differ, the Japanese README is authoritative. Corrections and additions to the published data are recorded in `CHANGELOG.md`.*

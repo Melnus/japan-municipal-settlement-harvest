@@ -124,10 +124,18 @@ def main():
         b_cells = 0
         if fmt == "parts":
             seq = []
+            occ_counts = {}
             for tno, sid, sf, tname, cols, rows in cellmap.iter_parts(elem):
                 tot_parts += 1
-                seq.append((tno, sid))
-                key = (tno, sid)
+                # A table can hold several parts from the same source file
+                # (same statInfId) with different column definitions, e.g.
+                # table 40 installation vs maintenance blocks. The part
+                # identity must include the occurrence index within the
+                # body, otherwise the later part's column labels are lost.
+                occ = occ_counts.get((tno, sid), 0)
+                occ_counts[(tno, sid)] = occ + 1
+                seq.append((tno, sid, occ))
+                key = (tno, sid, occ)
                 sig = [(c["key"], c["label"], c["purpose"], c["sub"]) for c in cols]
                 if key not in coldefs:
                     pseq = len([k for k in coldefs if k[0] == tno])
@@ -207,7 +215,7 @@ def main():
                              for k in bodies_schema.names}),
                    bodies_path, compression="zstd")
     col_rows = {k: [] for k in columns_schema.names}
-    for (tno, sid), d in sorted(coldefs.items(),
+    for (tno, sid, _occ), d in sorted(coldefs.items(),
                                 key=lambda kv: (kv[0][0], kv[1]["part_seq"], str(kv[0][1]))):
         for (ck, label, purpose, sub) in d["columns"]:
             col_rows["table_no"].append(tno)
