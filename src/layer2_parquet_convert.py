@@ -110,7 +110,7 @@ def cell_row(code, kind, path, tag, value):
             "value_bool": value if tag == "bool" else None}
 
 
-def walk_tree(nodes, side, code, level, prefix, out, problems):
+def walk_tree(nodes, side, code, level, prefix, out, problems, extras):
     for i, n in enumerate(nodes):
         path = f"{prefix}/{i}" if prefix else str(i)
         expected = {"no", "name"}
@@ -121,6 +121,11 @@ def walk_tree(nodes, side, code, level, prefix, out, problems):
         if set(n.keys()) != expected:
             problems.append(f"node key set deviation {code} {side} "
                             f"{level} {path}: {sorted(n.keys())}")
+            # Keys beyond the uniform set (e.g. amounts/page on kan/kou
+            # nodes in some bodies) are preserved losslessly in
+            # cells.parquet under node_extra (2026-12-11, 114-body run).
+            for k in sorted(set(n.keys()) - expected):
+                extras.append((side, path, k, n[k]))
         row = {"municipality_code": code, "side": side, "level": level,
                "path": path, "no": n["no"], "name": n["name"],
                "page": n.get("page")}
@@ -129,7 +134,7 @@ def walk_tree(nodes, side, code, level, prefix, out, problems):
         out.append(row)
         if level in CHILD:
             walk_tree(n[CHILD[level]], side, code, NEXT[level], path,
-                      out, problems)
+                      out, problems, extras)
 
 
 def build_tree(rows):
@@ -218,8 +223,10 @@ def main():
         src_size += os.path.getsize(vpath)
 
         n_before = len(nodes)
+        extras = []
         for side in ("expenditure", "revenue"):
-            walk_tree(doc[side], side, code, "kan", "", nodes, problems)
+            walk_tree(doc[side], side, code, "kan", "", nodes, problems,
+                      extras)
         for r in nodes[n_before:]:
             node_counts[(r["side"], r["level"])] += 1
 
@@ -255,8 +262,14 @@ def main():
                 cc["revenue_validation_vs_printed_match"] and
                 gt["printed_total_yen"] ==
                 doc["printed_totals"]["revenue_grand_total_yen"])
-        pp_total = sum(len(doc["parse_problems"][s])
-                       for s in ("expenditure", "revenue"))
+        # parse_problems is normally {expenditure: [...], revenue: [...]};
+        # a few bodies carry a plain list (empty). Record the shape and
+        # count either way instead of stopping (2026-12-11, 114-body run).
+        pp = doc["parse_problems"]
+        cc["parse_problems_shape"] = (
+            "dict" if isinstance(pp, dict) else type(pp).__name__)
+        pp_total = (sum(len(pp[s]) for s in ("expenditure", "revenue"))
+                    if isinstance(pp, dict) else len(pp))
         cc["parse_problems_summary_present"] = "parse_problems_summary" in doc
         cc["parse_problems_match"] = (
             pp_total == doc["parse_problems_summary"]["total"]["total"]
@@ -266,6 +279,12 @@ def main():
         rest = {k: v for k, v in doc.items()
                 if k not in DATA_BODY_KEYS and k not in ("expenditure",
                                                          "revenue")}
+        if extras:
+            ne = {}
+            for side, path, k, v in extras:
+                ne.setdefault(side, {}).setdefault(
+                    path.replace("/", "_"), {})[k] = v
+            rest["node_extra"] = ne
         n_cells = add_cells(code, "data", rest)
         bodies.append({"municipality_code": code,
                        "municipality": doc["municipality"],
@@ -308,10 +327,11 @@ def main():
             and cc["expenditure_sum_match"]
             and cc["revenue_validation_vs_printed_match"]
             and cc["parse_problems_match"] is not False for cc in crosschecks),
-        "revenue_tree_sum_note": "For all bodies the JSON tree's revenue "
-            "moku collected_yen sum is below the validation document's "
-            "parsed_sum_yen (which derives from kou-level printed totals "
-            "in the internal QA). Both figures are recorded per body in "
+        "revenue_tree_sum_note": "For most bodies the JSON tree's revenue "
+            "moku collected_yen sum differs from the validation "
+            "document's parsed_sum_yen (which derives from kou-level "
+            "printed totals in the internal QA; 111 of 114 bodies in the "
+            "2026-12-11 run). Both figures are recorded per body in "
             "crosschecks; neither is corrected.",
         "problems": problems,
     }
@@ -378,6 +398,15 @@ def main():
         rebuilt = {k: b[k] for k in DATA_BODY_KEYS}
         rebuilt.update(pc.unflatten(cells_by[(code, "data")]))
         rebuilt.update(build_tree(nodes_by_code[code]))
+        for side, by_path in rebuilt.pop("node_extra", {}).items():
+            for path, kv in by_path.items():
+                node_list = rebuilt[side]
+                for depth, idx in enumerate(
+                        int(x) for x in path.split("_")):
+                    node = node_list[idx]
+                    node_list = node.get(CHILD[("kan", "kou", "moku",
+                                                "setsu")[depth]], [])
+                node.update(kv)
         counter = [0]
         pc.deep_compare(orig, rebuilt, mismatches=mismatches,
                         counter=counter)
@@ -439,8 +468,8 @@ def main():
                 f"{s1['cells_total']}; validation results "
                 f"{s1['validation_results']}; cross-checks vs validation "
                 f"documents all match: {s1['crosschecks_all_match']}; "
-                f"problems {s1['problems']}. Revenue tree sums do not "
-                f"reproduce the validation parsed sums in the source "
+                f"problems {s1['problems']}. Revenue tree sums mostly do "
+                f"not reproduce the validation parsed sums in the source "
                 f"data (recorded per body, uncorrected; see result "
                 f"JSON's revenue_tree_sum_note).\n"
                 f"- Parquet: {sizes}.\n"

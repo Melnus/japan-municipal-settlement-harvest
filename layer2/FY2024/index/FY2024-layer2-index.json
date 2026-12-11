@@ -1,5 +1,21 @@
 [
  {
+  "municipality_code": "011002",
+  "slug": "sapporo",
+  "source_file": "FY2024-layer2_sapporo.json",
+  "record_sha256": "c27d57178130a01871e858d49cc36be8b5da3ec41d228fc6fabc4d018c69e8b4",
+  "n_nodes": 2198,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "012025",
+  "slug": "hakodate",
+  "source_file": "FY2024-layer2_hakodate.json",
+  "record_sha256": "a664ad1957cb68a6a8517f21fcbf587c8a8ed40aedbe0c4e3b5b85ea8feabe09",
+  "n_nodes": 1734,
+  "n_cells": 11
+ },
+ {
   "municipality_code": "012041",
   "slug": "asahikawa",
   "source_file": "FY2024-layer2_asahikawa.json",
@@ -16,11 +32,27 @@
   "n_cells": 10
  },
  {
+  "municipality_code": "022012",
+  "slug": "aomori",
+  "source_file": "FY2024-layer2_aomori.json",
+  "record_sha256": "e00e48a6e0dfd81f10df6f28ed97fced24da028405593217d42a0cd5beb6f448",
+  "n_nodes": 1949,
+  "n_cells": 22
+ },
+ {
   "municipality_code": "022021",
   "slug": "hirosaki",
   "source_file": "FY2024-layer2_hirosaki.json",
   "record_sha256": "fdf0974985b0344e9ab3630579ad0a36c6ac1f3aca513dad95445610cacf742a",
   "n_nodes": 1627,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "041009",
+  "slug": "sendai",
+  "source_file": "FY2024-layer2_sendai.json",
+  "record_sha256": "82f3e17d0248f125b9767a153529c6e2d64be13765f7ab9838585d8f8b1ed7a9",
+  "n_nodes": 2276,
   "n_cells": 10
  },
  {
@@ -56,6 +88,14 @@
   "n_cells": 300
  },
  {
+  "municipality_code": "072044",
+  "slug": "iwaki",
+  "source_file": "FY2024-layer2_iwaki.json",
+  "record_sha256": "bfcf7160b1aa8eed8768311b2102c43d29b7ca9071546d48507d21aab971a7b6",
+  "n_nodes": 2046,
+  "n_cells": 10
+ },
+ {
   "municipality_code": "082023",
   "slug": "hitachi",
   "source_file": "FY2024-layer2_hitachi.json",
@@ -70,6 +110,14 @@
   "record_sha256": "fe6546fc6a591931a8ad5b0634c9252514a69594e92d8a2b482de521a931a719",
   "n_nodes": 1741,
   "n_cells": 10
+ },
+ {
+  "municipality_code": "082171",
+  "slug": "toride",
+  "source_file": "FY2024-layer2_toride.json",
+  "record_sha256": "d50f3e8d8f45e86fa3afb058785f04878bde1ed9199479ec68dc31fabee3d245",
+  "n_nodes": 1414,
+  "n_cells": 1015
  },
  {
   "municipality_code": "092088",
@@ -102,6 +150,14 @@
   "record_sha256": "f0a512faebb69236aee12cc7a4076946e0a8c8ee5381f354472e108beb424ef1",
   "n_nodes": 1393,
   "n_cells": 1155
+ },
+ {
+  "municipality_code": "112178",
+  "slug": "kounosu",
+  "source_file": "FY2024-layer2_kounosu.json",
+  "record_sha256": "cc88e5dd553334de393ad024b22f1e6d0cacdef8e7bd42b11aaf269dcc9bbe75",
+  "n_nodes": 1428,
+  "n_cells": 10
  },
  {
   "municipality_code": "112194",
@@ -152,6 +208,14 @@
   "n_cells": 84
  },
  {
+  "municipality_code": "112356",
+  "slug": "fujimi",
+  "source_file": "FY2024-layer2_fujimi.json",
+  "record_sha256": "b207ad499dfd4065ba3cb79cf918dc13a3437c9e97a4df16b67f45ce68319cc0",
+  "n_nodes": 1193,
+  "n_cells": 57
+ },
+ {
   "municipality_code": "112372",
   "slug": "misato",
   "source_file": "FY2024-layer2_misato.json",
@@ -160,12 +224,36 @@
   "n_cells": 147
  },
  {
+  "municipality_code": "121002",
+  "slug": "chiba",
+  "source_file": "FY2024-layer2_chiba.json",
+  "record_sha256": "b38ed037fef06f95aa09ee6d073091830d5f8b3b23849c04cde77e952f7c3876",
+  "n_nodes": 1782,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "122033",
+  "slug": "ichikawa",
+  "source_file": "FY2024-layer2_ichikawa.json",
+  "record_sha256": "5bdd4be74a8bcfab421d329a85c972266798b850fbf59b9b9701d073368db3bd",
+  "n_nodes": 1538,
+  "n_cells": 10
+ },
+ {
   "municipality_code": "122041",
   "slug": "funabashi",
   "source_file": "FY2024-layer2_funabashi.json",
   "record_sha256": "8a6ac869f6c6f1820b613da153d8ae9248e874173e8c003cf6fc098adfd0c73a",
   "n_nodes": 1614,
   "n_cells": 249
+ },
+ {
+  "municipality_code": "122068",
+  "slug": "kisarazu",
+  "source_file": "FY2024-layer2_kisarazu.json",
+  "record_sha256": "ba5af1ae93379c2181d2f9e1274e1dbca9ec421caee7f276f78b69bb26fd0094",
+  "n_nodes": 1408,
+  "n_cells": 18
  },
  {
   "municipality_code": "122076",
@@ -216,12 +304,36 @@
   "n_cells": 10
  },
  {
+  "municipality_code": "122220",
+  "slug": "abiko",
+  "source_file": "FY2024-layer2_abiko.json",
+  "record_sha256": "72c8c1e130ba8cf4188ae727197872d560dd010d72b06a073038fc13049f759b",
+  "n_nodes": 1594,
+  "n_cells": 14
+ },
+ {
+  "municipality_code": "122246",
+  "slug": "kamagaya",
+  "source_file": "FY2024-layer2_kamagaya.json",
+  "record_sha256": "107bda20194f2011dbc629e86da7a1e75cc3b04f265f4373b0045fa0311da2b2",
+  "n_nodes": 1257,
+  "n_cells": 24
+ },
+ {
   "municipality_code": "122271",
   "slug": "urayasu",
   "source_file": "FY2024-layer2_urayasu.json",
   "record_sha256": "fbab01a85b816c7fb6731b28ed34284e3a3ce6040e914d7666d696a474c2d2e6",
   "n_nodes": 1402,
   "n_cells": 1808
+ },
+ {
+  "municipality_code": "131024",
+  "slug": "chuo",
+  "source_file": "FY2024-layer2_chuo.json",
+  "record_sha256": "18caf39102e79d3c119867072f0b4aecab42da8cba2bbf730a219398c1d11d9d",
+  "n_nodes": 1128,
+  "n_cells": 11
  },
  {
   "municipality_code": "131032",
@@ -238,6 +350,110 @@
   "record_sha256": "367439ba45e09dda600eefdc1d2a2ee047b4d2c29307ec5d8d636da055c94bd9",
   "n_nodes": 2039,
   "n_cells": 24
+ },
+ {
+  "municipality_code": "131059",
+  "slug": "bunkyo",
+  "source_file": "FY2024-layer2_bunkyo.json",
+  "record_sha256": "72cbc97eeb53fe4813cf4bc533e380eafc69c7f7ca4b5132c801a9525bcff67d",
+  "n_nodes": 1786,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "131075",
+  "slug": "sumida",
+  "source_file": "FY2024-layer2_sumida.json",
+  "record_sha256": "cac574ac3fac24256d03ec704afbd06102fbc2ef6a521ca1c845e80090f5bc01",
+  "n_nodes": 1833,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "131091",
+  "slug": "shinagawa",
+  "source_file": "FY2024-layer2_shinagawa.json",
+  "record_sha256": "ef541a5a5e6f451e6cb62857ba5169b6f2a92c833bc404f9c286579d2ddf826b",
+  "n_nodes": 1468,
+  "n_cells": 14
+ },
+ {
+  "municipality_code": "131113",
+  "slug": "ota",
+  "source_file": "FY2024-layer2_ota.json",
+  "record_sha256": "b3d21ea4217183b1a8e787c0ab73c0b1adb087cba265975416a4d558c867e9bd",
+  "n_nodes": 1479,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "131121",
+  "slug": "setagaya",
+  "source_file": "FY2024-layer2_setagaya.json",
+  "record_sha256": "7fb2a8883451f0d2e2375eb86a255442bbc27460403282f87ebc8bb527cf1b26",
+  "n_nodes": 1805,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "131148",
+  "slug": "nakano",
+  "source_file": "FY2024-layer2_nakano.json",
+  "record_sha256": "5a7f16292f6f538a709883ee9a147de7b4f9f13d6fcea78f5968b519ef817767",
+  "n_nodes": 1212,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "131156",
+  "slug": "suginami",
+  "source_file": "FY2024-layer2_suginami.json",
+  "record_sha256": "99c6ff0aba4a60cace9d31fcf0ba68660de77e426578ce424fdf6e01a9f8254b",
+  "n_nodes": 1460,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "131164",
+  "slug": "toshima",
+  "source_file": "FY2024-layer2_toshima.json",
+  "record_sha256": "d2ade85db5b14303d0e8230225d9f2ff734d9f512b88527ca87cc242f588b27f",
+  "n_nodes": 1711,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "131172",
+  "slug": "kita",
+  "source_file": "FY2024-layer2_kita.json",
+  "record_sha256": "45d223d9ea963369f706a39399bc2e88bb275491627c4e18d824e0a62f3f9d30",
+  "n_nodes": 1774,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "131199",
+  "slug": "itabashi",
+  "source_file": "FY2024-layer2_itabashi.json",
+  "record_sha256": "3d1d5c71c869e8cb181e2b06223b4f03a4f9aebdef117e42495496a1c8412a9f",
+  "n_nodes": 1196,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "131202",
+  "slug": "nerima",
+  "source_file": "FY2024-layer2_nerima.json",
+  "record_sha256": "450114fe1519174fe20c3c55d73935c1c60ef12d02021f24ba2cbe785e7c1f53",
+  "n_nodes": 1585,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "131211",
+  "slug": "adachi",
+  "source_file": "FY2024-layer2_adachi.json",
+  "record_sha256": "43ee9168813aebd32a8594c5b8ba29d10e1db01e1c4188c87dea57d92ed17cec",
+  "n_nodes": 1685,
+  "n_cells": 571
+ },
+ {
+  "municipality_code": "131229",
+  "slug": "katsushika",
+  "source_file": "FY2024-layer2_katsushika.json",
+  "record_sha256": "9779f6e61c12ee65663220540d301809e99daf21e5117a4ad5f5f51ea0d19aff",
+  "n_nodes": 1593,
+  "n_cells": 10
  },
  {
   "municipality_code": "132039",
@@ -272,6 +488,14 @@
   "n_cells": 84
  },
  {
+  "municipality_code": "132225",
+  "slug": "higashikurume",
+  "source_file": "FY2024-layer2_higashikurume.json",
+  "record_sha256": "9287e32e16383664b0bde546cb13d9c1e0cd708392380acb5d88eb619124bac2",
+  "n_nodes": 1220,
+  "n_cells": 14
+ },
+ {
   "municipality_code": "132241",
   "slug": "tama",
   "source_file": "FY2024-layer2_tama.json",
@@ -286,6 +510,54 @@
   "record_sha256": "f4f5a7af81a6cf9769686b1add6423e17c8e603aec1931faf3ef3550bc94ae6d",
   "n_nodes": 1531,
   "n_cells": 169
+ },
+ {
+  "municipality_code": "141003",
+  "slug": "yokohama",
+  "source_file": "FY2024-layer2_yokohama.json",
+  "record_sha256": "388217fdb2f99cc9e5377b929070e3b679f139c0366712d4df0fcaa51ec84e5a",
+  "n_nodes": 3231,
+  "n_cells": 18
+ },
+ {
+  "municipality_code": "141500",
+  "slug": "sagamihara",
+  "source_file": "FY2024-layer2_sagamihara.json",
+  "record_sha256": "d809cb1905c149130a8850bfff2a5624ceaddc5c1d31953b2e0fd5bf34035354",
+  "n_nodes": 1804,
+  "n_cells": 557
+ },
+ {
+  "municipality_code": "142051",
+  "slug": "fujisawa",
+  "source_file": "FY2024-layer2_fujisawa.json",
+  "record_sha256": "b5cc894f75278575039e9cf1aa413d30cb334dff1c51bc65d73ea4b5e2ae5a0b",
+  "n_nodes": 1543,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "142166",
+  "slug": "zama",
+  "source_file": "FY2024-layer2_zama.json",
+  "record_sha256": "f46e6556fea011936bd7d31a2fe0c3ec01f9184fd4d6537fe93a23b916f9b9bd",
+  "n_nodes": 1243,
+  "n_cells": 15
+ },
+ {
+  "municipality_code": "152021",
+  "slug": "nagaoka",
+  "source_file": "FY2024-layer2_nagaoka.json",
+  "record_sha256": "753e3c33733c5454038fb50a385514e65329cbedb456a7f9d9d3bc20651ebc91",
+  "n_nodes": 1692,
+  "n_cells": 18
+ },
+ {
+  "municipality_code": "172014",
+  "slug": "kanazawa",
+  "source_file": "FY2024-layer2_kanazawa.json",
+  "record_sha256": "87b0c5df55c8352f8943ecc04b3df8a8ab91e468cf7ecf14bc26c304ef3eb272",
+  "n_nodes": 1842,
+  "n_cells": 10
  },
  {
   "municipality_code": "172031",
@@ -310,6 +582,22 @@
   "record_sha256": "c1a7bcc71987bc8a1208ab51c965b6f6bb3d758bad18677848ca941fcfadedba",
   "n_nodes": 1525,
   "n_cells": 45
+ },
+ {
+  "municipality_code": "221007",
+  "slug": "shizuoka",
+  "source_file": "FY2024-layer2_shizuoka.json",
+  "record_sha256": "a1891396e2883e97c91f87c716b1906dd74e6d6a85bfd1cc8c21a0ecfc987ea0",
+  "n_nodes": 2845,
+  "n_cells": 673
+ },
+ {
+  "municipality_code": "222062",
+  "slug": "mishima",
+  "source_file": "FY2024-layer2_mishima.json",
+  "record_sha256": "857cccb46226bc533f30e8b222be3ad8d1dd6cc10f135f9e2db9cb8e7312c05a",
+  "n_nodes": 1754,
+  "n_cells": 30
  },
  {
   "municipality_code": "222071",
@@ -344,12 +632,28 @@
   "n_cells": 1580
  },
  {
+  "municipality_code": "232017",
+  "slug": "toyohashi",
+  "source_file": "FY2024-layer2_toyohashi.json",
+  "record_sha256": "8dda354f684b091e43dee3e8fb6147f44d4cd7febee78ad54497b7123123258b",
+  "n_nodes": 2561,
+  "n_cells": 10
+ },
+ {
   "municipality_code": "232025",
   "slug": "okazaki",
   "source_file": "FY2024-layer2_okazaki.json",
   "record_sha256": "6b0cae1017925c468c505f39eed65fcaeb08897039fa16becd88b7e2f11cf927",
   "n_nodes": 2204,
   "n_cells": 22
+ },
+ {
+  "municipality_code": "232041",
+  "slug": "seto",
+  "source_file": "FY2024-layer2_seto.json",
+  "record_sha256": "019d141b3ca4e7722e76891510ee56aa2744363cc4063b4e1cc0ebd95e102f75",
+  "n_nodes": 1787,
+  "n_cells": 240
  },
  {
   "municipality_code": "232122",
@@ -400,12 +704,60 @@
   "n_cells": 10
  },
  {
+  "municipality_code": "271004",
+  "slug": "osaka",
+  "source_file": "FY2024-layer2_osaka.json",
+  "record_sha256": "3890e272960864c0fcf241341693ad4813345a9dfa9e5ef5bc860f40a5812a61",
+  "n_nodes": 2269,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "271403",
+  "slug": "sakai",
+  "source_file": "FY2024-layer2_sakai.json",
+  "record_sha256": "df04dddb2622a73d8456194cdc0b622a0b56022d544837cae7ed053eb01e5e48",
+  "n_nodes": 2135,
+  "n_cells": 10
+ },
+ {
   "municipality_code": "272027",
   "slug": "kishiwada",
   "source_file": "FY2024-layer2_kishiwada.json",
   "record_sha256": "0fda49319858408f7b2a07d29d1ad1ac963ed4b09ec93d1267e0b53457dcbff4",
   "n_nodes": 3012,
   "n_cells": 2180
+ },
+ {
+  "municipality_code": "272035",
+  "slug": "toyonaka",
+  "source_file": "FY2024-layer2_toyonaka.json",
+  "record_sha256": "0324f4b17c0389d991d9c23d6561f7c6698e78e459923930f1fdab9a6d1a46b5",
+  "n_nodes": 1867,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "272051",
+  "slug": "suita",
+  "source_file": "FY2024-layer2_suita.json",
+  "record_sha256": "d9d655cda83392021d171be562e784d72deb23dc2a3895cdb70b0a1edcb6fa1f",
+  "n_nodes": 2166,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "272078",
+  "slug": "takatsuki",
+  "source_file": "FY2024-layer2_takatsuki.json",
+  "record_sha256": "70a3f548b11541334a2e02ca5cc4e351c6262c31ca263f9632dd163883e63cf4",
+  "n_nodes": 1654,
+  "n_cells": 15
+ },
+ {
+  "municipality_code": "272108",
+  "slug": "hirakata",
+  "source_file": "FY2024-layer2_hirakata.json",
+  "record_sha256": "300282c4d3901df01b8b4b1b5b75d8be1e5940707d3238d744bf713fbcd77e1d",
+  "n_nodes": 1610,
+  "n_cells": 10
  },
  {
   "municipality_code": "272183",
@@ -429,6 +781,38 @@
   "source_file": "FY2024-layer2_kadoma.json",
   "record_sha256": "e0f0a78ab4442ea51975becac2831dd3bf893f9786a0c109de3e7e36ba1ab930",
   "n_nodes": 1483,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "282171",
+  "slug": "kawanishi",
+  "source_file": "FY2024-layer2_kawanishi.json",
+  "record_sha256": "de7e2e4e61585a6dd26818a0545aae804c113e77df482cbf5019535c8cce04d7",
+  "n_nodes": 1603,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "292010",
+  "slug": "nara",
+  "source_file": "FY2024-layer2_nara.json",
+  "record_sha256": "a0736df38bae8f51de0f92164fd3043a0d742142725b3f961d7a80d0de5ad186",
+  "n_nodes": 2098,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "292052",
+  "slug": "kashihara",
+  "source_file": "FY2024-layer2_kashihara.json",
+  "record_sha256": "1a4fbebe3898db29ffa1a7fda9af00baf4d22b0d92abb2401456fe8e78f07c3a",
+  "n_nodes": 1463,
+  "n_cells": 719
+ },
+ {
+  "municipality_code": "292095",
+  "slug": "ikoma",
+  "source_file": "FY2024-layer2_ikoma.json",
+  "record_sha256": "d40b98ee4da48b994777c2302413a49a97ceab42b8373ac57ec5a71d6b5e9738",
+  "n_nodes": 1349,
   "n_cells": 10
  },
  {
@@ -456,6 +840,30 @@
   "n_cells": 608
  },
  {
+  "municipality_code": "372013",
+  "slug": "takamatsu",
+  "source_file": "FY2024-layer2_takamatsu.json",
+  "record_sha256": "7322afac11265bd63a6b9ee98a981f2576a48af0fa48690314dccddf3c723c08",
+  "n_nodes": 1693,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "401005",
+  "slug": "kitakyushu",
+  "source_file": "FY2024-layer2_kitakyushu.json",
+  "record_sha256": "6c9bcc7999d036e18c3784652df2b3b9452dda1b7e15f3cd902a692f48455e48",
+  "n_nodes": 2409,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "402036",
+  "slug": "kurume",
+  "source_file": "FY2024-layer2_kurume.json",
+  "record_sha256": "830bbfd822323ce759e6767eb7705728e73b7e0aaf0d9a9f30383b23f0ceb4a5",
+  "n_nodes": 1701,
+  "n_cells": 22
+ },
+ {
   "municipality_code": "402052",
   "slug": "iizuka",
   "source_file": "FY2024-layer2_iizuka.json",
@@ -464,11 +872,35 @@
   "n_cells": 54
  },
  {
+  "municipality_code": "402176",
+  "slug": "chikushino",
+  "source_file": "FY2024-layer2_chikushino.json",
+  "record_sha256": "2fc564b2e825b114360d64d89c97c2b50a2276b35ac62f88282fc5fae0eb5693",
+  "n_nodes": 1511,
+  "n_cells": 93
+ },
+ {
   "municipality_code": "412023",
   "slug": "karatsu",
   "source_file": "FY2024-layer2_karatsu.json",
   "record_sha256": "f2e13e42942837ce9301a8f59d27d072b7355c6af601f7fb76a19d4c6a7ed76e",
   "n_nodes": 1590,
+  "n_cells": 10
+ },
+ {
+  "municipality_code": "452025",
+  "slug": "miyakonojo",
+  "source_file": "FY2024-layer2_miyakonojo.json",
+  "record_sha256": "b34cbe7730bb278dacb7ca08b93a0c3ce1e2148399447ef4510ab6e9d0e5fa47",
+  "n_nodes": 1702,
+  "n_cells": 14
+ },
+ {
+  "municipality_code": "472018",
+  "slug": "naha",
+  "source_file": "FY2024-layer2_naha.json",
+  "record_sha256": "0f2931f333e82d9a76c7315af939174b9d665de0a7c71bda08ff25d57f571f54",
+  "n_nodes": 1571,
   "n_cells": 10
  },
  {
