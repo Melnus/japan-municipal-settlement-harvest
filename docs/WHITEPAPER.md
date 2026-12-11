@@ -135,7 +135,7 @@ Layer 1.5 is published in the repository under `layer15/`.
 
 ### 4.3 Layer 2: 14 bodies through the gate
 
-The Kashiwa City pilot (763-page settlement book) established the method: expenditure 116 moku / 1,115 setsu totalling ¥168,389,488,303 at 100% section coverage, with internal rollups matching the printed totals to the yen. Four batches extended this to **14 confirmed bodies, covering 3.2933% of national FY2024 expenditure**. Of the 277 bodies with population ≥ 100,000, settlement-book links were found for 135 (48.7%); 60 of those have been attempted and 75 remain untouched; the rest publish only reports/overviews or compendia. The binding constraint on Layer 2 is publication practice, not parsing: most municipalities do not publish a usable settlement book at all (§5.4).
+The Kashiwa City pilot (763-page settlement book) established the method: expenditure 116 moku / 1,115 setsu totalling ¥168,389,488,303 at 100% section coverage, with internal rollups matching the printed totals to the yen. Four batches extended this to **14 confirmed bodies, covering 3.2933% of national FY2024 expenditure** (pilot phase). Expansion continued in expenditure order; as of 2026-12-11, **114 bodies are confirmed and published, covering about 29.82% of national FY2024 expenditure** (see README for the current count). Of the 277 bodies with population ≥ 100,000, settlement-book links were found for 135 (48.7%); 60 of those have been attempted and 75 remain untouched; the rest publish only reports/overviews or compendia. The binding constraint on Layer 2 is publication practice, not parsing: most municipalities do not publish a usable settlement book at all (§5.4).
 
 ### 4.4 Contractor layer: pilot and first chain pass (unpublished)
 
@@ -192,7 +192,7 @@ Within the limits of that survey, the Harvester's distinguishing combination is:
 
 - Layer 1 counts, verification breakdown, card-sweep and soundness-ratio results: repository README; `docs/METHODOLOGY.md`; `registry/manifest.json`; exception and deviation-candidate ledgers. Layer 1 Parquet conversion (sizes, three-stage verification): manifest key `layer1_parquet`; `layer1/SUMMARY.md`; `layer1/CONVERSION_LOG.md`.
 - Layer 1.5 inventories, cross-checks, FY2025 ingestion, unparsed tables: `docs/LAYER15.md`; manifest keys `layer15_estat`, `layer15_parquet` (sizes, cell counts, three-stage verification results).
-- Layer 2 pilot and cumulative coverage (14 bodies; 3.2933% of FY2024 national expenditure; 135 of 277 with book links; 60 attempted / 75 untouched): `docs/LAYER2_PILOT.md`, `docs/LAYER2_BATCH4.md`, manifest keys `layer2_pilot_kashiwa_fy2024`, `layer2_batch*`. Layer 2 Parquet conversion: manifest key `layer2_parquet`; `layer2/SUMMARY.md`; `layer2/CONVERSION_LOG.md`.
+- Layer 2 pilot and cumulative coverage (pilot phase: 14 bodies; 3.2933% of FY2024 national expenditure; 135 of 277 with book links; 60 attempted / 75 untouched; as of 2026-12-11: 114 bodies, about 29.82%): `docs/LAYER2_PILOT.md`, `docs/LAYER2_BATCH4.md`, manifest keys `layer2_pilot_kashiwa_fy2024`, `layer2_batch*`. Layer 2 Parquet conversion: manifest key `layer2_parquet`; `layer2/SUMMARY.md`; `layer2/CONVERSION_LOG.md`.
 - Scale distribution (277 bodies / 65.5%; 543 bodies / 4.8%): `docs/STRATEGY.md`.
 - Contractor pilot and chain pass 1: `contractors/README.md`, `contractors/CONTRACTOR_METHOD.md`, `contractors/CHAIN_pass1_report.md`, manifest keys `contractor_layer_pilot`, `contractor_layer_chain_pass1`.
 - Prior-work survey: `docs/SIMILAR_PROJECTS.md` (survey date 2026-12-07).

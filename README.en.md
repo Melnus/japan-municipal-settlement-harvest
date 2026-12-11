@@ -4,6 +4,8 @@ A database of settlement (final accounts) data for every municipality in Japan, 
 
 Municipal settlements are published at inconsistent levels of detail and in inconsistent formats from one municipality to another, and are repeatedly transcribed and aggregated on their way into national and prefectural statistics. This project collects the published material directly from the edge, and builds a database while verifying it against the arithmetic of the settlement documents themselves (totals = the sum of their breakdowns).
 
+For SQL access, the Hugging Face mirror ([Melnus/japan-municipal-settlement-harvest](https://huggingface.co/datasets/Melnus/japan-municipal-settlement-harvest)) is convenient. A snapshot is also deposited on Zenodo (version DOI: [10.5281/zenodo.25078421](https://doi.org/10.5281/zenodo.25078421); all-versions DOI: [10.5281/zenodo.25078420](https://doi.org/10.5281/zenodo.25078420); the deposit is the 2026-12-11 snapshot from when Layer 2 stood at 60 bodies).
+
 ## Contents
 
 ### Layer 1: Fiscal Status Compendia / Settlement Cards (`layer1/`)
@@ -47,7 +49,7 @@ LIMIT 10;
 The four levels of the municipal account classification, from the broadest category down to the line item: *kan* （款， top-level category) → *kō* （項， sub-category) → *moku* （目， item) → *setsu* （節， line item, by nature of expenditure).
 
 - Parsed itemised statements (jiko-betsu meisai-sho) from the settlement books published by each municipality
-- For FY2024, contains the **114 bodies** for which the rollup from setsu → moku → kō → kan matched the printed totals of the settlement book to the yen (about 29.82% of national expenditure; the target set is the 277 bodies with population ≥100,000 plus 24 with anomalous fiscal indicators, being expanded in expenditure order — this README carries the current confirmed count)
+- For FY2024, contains the **114 bodies (as of 2026-12-11)** for which the rollup from setsu → moku → kō → kan matched the printed totals of the settlement book to the yen (about 29.82% of national expenditure as of 2026-12-11; the target set is the 277 bodies with population ≥100,000 plus 24 with anomalous fiscal indicators, being expanded in expenditure order — this README carries the current confirmed count)
 - Data for bodies that did not pass the arithmetic check is not included
 - Note: Inazawa City, Koganei City, Sapporo City, Sakai City, Itabashi Ward, Takamatsu City, Nara City, Miyakonojo City and Setagaya Ward had their item/line names recovered from the glyph layer of their settlement-book PDFs (CID glyph map or substitution-cipher text layer). Amounts and hierarchy are fixed by to-the-yen agreement with the printed totals, but low-frequency names may contain similar-glyph substitutions or truncation as printed
 - Note: Toyohashi City's book was obtained as a cache copy of the official URL (the official host presented a bot wall; cover, contents and totals cross-checked, byte identity with the official host unverified). For Suita City and Miyakonojo City the detail-book PDF is on the official domain but the linking page was not pinned down
