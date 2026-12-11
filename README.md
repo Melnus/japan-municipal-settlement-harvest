@@ -46,9 +46,9 @@ SQLで使うならHugging Face（[Melnus/japan-municipal-settlement-harvest](htt
 - `layer1/` … 第1層のParquet（年度別、bodies/columns/cells と索引）
 - `layer15/` … 第1.5層のParquet（年度別、bodies/columns/cells と索引）
 - `layer2/` … 第2層のParquet（年度別、bodies/nodes/cells と索引）
-- `docs/` … 方針・収集と検証の方法・調査・第2層バッチ報告などの文書。プロジェクト全体の白書は `docs/WHITEPAPER.md`（英語）。作業方法の正本は `docs/METHOD.md`、判断原則は `docs/RULES.md`、公開手順は `docs/PUBLISH.md`
+- `docs/` … 文書（`method/` 方法と原則、`layers/` 層別記録、`research/` 調査、白書は直下）。プロジェクト全体の白書は `docs/WHITEPAPER.md`（英語）。作業方法の正本は `docs/method/METHOD.md`、判断原則は `docs/method/RULES.md`、公開手順は `docs/method/PUBLISH.md`
 - `registry/` … manifest、index、例外台帳、逸脱候補台帳、第2層の対象リストと棚卸し
-- `src/` … 収集・解析・検証に使ったスクリプト一式
+- `src/` … 収集・解析・検証に使ったスクリプト一式（`layer1/`・`layer15/`・`layer2/`・`parquet/` に分類）
 - `CHANGELOG.md` … 公開データの訂正・追加の記録（範囲と理由）
 
 ## データの読み方

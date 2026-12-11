@@ -190,10 +190,10 @@ Within the limits of that survey, the Harvester's distinguishing combination is:
 
 ## 8. Sources for the figures in this paper
 
-- Layer 1 counts, verification breakdown, card-sweep and soundness-ratio results: repository README; `docs/METHODOLOGY.md`; `registry/manifest.json`; exception and deviation-candidate ledgers. Layer 1 Parquet conversion (sizes, three-stage verification): manifest key `layer1_parquet`; `layer1/SUMMARY.md`; `layer1/CONVERSION_LOG.md`.
-- Layer 1.5 inventories, cross-checks, FY2025 ingestion, unparsed tables: `docs/LAYER15.md`; manifest keys `layer15_estat`, `layer15_parquet` (sizes, cell counts, three-stage verification results).
-- Layer 2 pilot and cumulative coverage (pilot phase: 14 bodies; 3.2933% of FY2024 national expenditure; 135 of 277 with book links; 60 attempted / 75 untouched; as of 2026-12-11: 114 bodies, about 29.82%): `docs/LAYER2_PILOT.md`, `docs/LAYER2_BATCH4.md`, manifest keys `layer2_pilot_kashiwa_fy2024`, `layer2_batch*`. Layer 2 Parquet conversion: manifest key `layer2_parquet`; `layer2/SUMMARY.md`; `layer2/CONVERSION_LOG.md`.
-- Scale distribution (277 bodies / 65.5%; 543 bodies / 4.8%): `docs/STRATEGY.md`.
+- Layer 1 counts, verification breakdown, card-sweep and soundness-ratio results: repository README; `docs/method/METHODOLOGY.md`; `registry/manifest.json`; exception and deviation-candidate ledgers. Layer 1 Parquet conversion (sizes, three-stage verification): manifest key `layer1_parquet`; `layer1/SUMMARY.md`; `layer1/CONVERSION_LOG.md`.
+- Layer 1.5 inventories, cross-checks, FY2025 ingestion, unparsed tables: `docs/layers/LAYER15.md`; manifest keys `layer15_estat`, `layer15_parquet` (sizes, cell counts, three-stage verification results).
+- Layer 2 pilot and cumulative coverage (pilot phase: 14 bodies; 3.2933% of FY2024 national expenditure; 135 of 277 with book links; 60 attempted / 75 untouched; as of 2026-12-11: 114 bodies, about 29.82%): `docs/layers/LAYER2_PILOT.md`, `docs/layers/LAYER2_BATCH4.md`, manifest keys `layer2_pilot_kashiwa_fy2024`, `layer2_batch*`. Layer 2 Parquet conversion: manifest key `layer2_parquet`; `layer2/SUMMARY.md`; `layer2/CONVERSION_LOG.md`.
+- Scale distribution (277 bodies / 65.5%; 543 bodies / 4.8%): `docs/research/STRATEGY.md`.
 - Contractor pilot and chain pass 1: `contractors/README.md`, `contractors/CONTRACTOR_METHOD.md`, `contractors/CHAIN_pass1_report.md`, manifest keys `contractor_layer_pilot`, `contractor_layer_chain_pass1`.
 - Prior-work survey: `docs/SIMILAR_PROJECTS.md` (survey date 2026-12-07).
 - Redistribution and personal-information review: `contractors/REDISTRIBUTION_NOTES.md`, which records the source sites' terms pages and the primary PPC sources cited in §7 (Guidelines Q&A Q1-5 and Q4-4; PPC FAQ on representatives' information).
