@@ -3,42 +3,42 @@
  "kind": "ext",
  "source_file": "layer15/FY2023-layer15-ext.json",
  "format": "parts",
- "started": "2026-12-09T16:43:38.394962",
+ "started": "2026-12-11T04:05:44.949176",
  "stage1_internal": {
   "records": 3073,
   "duplicate_codes": 0,
   "codes_sorted_ascending": true,
   "rows_total": 4403609,
-  "cells_total": 55965476,
-  "parts_appearances_total": 307300,
-  "distinct_parts": 100,
+  "cells_total": 55974695,
+  "parts_appearances_total": 310373,
+  "distinct_parts": 101,
   "value_type_census": {
-   "int": 55489161,
-   "NoneType": 476315
+   "int": 55492234,
+   "NoneType": 482461
   },
   "rows_with_keyset_mismatch": 0,
   "inconsistencies": [],
   "inconsistency_counts": {}
  },
- "source_size_bytes": 2869887052,
- "source_sha256": "2e6c482af4b4d57d7d2271ede9515ac1ee8cabc0c51ba8e9cc1daf0b65a7ae7c",
+ "source_size_bytes": 2879610478,
+ "source_sha256": "488159314714d69f7e0e51b51dbb2493af5cb551efa152372a27b28bd41cf83c",
  "parquet_sizes": {
   "FY2023-layer15-ext-bodies.parquet": 80258,
-  "FY2023-layer15-ext-columns.parquet": 30630,
-  "FY2023-layer15-ext-cells.parquet": 40564483
+  "FY2023-layer15-ext-columns.parquet": 30870,
+  "FY2023-layer15-ext-cells.parquet": 40646693
  },
- "convert_seconds": 194.7,
+ "convert_seconds": 286.6,
  "stage2_verify": {
-  "parquet_cells_rows": 55965476,
-  "cells_compared": 55965476,
+  "parquet_cells_rows": 55974695,
+  "cells_compared": 55974695,
   "cell_mismatches": 0,
   "first_mismatches": [],
   "leftover_expected": 0,
   "leftover_parquet": 0,
   "bodies_codes_match_in_order": true,
   "bodies_rows": 3073,
-  "seconds": 193.4
+  "seconds": 280.3
  },
- "finished": "2026-12-09T16:50:06.466579",
- "total_seconds": 388.1
+ "finished": "2026-12-11T04:15:11.875387",
+ "total_seconds": 566.9
 }

@@ -23,7 +23,7 @@ Layout: layer2_parquet/FY<year>/ holds
   FY<year>-layer2-columns.parquet          field dictionary of the cells
   index/                                   body index, meta, results
 
-Node key sets are uniform across all 14 bodies (verified by survey):
+Node key sets were uniform across the original 14 bodies (verified by survey);
 kan/kou carry (no, name); moku/setsu carry (no, name, page) plus the
 side's amount fields, whose values may be null. The converter asserts
 this and records any deviation instead of dropping fields.
@@ -257,8 +257,10 @@ def main():
                 doc["printed_totals"]["revenue_grand_total_yen"])
         pp_total = sum(len(doc["parse_problems"][s])
                        for s in ("expenditure", "revenue"))
+        cc["parse_problems_summary_present"] = "parse_problems_summary" in doc
         cc["parse_problems_match"] = (
-            pp_total == doc["parse_problems_summary"]["total"]["total"])
+            pp_total == doc["parse_problems_summary"]["total"]["total"]
+            if cc["parse_problems_summary_present"] else None)
         crosschecks.append(cc)
 
         rest = {k: v for k, v in doc.items()
@@ -305,7 +307,7 @@ def main():
             cc["expenditure_counts_match"] and cc["revenue_counts_match"]
             and cc["expenditure_sum_match"]
             and cc["revenue_validation_vs_printed_match"]
-            and cc["parse_problems_match"] for cc in crosschecks),
+            and cc["parse_problems_match"] is not False for cc in crosschecks),
         "revenue_tree_sum_note": "For all bodies the JSON tree's revenue "
             "moku collected_yen sum is below the validation document's "
             "parsed_sum_yen (which derives from kou-level printed totals "

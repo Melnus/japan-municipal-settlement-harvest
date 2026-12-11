@@ -47,9 +47,10 @@ LIMIT 10;
 The four levels of the municipal account classification, from the broadest category down to the line item: *kan* （款， top-level category) → *kō* （項， sub-category) → *moku* （目， item) → *setsu* （節， line item, by nature of expenditure).
 
 - Parsed itemised statements (jiko-betsu meisai-sho) from the settlement books published by each municipality
-- For FY2024, contains the **14 bodies** for which the rollup from setsu → moku → kō → kan matched the printed totals of the settlement book to the yen (3.29% of national expenditure)
+- For FY2024, contains the **60 bodies** for which the rollup from setsu → moku → kō → kan matched the printed totals of the settlement book to the yen (about 8.10% of national expenditure; the target set is the 277 bodies with population ≥100,000 plus 24 with anomalous fiscal indicators, being expanded in expenditure order — this README carries the current confirmed count)
 - Data for bodies that did not pass the arithmetic check is not included
-- Storage format is Parquet (under `FY2024/`: bodies / nodes / cells / validation-bodies / columns, plus indexes). Converted from the source JSON (5,861,248 bytes) to 5 Parquet files totalling 579,609 bytes, under the same three-stage verification as Layer 1, with zero mismatches across all values. The source JSON is retained as the canonical copy; the JSON version also remains available in the Git history
+- Note: Inazawa City and Koganei City were recovered via the CID glyph map of their settlement-book PDFs. Amounts and hierarchy are fixed by to-the-yen agreement with the printed totals, but low-frequency item/line names may contain similar-glyph substitutions
+- Storage format is Parquet (under `FY2024/`: bodies / nodes / cells / validation-bodies / columns, plus indexes). Converted from the source JSON (23,146,017 bytes) to 5 Parquet files totalling 2,060,573 bytes, under the same three-stage verification as Layer 1, with zero mismatches across all 715,104 compared cells. The source JSON is retained as the canonical copy; the JSON version also remains available in the Git history
 
 ## Known exceptions
 
@@ -61,7 +62,7 @@ The four levels of the municipal account classification, from the broadest categ
 - `layer1/` … Layer 1 Parquet (by fiscal year; bodies / columns / cells plus indexes)
 - `layer15/` … Layer 1.5 Parquet (by fiscal year; bodies / columns / cells plus indexes)
 - `layer2/` … Layer 2 Parquet (by fiscal year; bodies / nodes / cells plus indexes)
-- `docs/` … Policy, collection and verification methods, surveys, and Layer 2 batch reports
+- `docs/` … Policy, collection and verification methods, surveys, and Layer 2 batch reports. The project white paper is `docs/WHITEPAPER.md`
 - `registry/` … The manifest, index, exception ledger, deviation-candidate ledger, and Layer 2 target lists and inventories
 - `src/` … The full set of scripts used for collection, parsing, and verification
 - `CHANGELOG.md` … Corrections and additions to the published data, with ranges and reasons

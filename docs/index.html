@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>日本の全市町村決算データベース（FY2020–FY2024）｜ japan-municipal-settlement-harvest</title>
-<meta name="description" content="日本全国1,741市町村の決算データを、公表資料から直接収集し、決算書自身の算術で検証して機械可読なJSONにしたデータベース。FY2020–FY2024の第1層8,705レコード（検算：全項目合格8,699件／不合格2件／未検証4件）と、決算書の節レベルまで収録した第2層（確定14団体）を公開しています。">
+<meta name="description" content="日本全国1,741市町村の決算データを、公表資料から直接収集し、決算書自身の算術で検証して機械可読なParquet形式（全層統一）のデータベース。FY2020–FY2024の第1層8,705レコード（検算：全項目合格8,699件／不合格2件／未検証4件）、第1.5層（地方財政状況調査・FY2020–FY2025）と、決算書の節レベルまで収録した第2層（人口10万以上の団体等を対象に順次拡張中。確定団体数はREADMEに記載）を公開しています。">
 <link rel="canonical" href="https://melnus.github.io/japan-municipal-settlement-harvest/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="japan-municipal-settlement-harvest">
 <meta property="og:title" content="日本の全市町村決算データベース（FY2020–FY2024）">
-<meta property="og:description" content="全国1,741市町村の決算データを末端の公表資料から収集し、合計＝内訳の和で検証した機械可読JSONデータベース。第1層8,705レコードと、決算書の節レベルの第2層を公開。">
+<meta property="og:description" content="全国1,741市町村の決算データを末端の公表資料から収集し、合計＝内訳の和で検証した機械可読Parquetデータベース（全層Parquet統一）。第1層8,705レコード、第1.5層（地方財政状況調査）、決算書の節レベルの第2層（人口10万以上の団体等を対象に順次拡張中。確定団体数はREADMEに記載）を公開。">
 <meta property="og:url" content="https://melnus.github.io/japan-municipal-settlement-harvest/">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
@@ -18,7 +18,7 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "日本の全市町村決算データベース（japan-municipal-settlement-harvest）",
-  "description": "日本全国1,741市町村の決算データを、総務省・都道府県・市町村の公表資料から直接収集し、決算書自身の算術（合計＝内訳の和）で検証して機械可読なJSONにしたデータベース。第1層は財政状況資料集／決算カード由来のFY2020–FY2024・8,705レコード、第2層は決算書の款・項・目・節レベル（FY2024・確定14団体）。",
+  "description": "日本全国1,741市町村の決算データを、総務省・都道府県・市町村の公表資料から直接収集し、決算書自身の算術（合計＝内訳の和）で検証して機械可読なParquet形式（全層統一）にしたデータベース。第1層は財政状況資料集／決算カード由来のFY2020–FY2024・8,705レコード、第1.5層は地方財政状況調査個別データ（FY2020–FY2025）、第2層は決算書の款・項・目・節レベル（FY2024、人口10万以上の団体等を対象に順次拡張中。確定団体数はREADMEに記載）。",
   "url": "https://melnus.github.io/japan-municipal-settlement-harvest/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": {
@@ -33,7 +33,7 @@
   },
   "distribution": {
     "@type": "DataDownload",
-    "encodingFormat": "application/json",
+    "encodingFormat": "application/vnd.apache.parquet",
     "contentUrl": "https://github.com/Melnus/japan-municipal-settlement-harvest"
   }
 }
@@ -58,7 +58,7 @@
 <body>
 <main>
   <h1>日本の全市町村決算データベース</h1>
-  <p class="sub">japan-municipal-settlement-harvest — 全国1,741市町村の決算を、末端の公表資料から集めて検証した機械可読JSONデータベース</p>
+  <p class="sub">japan-municipal-settlement-harvest — 全国1,741市町村の決算を、末端の公表資料から集めて検証した機械可読Parquetデータベース（全層Parquet統一）</p>
 
   <h2>このプロジェクトについて</h2>
   <p>市町村の決算は、公表の粒度も様式も団体ごとにバラバラで、国や県の統計に上がってくる過程で転記と集約が繰り返されます。このプロジェクトは、公表資料を末端から直接集め、決算書自身の算術（合計＝内訳の和）で検証しながらデータベース化する試みです。出典のない項目は null のまま記録し、推測で埋めることはしていません。</p>
@@ -66,8 +66,8 @@
   <h2>収録範囲</h2>
   <table>
     <tr><th>第1層</th><td>財政状況資料集／決算カード由来。FY2020–FY2024 × 全1,741市町村 ＝ <span class="num">8,705</span>レコード。歳入・歳出の総額、目的別内訳、性質別内訳、実質収支、財政力指数、経常収支比率、実質公債費比率、将来負担比率、人口・世帯数・面積を収録。</td></tr>
-    <tr><th>第1.5層</th><td>e-Stat「地方財政状況調査 個別データ」（政府統計コード 00200251）の取り込み作業中。目的別×性質別のクロス表まで含みます。リポジトリへの収録は取り込み完了後を予定しています。</td></tr>
-    <tr><th>第2層</th><td>各市町村が公表する決算書の事項別明細書を解析した、款・項・目・節レベル。FY2024について、節→目→項→款の積み上げが決算書の印刷合計と円単位で全一致した<span class="num">14</span>団体を収録（全国歳出の<span class="num">3.29</span>%）。検算に合格しなかった団体のデータは収録していません。</td></tr>
+    <tr><th>第1.5層</th><td>e-Stat「地方財政状況調査 個別データ」（政府統計コード 00200251）。FY2020–FY2025を取り込み済みで、目的別×性質別のクロス表まで含みます。</td></tr>
+    <tr><th>第2層</th><td>各市町村が公表する決算書の事項別明細書を解析した、款・項・目・節レベル。FY2024について、節→目→項→款の積み上げが決算書の印刷合計と円単位で全一致した団体を収録しています。対象は人口10万以上の277団体と財政指標に異常値のある24団体で、歳出順に順次拡張中です（確定団体数と全国歳出シェアはREADMEに記載）。検算に合格しなかった団体のデータは収録していません。</td></tr>
   </table>
 
   <h2>検証方法</h2>
@@ -84,12 +84,13 @@
 
   <h2>リポジトリの構成</h2>
   <ul>
-    <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest/tree/main/data">data/</a> — 第1層のJSON（FY2020–FY2024 × 47都道府県）</li>
-    <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest/tree/main/layer2">layer2/</a> — 第2層のJSON（確定14団体のデータと検証ファイル）</li>
+    <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest/tree/main/layer1">layer1/</a> — 第1層のParquet（FY2020–FY2024）</li>
+    <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest/tree/main/layer15">layer15/</a> — 第1.5層のParquet（FY2020–FY2025）</li>
+    <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest/tree/main/layer2">layer2/</a> — 第2層のParquet（確定団体のデータと検証情報。確定団体数はREADMEに記載）</li>
     <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest/tree/main/docs">docs/</a> — 方針・方法論・第2層バッチ記録などの文書</li>
     <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest/tree/main/registry">registry/</a> — manifest、例外台帳、逸脱候補台帳、対象リストなどの台帳類</li>
     <li>機械可読な入口（raw直リンク）— <a href="https://raw.githubusercontent.com/Melnus/japan-municipal-settlement-harvest/main/registry/index.json">registry/index.json</a>／<a href="https://raw.githubusercontent.com/Melnus/japan-municipal-settlement-harvest/main/registry/manifest.json">registry/manifest.json</a></li>
-    <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest">リポジトリ本体（GitHub）</a> — データ出典は総務省「市町村決算カード」「財政状況資料集」および各都道府県・市町村の公表資料、e-Stat「地方財政状況調査 個別データ」（第1.5層、作業中）です。公表資料の原書（PDF・Excel）はリポジトリには含みません。</li>
+    <li><a href="https://github.com/Melnus/japan-municipal-settlement-harvest">リポジトリ本体（GitHub）</a> — データ出典は総務省「市町村決算カード」「財政状況資料集」および各都道府県・市町村の公表資料、e-Stat「地方財政状況調査 個別データ」（第1.5層）です。公表資料の原書（PDF・Excel）はリポジトリには含みません。</li>
   </ul>
 
   <h2>データの再利用条件</h2>

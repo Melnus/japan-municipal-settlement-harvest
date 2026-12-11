@@ -1886,7 +1886,7 @@
   "items": {
    "M1_autorun_stage4": "実装済み（cron登録は2026-12-07 11:00 JST以降の承認待ち）",
    "M2_fy2025": "第1.5層側は着手可能（e-Stat調査年2026が2026-11-27公表済み）、第1層は公表待ち",
-   "M3_layer2_expansion": "進行中（確定14団体）",
+   "M3_layer2_expansion": "進行中（確定60団体、2026-12-11公開）",
    "M4_stage3_normalization": "未着手",
    "M5_project_level_layer_design": "未着手",
    "M6_derived_layer": "未着手（判断材料づくりまで）"
@@ -1948,7 +1948,7 @@
     "FY2024": 3062,
     "FY2025": 3053
    },
-   "cells_total": 401043115,
+   "cells_total": 401055483,
    "note": "市町村 1,741 団体は本体・全年度でそろっている。FY2023 以降の本体と拡張には広域連合・一部事務組合等を含む。"
   },
   "verification": {
@@ -2036,5 +2036,54 @@
    "src/layer12_parquet_stage3.py"
   ],
   "log": "layer2/CONVERSION_LOG.md"
+ },
+ "layer2_parquet_60_20261211": {
+  "date": "2026-12-11",
+  "scope": "第2層 FY2024 確定60団体（全国歳出約8.10%、第1層普通会計基準）への拡張公開。14団体版（layer2_parquet）を置換。対象は人口10万以上277団体＋財政異常値24団体、歳出順に順次拡張中。",
+  "sizes": {
+   "source_json_bytes_total": 23146017,
+   "parquet_bytes_total": 2060573,
+   "parquet_files": 5
+  },
+  "records": {
+   "bodies": 60,
+   "documents": 120,
+   "nodes_total": 99769,
+   "cells_total": 28429,
+   "cells_compared_stage2": 715104
+  },
+  "verification": {
+   "stage1": "ノード数が60団体すべてで検証文書と一致、歳出の目合計が検証文書parsed合計と60/60一致、検証結果pass×60。parse_problems_summaryは14団体にのみ存在し、その範囲で合計一致。46団体は当該項目なしとして記録。",
+   "stage2": "120文書をParquetから再構成し型込み厳密比較: 715,104セルで不一致0。",
+   "stage3": "第2層コード↔第1層FY2024コード 60/60一致。",
+   "carried_over_source_property": "60団体すべてで歳入・目の収入済額合計が検証文書parsed_sum_yenを下回る（原データ側の性質、両値記録、補正なし）。",
+   "name_recovery_note": "稲沢市・小金井市はCIDグリフマップで目・節名称を復元。金額・階層は円単位一致で確定、低頻度名称に類似グリフ取り違えの可能性を注記。"
+  },
+  "summary": "layer2/SUMMARY.md"
+ },
+ "layer15_t40_correction_fy2020_2023_20261211": {
+  "date": "2026-12-11",
+  "scope": "FY2020–FY2023 第1.5層拡張・40表の総計列（列013）欠落と補修費行見出し誤りの訂正。FY2024訂正（2026-12-10）と同種・同方式。",
+  "col013_row06_cells": {
+   "FY2020": 3108,
+   "FY2021": 3100,
+   "FY2022": 3087,
+   "FY2023": 3073
+  },
+  "previously_published_cells_compared": {
+   "FY2020": 223776,
+   "FY2021": 223200,
+   "FY2022": 222264,
+   "FY2023": 221256
+  },
+  "previously_published_value_mismatches": 0,
+  "parquet_all_cell_compare_mismatches": 0,
+  "parquet_cells_compared": {
+   "FY2020": 58256352,
+   "FY2021": 56398300,
+   "FY2022": 56254401,
+   "FY2023": 55974695
+  },
+  "changelog": "CHANGELOG.md 2026-12-11"
  }
 }
