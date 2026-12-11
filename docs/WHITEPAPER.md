@@ -197,9 +197,9 @@ Within the limits of that survey, the Harvester's distinguishing combination is:
 - Layer 1.5 inventories, cross-checks, FY2025 ingestion, unparsed tables: `docs/layers/LAYER15.md`; manifest keys `layer15_estat`, `layer15_parquet` (sizes, cell counts, three-stage verification results).
 - Layer 2 pilot and cumulative coverage (pilot phase: 14 bodies; 3.2933% of FY2024 national expenditure; 135 of 277 with book links; 60 attempted / 75 untouched; as of 2026-12-11: 114 bodies, about 29.82%): `docs/layers/LAYER2_PILOT.md`, `docs/layers/LAYER2_BATCH4.md`, manifest keys `layer2_pilot_kashiwa_fy2024`, `layer2_batch*`. Layer 2 Parquet conversion: manifest key `layer2_parquet`; `layer2/SUMMARY.md`; `layer2/CONVERSION_LOG.md`.
 - Scale distribution (277 bodies / 65.5%; 543 bodies / 4.8%): `docs/research/STRATEGY.md`.
-- Contractor pilot and chain pass 1: `contractors/README.md`, `contractors/CONTRACTOR_METHOD.md`, `contractors/CHAIN_pass1_report.md`, manifest keys `contractor_layer_pilot`, `contractor_layer_chain_pass1`.
-- Prior-work survey: `docs/SIMILAR_PROJECTS.md` (survey date 2026-12-07).
-- Redistribution and personal-information review: `contractors/REDISTRIBUTION_NOTES.md`, which records the source sites' terms pages and the primary PPC sources cited in §7 (Guidelines Q&A Q1-5 and Q4-4; PPC FAQ on representatives' information).
+- Contractor pilot and chain pass 1: working notes under `contractors/` (unpublished; available on request), manifest keys `contractor_layer_pilot`, `contractor_layer_chain_pass1`.
+- Prior-work survey: conducted 2026-12-07; survey notes unpublished (available on request).
+- Redistribution and personal-information review: working notes under `contractors/` (unpublished; available on request), which record the source sites' terms pages and the primary PPC sources cited in §7 (Guidelines Q&A Q1-5 and Q4-4; PPC FAQ on representatives' information).
 
 ---
 

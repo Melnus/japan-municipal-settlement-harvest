@@ -12,3 +12,14 @@
 公開先：GitHub（正本）／Hugging Face（ミラー、SQL利用向け）／Zenodo（2026-12-11スナップショット、第2層60団体時点。DOI 10.5281/zenodo.25078421、全バージョンDOI 10.5281/zenodo.25078420）
 
 訂正・追加の履歴は `CHANGELOG.md`。確定団体数の正は本ファイルとREADME。
+
+## Status (English)
+
+Last updated: 2026-12-11
+
+| Layer | Content | State (as of 2026-12-11) |
+|---|---|---|
+| Layer 1 | Fiscal status compendia / settlement cards | FY2020–FY2024 × all 1,741 municipalities = 8,705 records. Verification: 8,699 pass / 2 fail (Iga City FY2023–FY2024, supply-side ¥1,000 discrepancy) / 4 unverified |
+| Layer 1.5 | Local Finance Survey individual data (e-Stat 00200251) | FY2020–FY2025, 401,055,483 cells. FY2025 extension: 62 tables (five integrated 2026-12-10). Table 40 total-column omission corrected for FY2020–FY2024 |
+| Layer 2 | Settlement books, section level | FY2024, 114 bodies confirmed and published (about 29.82% of national expenditure). Target set: 277 bodies with population ≥100,000 plus 24 with anomalous fiscal indicators = 301, expanding in expenditure order |
+| Layer 3 | Contractor lists | Design and Kashiwa pilot only; starts after Layer 2 (layer order) |
