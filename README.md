@@ -50,6 +50,7 @@ SQLで使うならHugging Face（[Melnus/japan-municipal-settlement-harvest](htt
 - `registry/` … manifest、index、例外台帳、逸脱候補台帳、第2層の対象リストと棚卸し
 - `src/` … 収集・解析・検証に使ったスクリプト一式（`layer1/`・`layer15/`・`layer2/`・`parquet/` に分類）
 - `CHANGELOG.md` … 公開データの訂正・追加の記録（範囲と理由）
+- `FUNDING.md` … 資金源・利益相反の開示
 
 ## データの読み方
 

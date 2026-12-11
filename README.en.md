@@ -6,7 +6,7 @@ Municipal settlements are published at inconsistent levels of detail and in inco
 
 For SQL access, the Hugging Face mirror ([Melnus/japan-municipal-settlement-harvest](https://huggingface.co/datasets/Melnus/japan-municipal-settlement-harvest)) is convenient. A snapshot is also deposited on Zenodo (version DOI: [10.5281/zenodo.25078421](https://doi.org/10.5281/zenodo.25078421); all-versions DOI: [10.5281/zenodo.25078420](https://doi.org/10.5281/zenodo.25078420); the deposit is the 2026-12-11 snapshot from when Layer 2 stood at 60 bodies).
 
-Current figures: [STATUS.md](STATUS.md). Corrections and additions: [CHANGELOG.md](CHANGELOG.md). Project white paper: [docs/WHITEPAPER.md](docs/WHITEPAPER.md). Method documents: [docs/README.md](docs/README.md).
+Current figures: [STATUS.md](STATUS.md). Funding and conflicts of interest: [FUNDING.md](FUNDING.md). Corrections and additions: [CHANGELOG.md](CHANGELOG.md). Project white paper: [docs/WHITEPAPER.md](docs/WHITEPAPER.md). Method documents: [docs/README.md](docs/README.md).
 
 ## Contents
 
