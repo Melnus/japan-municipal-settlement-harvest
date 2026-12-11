@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this dataset, please cite it as below. Data: CC BY 4.0. Code: MIT."
+message: "If you use this dataset, please cite it as below. The DOI is the all-versions DOI; specific snapshot versions are listed in STATUS.md. Data: CC BY 4.0. Code: MIT."
 title: "Japan Municipal Settlement Harvest — verified settlement database of all 1,741 Japanese municipalities (FY2020–FY2025)"
 abstract: "A verified, machine-readable (Apache Parquet) database of Japanese municipal settlement data built bottom-up from primary public sources. Layer 1: settlement cards for all 1,741 municipalities, FY2020–FY2024 (8,705 records). Layer 1.5: e-Stat Local Finance Survey individual data, FY2020–FY2025 (about 401 million cells). Layer 2: section-level settlement-book trees, FY2024, 114 bodies confirmed as of 2026-12-11 (about 29.82% of national municipal expenditure), each rollup matching printed totals to the yen."
 authors:
@@ -7,7 +7,7 @@ authors:
     orcid: "https://orcid.org/0009-0001-7903-0100"
 version: "2026-12-11"
 date-released: "2026-12-11"
-doi: "10.5281/zenodo.25078421"
+doi: "10.5281/zenodo.25078420"
 repository-code: "https://github.com/Melnus/japan-municipal-settlement-harvest"
 url: "https://huggingface.co/datasets/Melnus/japan-municipal-settlement-harvest"
 license: "CC-BY-4.0"

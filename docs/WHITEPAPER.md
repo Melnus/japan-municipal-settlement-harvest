@@ -1,6 +1,6 @@
 # From the Edge Inward: A Verified, Machine-Readable Database of Japanese Municipal Settlements
 
-**White paper / project report, 2026-12-10**
+**White paper / project report, 2026-12-11**
 Project: japan-municipal-settlement-harvest (the "Harvester")
 Author: Melnus
 Status: Published 2026-12-11. Figures are taken from the project's own records (manifest, ledgers, and layer reports) as cited in §8.
@@ -138,7 +138,7 @@ Layer 1.5 is published in the repository under `layer15/`.
 
 ### 4.3 Layer 2: from 14 pilot bodies to 114 (2026-12-11)
 
-The Kashiwa City pilot (763-page settlement book) established the method: expenditure 116 moku / 1,115 setsu totalling ¥168,389,488,303 at 100% section coverage, with internal rollups matching the printed totals to the yen. Four batches extended this to **14 confirmed bodies, covering 3.2933% of national FY2024 expenditure** (pilot phase). Expansion continued in expenditure order; as of 2026-12-11, **114 bodies are confirmed and published, covering about 29.82% of national FY2024 expenditure** (see README for the current count). At pilot stage, settlement-book links had been found for 135 of the 277 bodies with population ≥ 100,000 (48.7%). Deep-diving beyond the link inventory — fiscal-year budget/settlement pages and council document routes — repeatedly found books the inventory had recorded as summary-only, which is how coverage reached 114 bodies by 2026-12-11. The remaining constraint is publication practice: a substantial share of large municipalities publish the detail book only on paper, as image-only scans, or not at all (§5.4).
+The Kashiwa City pilot (763-page settlement book) established the method: expenditure 116 moku / 1,115 setsu totalling ¥168,389,488,303 at 100% section coverage, with internal rollups matching the printed totals to the yen. Four batches extended this to **14 confirmed bodies, covering 3.2933% of national FY2024 expenditure** (pilot phase). Expansion continued in expenditure order; as of 2026-12-11, **114 bodies are confirmed and published, covering about 29.82% of national FY2024 expenditure** (see `STATUS.md` for the current count). At pilot stage, settlement-book links had been found for 135 of the 277 bodies with population ≥ 100,000 (48.7%). Deep-diving beyond the link inventory — fiscal-year budget/settlement pages and council document routes — repeatedly found books the inventory had recorded as summary-only, which is how coverage reached 114 bodies by 2026-12-11. The remaining constraint is publication practice: a substantial share of large municipalities publish the detail book only on paper, as image-only scans, or not at all (§5.4).
 
 ### 4.4 Contractor layer: pilot and first chain pass (unpublished)
 
@@ -203,4 +203,4 @@ Within the limits of that survey, the Harvester's distinguishing combination is:
 
 ---
 
-*Prepared 2026-12-10; published in this repository 2026-12-11. Figures are as of the dates cited in §8; the README carries current counts.*
+*Prepared 2026-12-10; published in this repository 2026-12-11; revised 2026-12-11. Figures are as of the dates cited in §8; `STATUS.md` carries current counts.*
