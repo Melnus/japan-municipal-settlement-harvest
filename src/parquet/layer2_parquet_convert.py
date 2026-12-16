@@ -31,10 +31,10 @@ this and records any deviation instead of dropping fields.
 Stage 1: node counts per level/side, cross-checked against the counts
 recorded in each body's validation document; expenditure moku sums
 against the validation grand totals; parse-problem totals against
-parse_problems_summary; validation result census. (The revenue moku
-collected sums do not reproduce the validation parsed sums in the
-source data — both figures are recorded, neither corrected; see the
-stage-1 result's revenue_tree_sum_note.)
+parse_problems_summary; validation result census. (The revenue cross-check
+compares moku assessed sums; two bodies' validation totals are on
+the collected basis instead — both sums recorded, neither corrected;
+see the stage-1 result's revenue_tree_sum_note.)
 Stage 2: every document (data and validation) is reconstructed from
 the written Parquet and strictly deep-compared against the source JSON
 (all cells, types included). Sources are never modified.
@@ -53,7 +53,7 @@ import pyarrow.parquet as pq
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import parquet_common as pc
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 AMOUNTS = ("budget_yen", "spent_yen", "carryover_yen", "unused_yen",
            "assessed_yen", "collected_yen", "written_off_yen",
            "outstanding_yen")
@@ -239,7 +239,7 @@ def main():
             cc[f"{side}_counts_match"] = all(
                 got[lvl] == want[lvl] for lvl in
                 ("kan", "kou", "moku", "setsu"))
-            amt = "spent_yen" if side == "expenditure" else "collected_yen"
+            amt = "spent_yen" if side == "expenditure" else "assessed_yen"
             moku_sum = sum(r[amt] or 0 for r in nodes[n_before:]
                            if r["side"] == side and r["level"] == "moku")
             cc[f"{side}_moku_sum"] = moku_sum
@@ -247,12 +247,18 @@ def main():
                 vdoc["checks"][side]["grand_total"]["parsed_sum_yen"]
             cc[f"{side}_sum_match"] = (
                 moku_sum == cc[f"{side}_validation_parsed_sum"])
-        # The validation documents' revenue parsed_sum derives from the
-        # kou-level printed totals of their internal QA, and the JSON
-        # tree's moku collected_yen sums do not reproduce it (all 14
-        # bodies). That is a property of the source data, recorded here
-        # with both figures; neither is corrected. The expenditure sum
-        # does reproduce, and conversion losslessness is stage 2's job.
+            if side == "revenue":
+                cc["revenue_moku_collected_sum"] = sum(
+                    r["collected_yen"] or 0 for r in nodes[n_before:]
+                    if r["side"] == side and r["level"] == "moku")
+        # The validation documents' revenue parsed_sum is on the
+        # assessed_yen (chotei) basis for 112 of 114 bodies, so the
+        # revenue cross-check compares moku assessed_yen sums (fixed
+        # 2026-12-16; it previously compared collected_yen, producing
+        # a false mismatch for 111 bodies). Shizuoka and Sagamihara
+        # are the exceptions: their validation parsed_sum is on the
+        # collected_yen basis and equals their moku collected sum.
+        # Both sums are recorded per body; neither is corrected.
         cc["revenue_tree_sum_matches_validation"] = cc["revenue_sum_match"]
         gt = vdoc["checks"]["revenue"]["grand_total"]
         cc["revenue_validation_vs_printed_match"] = (
@@ -327,12 +333,16 @@ def main():
             and cc["expenditure_sum_match"]
             and cc["revenue_validation_vs_printed_match"]
             and cc["parse_problems_match"] is not False for cc in crosschecks),
-        "revenue_tree_sum_note": "For most bodies the JSON tree's revenue "
-            "moku collected_yen sum differs from the validation "
-            "document's parsed_sum_yen (which derives from kou-level "
-            "printed totals in the internal QA; 111 of 114 bodies in the "
-            "2026-12-11 run). Both figures are recorded per body in "
-            "crosschecks; neither is corrected.",
+        "revenue_tree_sum_note": "Revenue cross-check compares the JSON "
+            "tree's moku assessed_yen sum against the validation "
+            "document's parsed_sum_yen: 112 of 114 bodies match "
+            "(2026-12-16 run). Shizuoka and Sagamihara do not: their "
+            "validation parsed_sum is on the collected_yen basis and "
+            "equals their moku collected_yen sum instead. Both sums "
+            "are recorded per body in crosschecks; neither is "
+            "corrected. (Before 2026-12-16 this check wrongly compared "
+            "collected_yen for all bodies, showing a false mismatch "
+            "for 111 bodies; the Parquet data was unaffected.)",
         "problems": problems,
     }
     result["source_size_bytes"] = src_size

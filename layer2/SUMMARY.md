@@ -1,4 +1,4 @@
-# Layer 2 Parquet — verification summary (2026-12-11)
+# Layer 2 Parquet — verification summary (2026-12-11; revenue cross-check corrected 2026-12-16)
 
 Conversion of the Layer 2 settlement-book JSON (layer2/, FY2024,
 114 bodies × data + validation documents) to Parquet. Source JSON is
@@ -42,15 +42,26 @@ fields are preserved losslessly in cells.parquet under
   mismatches 0.
 - Stage 3: Layer 2 codes ↔ Layer 1 FY2024 codes: 114 / 114 matched.
 
-## Recorded source-data property (not a conversion issue)
+## Revenue cross-check (corrected 2026-12-16)
 
-For 111 of the 114 bodies, the JSON tree's revenue moku
-collected_yen sum differs from the validation document's
-parsed_sum_yen. The validation figure derives from the kou-level
-printed totals in its internal QA. Both figures are recorded per
-body in the stage-1 result (`crosschecks`); neither is corrected.
-Losslessness of the conversion itself is established by stage 2
-above.
+Until 2026-12-16 this summary reported that for 111 of the 114
+bodies the JSON tree's revenue moku collected_yen sum differed
+from the validation document's parsed_sum_yen. That was a
+comparison error in the converter, not a data defect: the
+validation parsed_sum is on the assessed_yen (調定額） basis, and
+the check wrongly compared collected_yen （収入済額） against it.
+
+Corrected check (moku assessed_yen sum vs validation
+parsed_sum_yen): 112 of 114 bodies match exactly. The two
+exceptions are Shizuoka City and Sagamihara City, whose
+validation parsed_sum is on the collected_yen basis instead and
+equals their moku collected_yen sum (Shizuoka: assessed
+388,673,295,816 / collected = validation 387,089,852,388;
+Sagamihara: assessed 366,524,856,885 / collected = validation
+359,794,590,156). Both sums are recorded per body in the stage-1
+result (`crosschecks`); neither is corrected. The Parquet data
+itself is unchanged by this fix (all five files byte-identical;
+stage 2 above re-verified 1,372,566 cells, mismatches 0).
 
 ## Name-recovery and provenance notes
 
@@ -79,5 +90,5 @@ Ichikawa City (outstanding-amount offsets of ¥589,000 and
 
 Detail: `FY2024/index/FY2024-layer2-result.json`,
 `FY2024-layer2-stage3.json`; narrative log in CONVERSION_LOG.md.
-Routine: `src/layer2_parquet_convert.py`, `src/parquet_common.py`,
-`src/layer12_parquet_stage3.py`.
+Routine: `src/parquet/layer2_parquet_convert.py`,
+`src/parquet/parquet_common.py`, `src/parquet/layer12_parquet_stage3.py`.
