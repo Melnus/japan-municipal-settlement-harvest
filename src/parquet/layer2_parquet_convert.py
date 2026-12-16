@@ -126,9 +126,16 @@ def walk_tree(nodes, side, code, level, prefix, out, problems, extras):
             # cells.parquet under node_extra (2026-12-11, 114-body run).
             for k in sorted(set(n.keys()) - expected):
                 extras.append((side, path, k, n[k]))
+        page = n.get("page")
+        if page is not None and not isinstance(page, int):
+            # Takarazuka prints page as "volume:page" strings; keep the
+            # original losslessly in node_extra, page column null
+            # (2026-12-16, 173-body run).
+            extras.append((side, path, "page", page))
+            page = None
         row = {"municipality_code": code, "side": side, "level": level,
                "path": path, "no": n["no"], "name": n["name"],
-               "page": n.get("page")}
+               "page": page}
         for a in AMOUNTS:
             row[a] = n.get(a) if level in ("moku", "setsu") else None
         out.append(row)
@@ -261,9 +268,14 @@ def main():
         # Both sums are recorded per body; neither is corrected.
         cc["revenue_tree_sum_matches_validation"] = cc["revenue_sum_match"]
         gt = vdoc["checks"]["revenue"]["grand_total"]
+        # Akashi prints no revenue grand total (printed_total_yen
+        # null); record not-applicable instead of a false mismatch
+        # (2026-12-16, 173-body run).
         cc["revenue_validation_vs_printed_match"] = (
-            gt["parsed_sum_yen"] == gt["printed_total_yen"])
-        if "revenue_grand_total_yen" in doc["printed_totals"]:
+            None if gt["printed_total_yen"] is None
+            else gt["parsed_sum_yen"] == gt["printed_total_yen"])
+        cc["printed_totals_present"] = "printed_totals" in doc
+        if "revenue_grand_total_yen" in doc.get("printed_totals", {}):
             cc["revenue_validation_vs_printed_match"] = (
                 cc["revenue_validation_vs_printed_match"] and
                 gt["printed_total_yen"] ==
@@ -271,9 +283,14 @@ def main():
         # parse_problems is normally {expenditure: [...], revenue: [...]};
         # a few bodies carry a plain list (empty). Record the shape and
         # count either way instead of stopping (2026-12-11, 114-body run).
-        pp = doc["parse_problems"]
+        # 3 bodies (higashihiroshima, obihiro, tottori) carry no
+        # parse_problems / printed_totals keys; record absence instead
+        # of stopping (2026-12-16, 173-body run).
+        pp = doc.get("parse_problems", [])
         cc["parse_problems_shape"] = (
-            "dict" if isinstance(pp, dict) else type(pp).__name__)
+            "dict" if isinstance(pp, dict)
+            else "absent" if "parse_problems" not in doc
+            else type(pp).__name__)
         pp_total = (sum(len(pp[s]) for s in ("expenditure", "revenue"))
                     if isinstance(pp, dict) else len(pp))
         cc["parse_problems_summary_present"] = "parse_problems_summary" in doc
@@ -331,11 +348,11 @@ def main():
         "crosschecks_all_match": all(
             cc["expenditure_counts_match"] and cc["revenue_counts_match"]
             and cc["expenditure_sum_match"]
-            and cc["revenue_validation_vs_printed_match"]
+            and cc["revenue_validation_vs_printed_match"] is not False
             and cc["parse_problems_match"] is not False for cc in crosschecks),
         "revenue_tree_sum_note": "Revenue cross-check compares the JSON "
             "tree's moku assessed_yen sum against the validation "
-            "document's parsed_sum_yen: 112 of 114 bodies match "
+            "document's parsed_sum_yen: 171 of 173 bodies match "
             "(2026-12-16 run). Shizuoka and Sagamihara do not: their "
             "validation parsed_sum is on the collected_yen basis and "
             "equals their moku collected_yen sum instead. Both sums "
@@ -411,11 +428,12 @@ def main():
         for side, by_path in rebuilt.pop("node_extra", {}).items():
             for path, kv in by_path.items():
                 node_list = rebuilt[side]
-                for depth, idx in enumerate(
-                        int(x) for x in path.split("_")):
+                parts = [int(x) for x in path.split("_")]
+                for depth, idx in enumerate(parts):
                     node = node_list[idx]
-                    node_list = node.get(CHILD[("kan", "kou", "moku",
-                                                "setsu")[depth]], [])
+                    if depth < len(parts) - 1:
+                        node_list = node[CHILD[("kan", "kou",
+                                                "moku")[depth]]]
                 node.update(kv)
         counter = [0]
         pc.deep_compare(orig, rebuilt, mismatches=mismatches,
@@ -478,10 +496,9 @@ def main():
                 f"{s1['cells_total']}; validation results "
                 f"{s1['validation_results']}; cross-checks vs validation "
                 f"documents all match: {s1['crosschecks_all_match']}; "
-                f"problems {s1['problems']}. Revenue tree sums mostly do "
-                f"not reproduce the validation parsed sums in the source "
-                f"data (recorded per body, uncorrected; see result "
-                f"JSON's revenue_tree_sum_note).\n"
+                f"problems {s1['problems']}. Revenue cross-check "
+                f"(assessed basis) recorded per body; see result "
+                f"JSON's revenue_tree_sum_note.\n"
                 f"- Parquet: {sizes}.\n"
                 f"- Stage 2: documents compared "
                 f"{s2['documents_compared']}, cells compared "
