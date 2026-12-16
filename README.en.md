@@ -77,6 +77,7 @@ The four levels of the municipal account classification, from the broadest categ
 
 - Ministry of Internal Affairs and Communications (MIC), "Municipal Settlement Cards" and "Fiscal Status Compendia", and material published by prefectures and municipalities
 - e-Stat, "Individual Data of the Local Public Finance Situation Survey" (Layer 1.5)
+- Per-layer sources and, for Layer 2's 114 bodies (published 2026-12-11), each body's source document name, source URL(s), and extraction method are listed in [SOURCES.md](SOURCES.md)
 
 The original published documents (PDF / Excel) are not included in this repository. The collected data is stored in this repository as-is. All layers are stored in Parquet format (Layer 1 under `layer1/`, Layer 1.5 under `layer15/`, Layer 2 under `layer2/`); the earlier JSON versions remain in the Git history.
 

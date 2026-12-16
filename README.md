@@ -76,6 +76,7 @@ WHERE municipality_code = '122173' AND field_path = 'total_expenditure_thousand_
 
 - 総務省「市町村決算カード」「財政状況資料集」および各都道府県・市町村の公表資料
 - e-Stat「地方財政状況調査 個別データ」（第1.5層）
+- 層ごとの出典と、第2層114団体（2026-12-11公開時点）の団体別原書名・原書URL・抽出方法は [SOURCES.md](SOURCES.md) にまとめています
 
 公表資料の原書（PDF・Excel）は本リポジトリには含みません。収録データは本リポジトリ内にそのまま格納しています。保存形式は全層とも Parquet に統一しています（第1層は layer1/、第1.5層は layer15/、第2層は layer2/）。以前の JSON 版は Git の履歴に残っています。
 
