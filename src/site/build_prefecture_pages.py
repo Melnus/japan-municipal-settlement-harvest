@@ -164,7 +164,7 @@ def pref_page(p, rows):
     if by_status["needs_ocr"] or by_status["no_detail"] or by_status["unavailable"]:
         help_note = ("<p>手伝う入口：OCR待ちは明細書PDFが公表済みなので、文字起こしと"
                      "節→目→項→款の検算が作業になります。明細書オンライン非公表は、"
-                     "公表ページの見落としがないかの再確認が入口です。</p>")
+                     "公表ページの見落としがないかの再確認が入口です。""<a href=\"https://github.com/Melnus/japan-municipal-settlement-harvest/issues/new?template=info-provision.yml\">地元の決算書（紙・PDF）の写真／情報提供はこちら</a>。</p>")
     return f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -239,7 +239,7 @@ def pref_page_en(p, rows):
                      "already published, so the work is transcription plus checking that "
                      "sections roll up to the printed totals. For bodies whose detail book "
                      "is not published online, re-checking whether a publication page was "
-                     "missed is the entry point.</p>")
+                     "missed is the entry point. ""<a href=\"https://github.com/Melnus/japan-municipal-settlement-harvest/issues/new?template=info-provision.yml\">Provide photos / information about your local settlement books</a>.</p>")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>

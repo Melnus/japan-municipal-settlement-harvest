@@ -1,0 +1,42 @@
+name: 地元の決算書（紙・PDF）の写真／情報提供
+description: 明細書の所在・写真・PDFリンクなどの情報提供はこちら
+title: "[情報提供] "
+labels: ["info-provision"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        地元の自治体の決算書・事項別明細書について、所在や写真、PDFのリンクなどの情報提供を受け付けています。
+        特に、要約ページの県別ページで「明細書オンライン非公表」となっている団体の明細書がどこにあるか（図書館所蔵、議会資料、紙のみ等）の情報が助かります。
+        写真はこのIssueに添付できます。個人情報が写り込まないようご注意ください。
+  - type: input
+    id: municipality
+    attributes:
+      label: 自治体名
+      placeholder: 例）○○県○○市
+    validations:
+      required: true
+  - type: input
+    id: fiscal_year
+    attributes:
+      label: 年度
+      placeholder: 例）令和6年度（FY2024）
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 持っているもの
+      options:
+        - 紙の明細書の写真
+        - PDFのリンク
+        - 公開場所の情報（図書館・議会・窓口など）
+        - その他
+  - type: textarea
+    id: detail
+    attributes:
+      label: 詳細（URL、場所、添付写真の説明など）
+    validations:
+      required: true
+  - type: textarea
+    id: other
+    attributes:
+      label: その他

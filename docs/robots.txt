@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://melnus.github.io/japan-municipal-settlement-harvest/sitemap.xml

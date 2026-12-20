@@ -52,3 +52,7 @@ If unsure, open an issue first.
 データは CC BY 4.0、コードは MIT です。プルリクエストの内容も同じライセンスで公開されることに同意したものとして扱います。
 
 — Melnus
+
+## 情報提供
+
+地元の決算書（紙・PDF）の写真や、明細書の所在の情報提供はこちら: https://github.com/Melnus/japan-municipal-settlement-harvest/issues/new?template=info-provision.yml

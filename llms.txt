@@ -88,3 +88,5 @@ their totals legitimately differ.
   (CID glyph maps, substitution-cipher text layers) or embedded OCR text;
   amounts and hierarchy are exact, but low-frequency names may contain
   similar-glyph substitutions. Per-body notes are in SOURCES.md.
+
+情報提供（地元の決算書の写真・所在）: https://github.com/Melnus/japan-municipal-settlement-harvest/issues/new?template=info-provision.yml

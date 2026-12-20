@@ -1,0 +1,11 @@
+name: 質問・誤り報告
+description: データや文書についての質問、誤りの報告
+title: "[質問/報告] "
+body:
+  - type: textarea
+    id: detail
+    attributes:
+      label: 内容
+      description: 対象の団体・年度・ファイルが分かれば書いてください。数値の食い違いは、両方の値と出典があると助かります。
+    validations:
+      required: true
