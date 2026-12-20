@@ -2,6 +2,8 @@
 
 A database of settlement (final accounts) data for every municipality in Japan, collected and verified in machine-readable form.
 
+What was your city's tax money spent on, and is that more or less than the next city over? This database exists to answer questions like that. Settlement books differ in format from municipality to municipality, and many are published only on paper or as image PDFs, so we collect them nationwide and put them in a form that can be compared. It serves everyone from school research projects to local public finance research, municipal comparison, and checking how tax money is used.
+
 Municipal settlements are published at inconsistent levels of detail and in inconsistent formats from one municipality to another, and are repeatedly transcribed and aggregated on their way into national and prefectural statistics. This project collects the published material directly from the edge, and builds a database while verifying it against the arithmetic of the settlement documents themselves (totals = the sum of their breakdowns).
 
 For SQL access, the Hugging Face mirror ([Melnus/japan-municipal-settlement-harvest](https://huggingface.co/datasets/Melnus/japan-municipal-settlement-harvest)) is convenient. A snapshot is also deposited on Zenodo (version DOI: [10.5281/zenodo.25269648](https://doi.org/10.5281/zenodo.25269648); all-versions DOI: [10.5281/zenodo.25078420](https://doi.org/10.5281/zenodo.25078420); the deposit is the 2026-12-16 snapshot from when Layer 2 stood at 173 bodies).
