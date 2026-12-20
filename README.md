@@ -2,6 +2,8 @@
 
 日本の全市町村の決算データを、機械可読なParquet形式で収集・検証したデータベースです。
 
+自分の住む市や町の税金が何に使われたか、隣の市と比べて多いのか少ないのか。そういう疑問に答えるためのデータです。決算書は自治体ごとに形が違い、紙や画像PDFでしか出ていない所も多いため、全国分を集めて比べられる形にしています。中高生の調べ学習から、地方財政の研究、自治体比較、税金の使い道の検証まで使えます。
+
 SQLで使うならHugging Face（[Melnus/japan-municipal-settlement-harvest](https://huggingface.co/datasets/Melnus/japan-municipal-settlement-harvest)）が便利です。Zenodoにもスナップショットを預託しています（バージョンDOI: [10.5281/zenodo.25269648](https://doi.org/10.5281/zenodo.25269648)、全バージョンDOI: [10.5281/zenodo.25078420](https://doi.org/10.5281/zenodo.25078420)。預託時点（2026-12-16、第2層173団体時点）のスナップショットです）。
 
 [English README](README.en.md)（日本語版が正本です）
