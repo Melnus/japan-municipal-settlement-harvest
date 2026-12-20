@@ -90,3 +90,6 @@ their totals legitimately differ.
   similar-glyph substitutions. Per-body notes are in SOURCES.md.
 
 情報提供（地元の決算書の写真・所在）: https://github.com/Melnus/japan-municipal-settlement-harvest/issues/new?template=info-provision.yml
+
+Why municipal settlements (JA): https://melnus.github.io/japan-municipal-settlement-harvest/why.html
+Why municipal settlements (EN): https://melnus.github.io/japan-municipal-settlement-harvest/why_en.html
