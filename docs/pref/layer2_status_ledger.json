@@ -1,0 +1,2410 @@
+[
+ {
+  "prefecture": "大阪府",
+  "municipality": "大阪市",
+  "code": null,
+  "status": "confirmed",
+  "expenditure_thousand_yen": 2064170370,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "横浜市",
+  "code": null,
+  "status": "confirmed",
+  "expenditure_thousand_yen": 2025762829,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "名古屋市",
+  "code": null,
+  "status": "no_detail",
+  "expenditure_thousand_yen": 1468251421,
+  "group": 1
+ },
+ {
+  "prefecture": "北海道",
+  "municipality": "札幌市",
+  "code": null,
+  "status": "confirmed",
+  "expenditure_thousand_yen": 1229157420,
+  "group": 1
+ },
+ {
+  "prefecture": "福岡県",
+  "municipality": "福岡市",
+  "code": null,
+  "status": "no_detail",
+  "expenditure_thousand_yen": 1113379745,
+  "group": 1
+ },
+ {
+  "prefecture": "兵庫県",
+  "municipality": "神戸市",
+  "code": null,
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 984587697,
+  "group": 1
+ },
+ {
+  "prefecture": "京都府",
+  "municipality": "京都市",
+  "code": null,
+  "status": "no_detail",
+  "expenditure_thousand_yen": 971708856,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "川崎市",
+  "code": null,
+  "status": "no_detail",
+  "expenditure_thousand_yen": 811845119,
+  "group": 1
+ },
+ {
+  "prefecture": "広島県",
+  "municipality": "広島市",
+  "code": null,
+  "status": "no_detail",
+  "expenditure_thousand_yen": 720666916,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "さいたま市",
+  "code": null,
+  "status": "no_detail",
+  "expenditure_thousand_yen": 716726634,
+  "group": 1
+ },
+ {
+  "prefecture": "福岡県",
+  "municipality": "北九州市",
+  "code": null,
+  "status": "confirmed",
+  "expenditure_thousand_yen": 621430401,
+  "group": 1
+ },
+ {
+  "prefecture": "宮城県",
+  "municipality": "仙台市",
+  "code": null,
+  "status": "confirmed",
+  "expenditure_thousand_yen": 616736747,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "千葉市",
+  "code": null,
+  "status": "confirmed",
+  "expenditure_thousand_yen": 531075337,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "堺市",
+  "code": null,
+  "status": "confirmed",
+  "expenditure_thousand_yen": 472192847,
+  "group": 1
+ },
+ {
+  "prefecture": "新潟県",
+  "municipality": "新潟市",
+  "code": null,
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 453934065,
+  "group": 1
+ },
+ {
+  "prefecture": "熊本県",
+  "municipality": "熊本市",
+  "code": null,
+  "status": "no_detail",
+  "expenditure_thousand_yen": 421832522,
+  "group": 1
+ },
+ {
+  "prefecture": "静岡県",
+  "municipality": "浜松市",
+  "code": null,
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 403626364,
+  "group": 1
+ },
+ {
+  "prefecture": "岡山県",
+  "municipality": "岡山市",
+  "code": null,
+  "status": "no_detail",
+  "expenditure_thousand_yen": 389501609,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "世田谷区",
+  "code": "131121",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 387669584,
+  "group": 1
+ },
+ {
+  "prefecture": "静岡県",
+  "municipality": "静岡市",
+  "code": null,
+  "status": "confirmed",
+  "expenditure_thousand_yen": 375251244,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "相模原市",
+  "code": null,
+  "status": "confirmed",
+  "expenditure_thousand_yen": 352271790,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "足立区",
+  "code": "131211",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 337389453,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "大田区",
+  "code": "131113",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 331755472,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "練馬区",
+  "code": "131202",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 326309961,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "江戸川区",
+  "code": "131237",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 324948900,
+  "group": 1
+ },
+ {
+  "prefecture": "鹿児島県",
+  "municipality": "鹿児島市",
+  "code": "462012",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 294080066,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "板橋区",
+  "code": "131199",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 268335964,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "江東区",
+  "code": "131083",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 261747729,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "葛飾区",
+  "code": "131229",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 253052860,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "川口市",
+  "code": "112038",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 247904195,
+  "group": 1
+ },
+ {
+  "prefecture": "兵庫県",
+  "municipality": "姫路市",
+  "code": "282014",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 245982223,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "船橋市",
+  "code": "122041",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 243323649,
+  "group": 1
+ },
+ {
+  "prefecture": "栃木県",
+  "municipality": "宇都宮市",
+  "code": "092011",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 238176676,
+  "group": 1
+ },
+ {
+  "prefecture": "長崎県",
+  "municipality": "長崎市",
+  "code": "422011",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 237637609,
+  "group": 1
+ },
+ {
+  "prefecture": "兵庫県",
+  "municipality": "尼崎市",
+  "code": "282022",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 236476338,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "八王子市",
+  "code": "132012",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 236230047,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "杉並区",
+  "code": "131156",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 233959637,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "東大阪市",
+  "code": "272272",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 229750791,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "豊田市",
+  "code": "232114",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 229444912,
+  "group": 1
+ },
+ {
+  "prefecture": "愛媛県",
+  "municipality": "松山市",
+  "code": "382019",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 228583457,
+  "group": 1
+ },
+ {
+  "prefecture": "岡山県",
+  "municipality": "倉敷市",
+  "code": "332020",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 225179151,
+  "group": 1
+ },
+ {
+  "prefecture": "大分県",
+  "municipality": "大分市",
+  "code": "442011",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 220926921,
+  "group": 1
+ },
+ {
+  "prefecture": "広島県",
+  "municipality": "福山市",
+  "code": "342076",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 213262271,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "品川区",
+  "code": "131091",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 209278826,
+  "group": 1
+ },
+ {
+  "prefecture": "石川県",
+  "municipality": "金沢市",
+  "code": "172014",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 208940471,
+  "group": 1
+ },
+ {
+  "prefecture": "兵庫県",
+  "municipality": "西宮市",
+  "code": "282049",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 204343509,
+  "group": 1
+ },
+ {
+  "prefecture": "宮崎県",
+  "municipality": "宮崎市",
+  "code": "452017",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 203585950,
+  "group": 1
+ },
+ {
+  "prefecture": "岐阜県",
+  "municipality": "岐阜市",
+  "code": "212016",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 193109850,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "松戸市",
+  "code": "122076",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 192763852,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "豊中市",
+  "code": "272035",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 192121373,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "港区",
+  "code": "131032",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 188941411,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "町田市",
+  "code": "132098",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 187254843,
+  "group": 1
+ },
+ {
+  "prefecture": "富山県",
+  "municipality": "富山市",
+  "code": "162019",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 186128611,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "中野区",
+  "code": "131148",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 185222525,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "市川市",
+  "code": "122033",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 184985181,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "新宿区",
+  "code": "131041",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 184069591,
+  "group": 1
+ },
+ {
+  "prefecture": "北海道",
+  "municipality": "旭川市",
+  "code": "012041",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 182744530,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "北区",
+  "code": "131172",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 181401305,
+  "group": 1
+ },
+ {
+  "prefecture": "沖縄県",
+  "municipality": "那覇市",
+  "code": "472018",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 178537596,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "吹田市",
+  "code": "272051",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 177941377,
+  "group": 1
+ },
+ {
+  "prefecture": "香川県",
+  "municipality": "高松市",
+  "code": "372013",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 177753103,
+  "group": 1
+ },
+ {
+  "prefecture": "群馬県",
+  "municipality": "高崎市",
+  "code": "102024",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 177051371,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "藤沢市",
+  "code": "142051",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 175874683,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "横須賀市",
+  "code": "142018",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 171315612,
+  "group": 1
+ },
+ {
+  "prefecture": "和歌山県",
+  "municipality": "和歌山市",
+  "code": "302015",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 167925445,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "柏市",
+  "code": "122173",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 167261012,
+  "group": 1
+ },
+ {
+  "prefecture": "長野県",
+  "municipality": "長野市",
+  "code": "202011",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 166718909,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "枚方市",
+  "code": "272108",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 164457194,
+  "group": 1
+ },
+ {
+  "prefecture": "高知県",
+  "municipality": "高知市",
+  "code": "392014",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 161695845,
+  "group": 1
+ },
+ {
+  "prefecture": "奈良県",
+  "municipality": "奈良市",
+  "code": "292010",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 157815912,
+  "group": 1
+ },
+ {
+  "prefecture": "福島県",
+  "municipality": "いわき市",
+  "code": "072044",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 155596179,
+  "group": 1
+ },
+ {
+  "prefecture": "福島県",
+  "municipality": "郡山市",
+  "code": "072036",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 155125522,
+  "group": 1
+ },
+ {
+  "prefecture": "秋田県",
+  "municipality": "秋田市",
+  "code": "052019",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 155016487,
+  "group": 1
+ },
+ {
+  "prefecture": "群馬県",
+  "municipality": "前橋市",
+  "code": "102016",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 154618588,
+  "group": 1
+ },
+ {
+  "prefecture": "山口県",
+  "municipality": "下関市",
+  "code": "352012",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 152976548,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "豊橋市",
+  "code": "232017",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 150964681,
+  "group": 1
+ },
+ {
+  "prefecture": "福岡県",
+  "municipality": "久留米市",
+  "code": "402036",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 150535258,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "豊島区",
+  "code": "131164",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 149661698,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "岡崎市",
+  "code": "232025",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 148384455,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "墨田区",
+  "code": "131075",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 146464279,
+  "group": 1
+ },
+ {
+  "prefecture": "滋賀県",
+  "municipality": "大津市",
+  "code": "252018",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 146270710,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "一宮市",
+  "code": "232033",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 143635209,
+  "group": 1
+ },
+ {
+  "prefecture": "北海道",
+  "municipality": "函館市",
+  "code": "012025",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 143481696,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "高槻市",
+  "code": "272078",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 142756451,
+  "group": 1
+ },
+ {
+  "prefecture": "三重県",
+  "municipality": "四日市市",
+  "code": "242021",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 138885554,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "中央区",
+  "code": "131024",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 137272635,
+  "group": 1
+ },
+ {
+  "prefecture": "青森県",
+  "municipality": "青森市",
+  "code": "022012",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 135601470,
+  "group": 1
+ },
+ {
+  "prefecture": "新潟県",
+  "municipality": "長岡市",
+  "code": "152021",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 135597589,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "文京区",
+  "code": "131059",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 135448272,
+  "group": 1
+ },
+ {
+  "prefecture": "宮崎県",
+  "municipality": "都城市",
+  "code": "452025",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 134705582,
+  "group": 1
+ },
+ {
+  "prefecture": "岩手県",
+  "municipality": "盛岡市",
+  "code": "032018",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 132885629,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "府中市",
+  "code": "132063",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 132861374,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "越谷市",
+  "code": "112224",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 132297605,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "目黒区",
+  "code": "131105",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 131964230,
+  "group": 1
+ },
+ {
+  "prefecture": "福島県",
+  "municipality": "福島市",
+  "code": "072010",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 131573365,
+  "group": 1
+ },
+ {
+  "prefecture": "兵庫県",
+  "municipality": "明石市",
+  "code": "282031",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 130469842,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "川越市",
+  "code": "112011",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 130407165,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "所沢市",
+  "code": "112089",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 130386256,
+  "group": 1
+ },
+ {
+  "prefecture": "長崎県",
+  "municipality": "佐世保市",
+  "code": "422029",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 129462218,
+  "group": 1
+ },
+ {
+  "prefecture": "福井県",
+  "municipality": "福井市",
+  "code": "182010",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 126567199,
+  "group": 1
+ },
+ {
+  "prefecture": "茨城県",
+  "municipality": "水戸市",
+  "code": "082015",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 125906825,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "春日井市",
+  "code": "232068",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 125697306,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "渋谷区",
+  "code": "131130",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 124537676,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "八尾市",
+  "code": "272124",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 124326820,
+  "group": 1
+ },
+ {
+  "prefecture": "三重県",
+  "municipality": "津市",
+  "code": "242012",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 122921473,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "台東区",
+  "code": "131067",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 121936650,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "荒川区",
+  "code": "131181",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 121687800,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "市原市",
+  "code": "122190",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 119499930,
+  "group": 1
+ },
+ {
+  "prefecture": "徳島県",
+  "municipality": "徳島市",
+  "code": "362018",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 117691905,
+  "group": 1
+ },
+ {
+  "prefecture": "兵庫県",
+  "municipality": "宝塚市",
+  "code": "282146",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 117398160,
+  "group": 1
+ },
+ {
+  "prefecture": "茨城県",
+  "municipality": "つくば市",
+  "code": "082201",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 117173161,
+  "group": 1
+ },
+ {
+  "prefecture": "佐賀県",
+  "municipality": "佐賀市",
+  "code": "412015",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 116748526,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "茨木市",
+  "code": "272116",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 114443906,
+  "group": 1
+ },
+ {
+  "prefecture": "長野県",
+  "municipality": "松本市",
+  "code": "202029",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 113617230,
+  "group": 1
+ },
+ {
+  "prefecture": "島根県",
+  "municipality": "松江市",
+  "code": "322016",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 113195340,
+  "group": 1
+ },
+ {
+  "prefecture": "鳥取県",
+  "municipality": "鳥取市",
+  "code": "312011",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 111350916,
+  "group": 1
+ },
+ {
+  "prefecture": "山形県",
+  "municipality": "山形市",
+  "code": "062014",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 111197489,
+  "group": 1
+ },
+ {
+  "prefecture": "広島県",
+  "municipality": "呉市",
+  "code": "342025",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 110877191,
+  "group": 1
+ },
+ {
+  "prefecture": "静岡県",
+  "municipality": "富士市",
+  "code": "222101",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 110851910,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "厚木市",
+  "code": "142123",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 109487991,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "調布市",
+  "code": "132080",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 107946214,
+  "group": 1
+ },
+ {
+  "prefecture": "青森県",
+  "municipality": "八戸市",
+  "code": "022039",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 107640560,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "平塚市",
+  "code": "142034",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 107390503,
+  "group": 1
+ },
+ {
+  "prefecture": "山口県",
+  "municipality": "山口市",
+  "code": "352039",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 107239725,
+  "group": 1
+ },
+ {
+  "prefecture": "新潟県",
+  "municipality": "上越市",
+  "code": "152226",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 106860468,
+  "group": 1
+ },
+ {
+  "prefecture": "北海道",
+  "municipality": "釧路市",
+  "code": "012068",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 105952748,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "寝屋川市",
+  "code": "272159",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 105319505,
+  "group": 1
+ },
+ {
+  "prefecture": "広島県",
+  "municipality": "東広島市",
+  "code": "342122",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 100223797,
+  "group": 1
+ },
+ {
+  "prefecture": "北海道",
+  "municipality": "帯広市",
+  "code": "012076",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 99842658,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "茅ヶ崎市",
+  "code": "142077",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 99566622,
+  "group": 1
+ },
+ {
+  "prefecture": "兵庫県",
+  "municipality": "加古川市",
+  "code": "282103",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 99290953,
+  "group": 1
+ },
+ {
+  "prefecture": "群馬県",
+  "municipality": "太田市",
+  "code": "102059",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 96959956,
+  "group": 1
+ },
+ {
+  "prefecture": "島根県",
+  "municipality": "出雲市",
+  "code": "322032",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 95457664,
+  "group": 1
+ },
+ {
+  "prefecture": "群馬県",
+  "municipality": "伊勢崎市",
+  "code": "102041",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 93310351,
+  "group": 1
+ },
+ {
+  "prefecture": "兵庫県",
+  "municipality": "伊丹市",
+  "code": "282073",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 92682491,
+  "group": 1
+ },
+ {
+  "prefecture": "静岡県",
+  "municipality": "沼津市",
+  "code": "222038",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 92556017,
+  "group": 1
+ },
+ {
+  "prefecture": "北海道",
+  "municipality": "苫小牧市",
+  "code": "012131",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 92068012,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "立川市",
+  "code": "132021",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 91928693,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "草加市",
+  "code": "112216",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 91747417,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "大和市",
+  "code": "142131",
+  "status": "unavailable",
+  "expenditure_thousand_yen": 90620561,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "春日部市",
+  "code": "112143",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 90592365,
+  "group": 1
+ },
+ {
+  "prefecture": "青森県",
+  "municipality": "弘前市",
+  "code": "022021",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 90465116,
+  "group": 1
+ },
+ {
+  "prefecture": "山梨県",
+  "municipality": "甲府市",
+  "code": "192015",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 89478327,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "浦安市",
+  "code": "122271",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 89070237,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "岸和田市",
+  "code": "272027",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 87824604,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "小平市",
+  "code": "132110",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 87385791,
+  "group": 1
+ },
+ {
+  "prefecture": "佐賀県",
+  "municipality": "唐津市",
+  "code": "412023",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 86880713,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "武蔵野市",
+  "code": "132039",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 86350983,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "流山市",
+  "code": "122203",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 86250838,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "小田原市",
+  "code": "142069",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 85952451,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "西東京市",
+  "code": "132292",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 84286540,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "三鷹市",
+  "code": "132047",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 83795751,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "箕面市",
+  "code": "272205",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 83087113,
+  "group": 1
+ },
+ {
+  "prefecture": "宮城県",
+  "municipality": "石巻市",
+  "code": "042021",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 82286870,
+  "group": 1
+ },
+ {
+  "prefecture": "鳥取県",
+  "municipality": "米子市",
+  "code": "312029",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 82148123,
+  "group": 1
+ },
+ {
+  "prefecture": "茨城県",
+  "municipality": "日立市",
+  "code": "082023",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 81902434,
+  "group": 1
+ },
+ {
+  "prefecture": "北海道",
+  "municipality": "北見市",
+  "code": "012084",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 81655772,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "熊谷市",
+  "code": "112020",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 81538623,
+  "group": 1
+ },
+ {
+  "prefecture": "沖縄県",
+  "municipality": "沖縄市",
+  "code": "472115",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 81342339,
+  "group": 1
+ },
+ {
+  "prefecture": "福岡県",
+  "municipality": "飯塚市",
+  "code": "402052",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 81282581,
+  "group": 1
+ },
+ {
+  "prefecture": "愛媛県",
+  "municipality": "今治市",
+  "code": "382027",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 80762107,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "上尾市",
+  "code": "112194",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 80024321,
+  "group": 1
+ },
+ {
+  "prefecture": "山口県",
+  "municipality": "周南市",
+  "code": "352152",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 79985777,
+  "group": 1
+ },
+ {
+  "prefecture": "富山県",
+  "municipality": "高岡市",
+  "code": "162027",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 79695413,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "安城市",
+  "code": "232122",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 79670117,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "豊川市",
+  "code": "232076",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 79562432,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "和泉市",
+  "code": "272191",
+  "status": "unavailable",
+  "expenditure_thousand_yen": 79283741,
+  "group": 1
+ },
+ {
+  "prefecture": "山口県",
+  "municipality": "岩国市",
+  "code": "352080",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 78917092,
+  "group": 1
+ },
+ {
+  "prefecture": "山口県",
+  "municipality": "宇部市",
+  "code": "352021",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 78678079,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "習志野市",
+  "code": "122165",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 78596393,
+  "group": 1
+ },
+ {
+  "prefecture": "長野県",
+  "municipality": "上田市",
+  "code": "202037",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 78286453,
+  "group": 1
+ },
+ {
+  "prefecture": "山形県",
+  "municipality": "鶴岡市",
+  "code": "062031",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 78217915,
+  "group": 1
+ },
+ {
+  "prefecture": "栃木県",
+  "municipality": "栃木市",
+  "code": "092037",
+  "status": "unavailable",
+  "expenditure_thousand_yen": 78167917,
+  "group": 1
+ },
+ {
+  "prefecture": "長崎県",
+  "municipality": "諫早市",
+  "code": "422045",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 77593915,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "日野市",
+  "code": "132128",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 77536173,
+  "group": 1
+ },
+ {
+  "prefecture": "三重県",
+  "municipality": "鈴鹿市",
+  "code": "242071",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 76867198,
+  "group": 1
+ },
+ {
+  "prefecture": "沖縄県",
+  "municipality": "うるま市",
+  "code": "472131",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 76715103,
+  "group": 1
+ },
+ {
+  "prefecture": "京都府",
+  "municipality": "宇治市",
+  "code": "262048",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 76096908,
+  "group": 1
+ },
+ {
+  "prefecture": "鹿児島県",
+  "municipality": "霧島市",
+  "code": "462187",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 76012612,
+  "group": 1
+ },
+ {
+  "prefecture": "静岡県",
+  "municipality": "磐田市",
+  "code": "222119",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 75928867,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "西尾市",
+  "code": "232131",
+  "status": "unavailable",
+  "expenditure_thousand_yen": 75445933,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "守口市",
+  "code": "272094",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 75379442,
+  "group": 1
+ },
+ {
+  "prefecture": "栃木県",
+  "municipality": "小山市",
+  "code": "092088",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 74950728,
+  "group": 1
+ },
+ {
+  "prefecture": "三重県",
+  "municipality": "松阪市",
+  "code": "242047",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 74480485,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "門真市",
+  "code": "272230",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 73974192,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "八千代市",
+  "code": "122211",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 73934000,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "鎌倉市",
+  "code": "142042",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 73710447,
+  "group": 1
+ },
+ {
+  "prefecture": "岩手県",
+  "municipality": "一関市",
+  "code": "032093",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 73487260,
+  "group": 1
+ },
+ {
+  "prefecture": "熊本県",
+  "municipality": "八代市",
+  "code": "432024",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 71852943,
+  "group": 1
+ },
+ {
+  "prefecture": "香川県",
+  "municipality": "丸亀市",
+  "code": "372021",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 71498532,
+  "group": 1
+ },
+ {
+  "prefecture": "宮崎県",
+  "municipality": "延岡市",
+  "code": "452033",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 70924122,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "成田市",
+  "code": "122114",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 70197221,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "刈谷市",
+  "code": "232106",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 69947279,
+  "group": 1
+ },
+ {
+  "prefecture": "静岡県",
+  "municipality": "焼津市",
+  "code": "222127",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 69275831,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "東村山市",
+  "code": "132136",
+  "status": "unavailable",
+  "expenditure_thousand_yen": 68734584,
+  "group": 1
+ },
+ {
+  "prefecture": "広島県",
+  "municipality": "尾道市",
+  "code": "342050",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 67909878,
+  "group": 1
+ },
+ {
+  "prefecture": "宮城県",
+  "municipality": "大崎市",
+  "code": "042153",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 67834852,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "国分寺市",
+  "code": "132144",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 67555299,
+  "group": 1
+ },
+ {
+  "prefecture": "岐阜県",
+  "municipality": "大垣市",
+  "code": "212024",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 67360956,
+  "group": 1
+ },
+ {
+  "prefecture": "岐阜県",
+  "municipality": "各務原市",
+  "code": "212130",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 66010466,
+  "group": 1
+ },
+ {
+  "prefecture": "北海道",
+  "municipality": "小樽市",
+  "code": "012033",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 65401001,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "戸田市",
+  "code": "112241",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 65361898,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "新座市",
+  "code": "112305",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 64980115,
+  "group": 1
+ },
+ {
+  "prefecture": "三重県",
+  "municipality": "桑名市",
+  "code": "242055",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 64931810,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "小牧市",
+  "code": "232190",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 64313596,
+  "group": 1
+ },
+ {
+  "prefecture": "滋賀県",
+  "municipality": "草津市",
+  "code": "252069",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 64069217,
+  "group": 1
+ },
+ {
+  "prefecture": "岩手県",
+  "municipality": "奥州市",
+  "code": "032158",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 63851039,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "多摩市",
+  "code": "132241",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 63603322,
+  "group": 1
+ },
+ {
+  "prefecture": "茨城県",
+  "municipality": "ひたちなか市",
+  "code": "082210",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 63378387,
+  "group": 1
+ },
+ {
+  "prefecture": "広島県",
+  "municipality": "廿日市市",
+  "code": "342131",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 63187941,
+  "group": 1
+ },
+ {
+  "prefecture": "大分県",
+  "municipality": "別府市",
+  "code": "442020",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 62784526,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "青梅市",
+  "code": "132055",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 62778640,
+  "group": 1
+ },
+ {
+  "prefecture": "滋賀県",
+  "municipality": "長浜市",
+  "code": "252034",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 62606324,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "深谷市",
+  "code": "112186",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 62474678,
+  "group": 1
+ },
+ {
+  "prefecture": "沖縄県",
+  "municipality": "浦添市",
+  "code": "472085",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 62162236,
+  "group": 1
+ },
+ {
+  "prefecture": "石川県",
+  "municipality": "白山市",
+  "code": "172103",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 61777275,
+  "group": 1
+ },
+ {
+  "prefecture": "静岡県",
+  "municipality": "藤枝市",
+  "code": "222143",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 61591678,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "久喜市",
+  "code": "112321",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 61448408,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "三郷市",
+  "code": "112372",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 61340648,
+  "group": 1
+ },
+ {
+  "prefecture": "静岡県",
+  "municipality": "富士宮市",
+  "code": "222071",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 61284781,
+  "group": 1
+ },
+ {
+  "prefecture": "山口県",
+  "municipality": "防府市",
+  "code": "352063",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 61029034,
+  "group": 1
+ },
+ {
+  "prefecture": "福岡県",
+  "municipality": "大牟田市",
+  "code": "402028",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 60892436,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "野田市",
+  "code": "122084",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 60851014,
+  "group": 1
+ },
+ {
+  "prefecture": "兵庫県",
+  "municipality": "川西市",
+  "code": "282171",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 60786749,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "東海市",
+  "code": "232220",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 60690197,
+  "group": 1
+ },
+ {
+  "prefecture": "茨城県",
+  "municipality": "土浦市",
+  "code": "082031",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 60393179,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "秦野市",
+  "code": "142115",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 59677650,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "佐倉市",
+  "code": "122122",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 59551044,
+  "group": 1
+ },
+ {
+  "prefecture": "沖縄県",
+  "municipality": "宜野湾市",
+  "code": "472051",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 59200887,
+  "group": 1
+ },
+ {
+  "prefecture": "栃木県",
+  "municipality": "佐野市",
+  "code": "092045",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 58721826,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "稲沢市",
+  "code": "232203",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 58031347,
+  "group": 1
+ },
+ {
+  "prefecture": "茨城県",
+  "municipality": "古河市",
+  "code": "082040",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 58014284,
+  "group": 1
+ },
+ {
+  "prefecture": "栃木県",
+  "municipality": "足利市",
+  "code": "092029",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 57913383,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "狭山市",
+  "code": "112151",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 57397914,
+  "group": 1
+ },
+ {
+  "prefecture": "滋賀県",
+  "municipality": "東近江市",
+  "code": "252131",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 57374938,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "小金井市",
+  "code": "132101",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 57271339,
+  "group": 1
+ },
+ {
+  "prefecture": "栃木県",
+  "municipality": "那須塩原市",
+  "code": "092134",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 57243943,
+  "group": 1
+ },
+ {
+  "prefecture": "群馬県",
+  "municipality": "桐生市",
+  "code": "102032",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 57073814,
+  "group": 1
+ },
+ {
+  "prefecture": "石川県",
+  "municipality": "小松市",
+  "code": "172031",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 56298460,
+  "group": 1
+ },
+ {
+  "prefecture": "北海道",
+  "municipality": "江別市",
+  "code": "012173",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 56219272,
+  "group": 1
+ },
+ {
+  "prefecture": "静岡県",
+  "municipality": "掛川市",
+  "code": "222135",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 56214808,
+  "group": 1
+ },
+ {
+  "prefecture": "三重県",
+  "municipality": "伊勢市",
+  "code": "242039",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 56171731,
+  "group": 1
+ },
+ {
+  "prefecture": "福島県",
+  "municipality": "会津若松市",
+  "code": "072028",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 56152425,
+  "group": 1
+ },
+ {
+  "prefecture": "愛媛県",
+  "municipality": "西条市",
+  "code": "382060",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 56027250,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "海老名市",
+  "code": "142158",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 55611373,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "朝霞市",
+  "code": "112275",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 55478110,
+  "group": 1
+ },
+ {
+  "prefecture": "愛媛県",
+  "municipality": "新居浜市",
+  "code": "382051",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 54495961,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "大東市",
+  "code": "272183",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 54454319,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "松原市",
+  "code": "272175",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 53093425,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "木更津市",
+  "code": "122068",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 52713714,
+  "group": 1
+ },
+ {
+  "prefecture": "滋賀県",
+  "municipality": "彦根市",
+  "code": "252026",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 52396597,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "昭島市",
+  "code": "132071",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 52253013,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "入間市",
+  "code": "112259",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 51328756,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "印西市",
+  "code": "122319",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 51158846,
+  "group": 1
+ },
+ {
+  "prefecture": "神奈川県",
+  "municipality": "座間市",
+  "code": "142166",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 51101397,
+  "group": 1
+ },
+ {
+  "prefecture": "東京都",
+  "municipality": "東久留米市",
+  "code": "132225",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 51014587,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "半田市",
+  "code": "232050",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 50258399,
+  "group": 1
+ },
+ {
+  "prefecture": "愛知県",
+  "municipality": "瀬戸市",
+  "code": "232041",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 49453210,
+  "group": 1
+ },
+ {
+  "prefecture": "福岡県",
+  "municipality": "大野城市",
+  "code": "402192",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 48759412,
+  "group": 1
+ },
+ {
+  "prefecture": "奈良県",
+  "municipality": "橿原市",
+  "code": "292052",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 48625519,
+  "group": 1
+ },
+ {
+  "prefecture": "茨城県",
+  "municipality": "取手市",
+  "code": "082171",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 47764614,
+  "group": 1
+ },
+ {
+  "prefecture": "奈良県",
+  "municipality": "生駒市",
+  "code": "292095",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 47255327,
+  "group": 1
+ },
+ {
+  "prefecture": "福岡県",
+  "municipality": "糸島市",
+  "code": "402303",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 47252434,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "我孫子市",
+  "code": "122220",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 47222829,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "ふじみ野市",
+  "code": "112453",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 47123098,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "富田林市",
+  "code": "272141",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 46998398,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "加須市",
+  "code": "112101",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 46532206,
+  "group": 1
+ },
+ {
+  "prefecture": "静岡県",
+  "municipality": "三島市",
+  "code": "222062",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 46084472,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "羽曳野市",
+  "code": "272221",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 45802609,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "池田市",
+  "code": "272043",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 45524144,
+  "group": 1
+ },
+ {
+  "prefecture": "兵庫県",
+  "municipality": "三田市",
+  "code": "282197",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 45501026,
+  "group": 1
+ },
+ {
+  "prefecture": "岐阜県",
+  "municipality": "多治見市",
+  "code": "212041",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 44468684,
+  "group": 1
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "鎌ケ谷市",
+  "code": "122246",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 43680050,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "鴻巣市",
+  "code": "112178",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 42798629,
+  "group": 1
+ },
+ {
+  "prefecture": "埼玉県",
+  "municipality": "富士見市",
+  "code": "112356",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 42521351,
+  "group": 1
+ },
+ {
+  "prefecture": "福岡県",
+  "municipality": "筑紫野市",
+  "code": "402176",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 41735997,
+  "group": 1
+ },
+ {
+  "prefecture": "福岡県",
+  "municipality": "春日市",
+  "code": "402184",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 41677830,
+  "group": 1
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "泉佐野市",
+  "code": "272132",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 89887332,
+  "group": 2
+ },
+ {
+  "prefecture": "宮城県",
+  "municipality": "気仙沼市",
+  "code": "042056",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 48933434,
+  "group": 2
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "摂津市",
+  "code": "272248",
+  "status": "needs_ocr",
+  "expenditure_thousand_yen": 43767043,
+  "group": 2
+ },
+ {
+  "prefecture": "宮城県",
+  "municipality": "栗原市",
+  "code": "042137",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 43259936,
+  "group": 2
+ },
+ {
+  "prefecture": "宮城県",
+  "municipality": "名取市",
+  "code": "042072",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 38139588,
+  "group": 2
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "泉大津市",
+  "code": "272060",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 37712544,
+  "group": 2
+ },
+ {
+  "prefecture": "福島県",
+  "municipality": "須賀川市",
+  "code": "072079",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 35930326,
+  "group": 2
+ },
+ {
+  "prefecture": "愛媛県",
+  "municipality": "西予市",
+  "code": "382141",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 32940997,
+  "group": 2
+ },
+ {
+  "prefecture": "和歌山県",
+  "municipality": "橋本市",
+  "code": "302031",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 32237672,
+  "group": 2
+ },
+ {
+  "prefecture": "京都府",
+  "municipality": "八幡市",
+  "code": "262102",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 29812075,
+  "group": 2
+ },
+ {
+  "prefecture": "福岡県",
+  "municipality": "嘉麻市",
+  "code": "402273",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 29405283,
+  "group": 2
+ },
+ {
+  "prefecture": "大阪府",
+  "municipality": "柏原市",
+  "code": "272213",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 29120958,
+  "group": 2
+ },
+ {
+  "prefecture": "宮城県",
+  "municipality": "多賀城市",
+  "code": "042099",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 27804963,
+  "group": 2
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "八街市",
+  "code": "122301",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 25414263,
+  "group": 2
+ },
+ {
+  "prefecture": "宮城県",
+  "municipality": "岩沼市",
+  "code": "042111",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 19947234,
+  "group": 2
+ },
+ {
+  "prefecture": "和歌山県",
+  "municipality": "有田市",
+  "code": "302040",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 19676127,
+  "group": 2
+ },
+ {
+  "prefecture": "千葉県",
+  "municipality": "鴨川市",
+  "code": "122238",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 17670878,
+  "group": 2
+ },
+ {
+  "prefecture": "宮城県",
+  "municipality": "大和町",
+  "code": "044211",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 17093954,
+  "group": 2
+ },
+ {
+  "prefecture": "三重県",
+  "municipality": "明和町",
+  "code": "244422",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 12327755,
+  "group": 2
+ },
+ {
+  "prefecture": "北海道",
+  "municipality": "夕張市",
+  "code": "012092",
+  "status": "confirmed",
+  "expenditure_thousand_yen": 10329686,
+  "group": 2
+ },
+ {
+  "prefecture": "群馬県",
+  "municipality": "明和町",
+  "code": "105228",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 7202920,
+  "group": 2
+ },
+ {
+  "prefecture": "福島県",
+  "municipality": "新地町",
+  "code": "075612",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 6268738,
+  "group": 2
+ },
+ {
+  "prefecture": "福島県",
+  "municipality": "三島町",
+  "code": "074446",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 2644897,
+  "group": 2
+ },
+ {
+  "prefecture": "京都府",
+  "municipality": "笠置町",
+  "code": "263648",
+  "status": "no_detail",
+  "expenditure_thousand_yen": 1654931,
+  "group": 2
+ }
+]

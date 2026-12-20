@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>埼玉県の市町村決算と第2層の進捗｜ japan-municipal-settlement-harvest</title>
+<meta name="description" content="埼玉県の市町村決算（第1層FY2024）と、決算書の節レベル（第2層）の収録進捗。対象21団体中15団体確定、県内歳出の36.65%（2026-12-16時点）。">
+<style>
+  body { margin:0; font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif; line-height:1.85; color:#1c2733; background:#f6f7f9; }
+  main { max-width:760px; margin:0 auto; padding:40px 20px 64px; background:#fff; }
+  h1 { font-size:1.4rem; } h2 { font-size:1.1rem; margin:2em 0 .6em; border-bottom:2px solid #d8dee6; padding-bottom:4px; }
+  h3 { font-size:1rem; margin:1.4em 0 .4em; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; font-size:.95rem; }
+  th,td { border:1px solid #d8dee6; padding:6px 10px; text-align:left; }
+  th { background:#eef1f5; white-space:nowrap; width:40%; }
+  a { color:#0b57a4; } .num { font-variant-numeric:tabular-nums; }
+  footer { margin-top:48px; color:#55606c; font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+<p><a href="../index.html">← 日本地図・要約ページへ戻る</a></p>
+<h1>埼玉県の市町村決算と第2層の進捗</h1>
+
+<h2>第2層（決算書の節レベル）の達成率（2026-12-16時点）</h2>
+<table>
+<tr><th>対象団体</th><td class="num">21団体（人口10万以上＋財政指標の異常値団体）</td></tr>
+<tr><th>確定団体</th><td class="num">15団体（対象の71.4%）</td></tr>
+<tr><th>確定分の歳出シェア</th><td class="num">県内全市町村歳出の36.65%／対象団体歳出の48.48%</td></tr>
+<tr><th>県内市町村</th><td class="num">63団体、歳出合計 31,223億円（第1層・普通会計・FY2024）</td></tr>
+</table>
+<p>確定は、節→目→項→款の積み上げが決算書の印刷合計と円単位で全一致した団体のみです。達成率は団体数ではなく金額（歳出）シェアを主としています。</p>
+
+<h2>県内市町村の決算の傾向（第1層FY2024）</h2>
+<table>
+<tr><th>財政力指数（県内中央値）</th><td class="num">0.76</td></tr>
+<tr><th>経常収支比率（県内中央値）</th><td class="num">92.4%</td></tr>
+<tr><th>実質公債費比率（県内中央値）</th><td class="num">5.5%</td></tr>
+</table>
+<p>いずれも県内63市町村の中央値です（第1層、財政状況資料集／決算カード由来、FY2024）。団体ごとの値はリポジトリの第1層Parquetに収録しています。</p>
+
+<h2>対象団体の状態</h2>
+<p>手伝う入口：OCR待ちは明細書PDFが公表済みなので、文字起こしと節→目→項→款の検算が作業になります。明細書オンライン非公表は、公表ページの見落としがないかの再確認が入口です。</p>
+<h3>確定：15団体</h3><ul><li>越谷市（歳出 1,323億円）</li><li>川越市（歳出 1,304億円）</li><li>所沢市（歳出 1,304億円）</li><li>草加市（歳出 917億円）</li><li>熊谷市（歳出 815億円）</li><li>上尾市（歳出 800億円）</li><li>戸田市（歳出 654億円）</li><li>新座市（歳出 650億円）</li><li>久喜市（歳出 614億円）</li><li>三郷市（歳出 613億円）</li><li>狭山市（歳出 574億円）</li><li>朝霞市（歳出 555億円）</li><li>加須市（歳出 465億円）</li><li>鴻巣市（歳出 428億円）</li><li>富士見市（歳出 425億円）</li></ul><h3>OCR待ち（明細書は公表済み・画像のみ等）：3団体</h3><ul><li>川口市（歳出 2,479億円）</li><li>春日部市（歳出 906億円）</li><li>深谷市（歳出 625億円）</li></ul><h3>明細書オンライン非公表：3団体</h3><ul><li>さいたま市（歳出 7,167億円）</li><li>入間市（歳出 513億円）</li><li>ふじみ野市（歳出 471億円）</li></ul>
+
+<footer><p>作成：Melnus（数字は2026-12-16時点）。現在の数字の正本は<a href="https://github.com/Melnus/japan-municipal-settlement-harvest/blob/main/STATUS.md">STATUS.md</a>、出典は<a href="https://github.com/Melnus/japan-municipal-settlement-harvest/blob/main/SOURCES.md">SOURCES.md</a>。</p></footer>
+</main>
+</body>
+</html>
