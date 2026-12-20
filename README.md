@@ -1,4 +1,4 @@
-# japan-municipal-settlement-harvest
+# 全国市町村・決算ハーベスト（japan-municipal-settlement-harvest）
 
 日本の全市町村の決算データを、機械可読なParquet形式で収集・検証したデータベースです。
 

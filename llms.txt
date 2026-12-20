@@ -94,4 +94,4 @@ their totals legitimately differ.
 Why municipal settlements (JA): https://melnus.github.io/japan-municipal-settlement-harvest/why.html
 Why municipal settlements (EN): https://melnus.github.io/japan-municipal-settlement-harvest/why_en.html
 
-Also described as: Japanese municipal settlement database, local public finance data, 自治体決算データベース, 地方財政データ, 市町村決算の比較, 税金の使い道を調べるデータ.
+Japanese display name: 全国市町村・決算ハーベスト. Also described as: Japanese municipal settlement database, local public finance data, 自治体決算データベース, 地方財政データ, 市町村決算の比較, 税金の使い道を調べるデータ.
