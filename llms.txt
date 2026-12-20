@@ -1,0 +1,90 @@
+# japan-municipal-settlement-harvest
+
+> A machine-readable database of Japanese municipal settlement (決算) data,
+> collected directly from the published source documents of all 1,741
+> municipalities and verified against the arithmetic of the documents
+> themselves (totals must equal the sum of their breakdowns, to the yen).
+> Maintained by Melnus. Data: CC BY 4.0. Code: MIT.
+
+## What this is
+
+Municipal settlements in Japan are published in formats and granularity that
+vary by municipality, and are transcribed and aggregated repeatedly on their
+way into prefectural and national statistics. This project collects the
+published documents at the source, verifies them with the settlement books'
+own arithmetic, and publishes the result as Parquet (all layers unified to
+Parquet). Fields with no source are recorded as null; nothing is inferred or
+filled in. Numbers are never adjusted to force totals; where values conflict,
+both values are recorded.
+
+## Layers and current state (as of 2026-12-16)
+
+Canonical figures live in STATUS.md; the numbers below are a dated snapshot.
+
+- Layer 1 — Fiscal status compendia / settlement cards （財政状況資料集／決算カード）.
+  FY2020–FY2024 × all 1,741 municipalities = 8,705 records. Revenue and
+  expenditure totals, breakdowns by purpose and by nature, real balance,
+  fiscal strength index, ordinary balance ratio, real debt service ratio,
+  future burden ratio, population, households, area.
+  Verification: 8,699 pass / 2 fail (Iga City FY2023 and FY2024, a supply-side
+  ¥1,000 discrepancy, both values retained) / 4 unverified.
+- Layer 1.5 — Local Finance Survey individual data （地方財政状況調査 個別データ）,
+  e-Stat statistics code 00200251. FY2020–FY2025 ingested, 401,055,483 cells,
+  including purpose × nature cross tables.
+- Layer 2 — Settlement-book detail （事項別明細書）, 款・項・目・節 (section) level,
+  FY2024. A body is included only when its 節→目→項→款 rollups equal the
+  printed totals to the yen. Design target: 301 bodies (277 with population
+  ≥ 100,000 plus 24 with anomalous fiscal indicators), all attempted.
+  Confirmed and published: 173 bodies, about 36.15% of national FY2024
+  expenditure. Remaining: 29 bodies whose detail books are online but
+  image-only/outline-only and need OCR (about 7.41%), 94 bodies whose detail
+  books are not published online, 5 unavailable.
+- Layer 3 — Contractor/recipient lists traced from Layer 2 delegation rows.
+  Design and a Kashiwa City pilot only; starts after Layer 2.
+
+Note: Layer 1 is ordinary-account basis and Layer 2 is general-account basis;
+their totals legitimately differ.
+
+## Where the data lives
+
+- GitHub (canonical): https://github.com/Melnus/japan-municipal-settlement-harvest
+- Hugging Face (mirror, convenient for SQL):
+  https://huggingface.co/datasets/Melnus/japan-municipal-settlement-harvest
+- Zenodo snapshot (2026-12-16, Layer 2 at 173 bodies):
+  DOI 10.5281/zenodo.25269648; all-versions DOI 10.5281/zenodo.25078420
+- Summary site with a clickable prefecture map (per-prefecture progress,
+  achievement rates, and per-body status):
+  https://melnus.github.io/japan-municipal-settlement-harvest/
+
+## Key documents
+
+- STATUS.md — canonical current figures (dated). Cite numbers from here.
+- SOURCES.md — provenance: per-layer sources and, for Layer 2's 173 bodies,
+  each body's source document name, source URL(s), and extraction method.
+- docs/WHITEPAPER.md — project white paper.
+- docs/method/METHOD.md, docs/method/METHODOLOGY.md, docs/method/RULES.md —
+  collection method, verification methodology, and data rules.
+- CHANGELOG.md — every correction and addition, with scope and reason.
+  Published data is never silently replaced.
+- FUNDING.md — funding and conflicts-of-interest disclosure (none as of
+  2026-12-11; self-funded personal project).
+- CONTRIBUTING.md — how to help; pull requests welcome.
+
+## Licenses
+
+- Data: CC BY 4.0 (attribute this repository).
+- Code: MIT.
+- The prefecture map on the summary site is based on the amCharts Japan SVG
+  Map (CC BY 4.0), credited on the page.
+
+## Caveats for citation
+
+- This database has no legal effect. The authoritative records are the
+  settlements certified by each municipal assembly and the documents
+  published by municipalities, prefectures, and the national government.
+- A missing public record is recorded as such; it is not zero, concealment,
+  or proof of non-existence.
+- Some Layer 2 bodies had item/section names recovered from glyph layers
+  (CID glyph maps, substitution-cipher text layers) or embedded OCR text;
+  amounts and hierarchy are exact, but low-frequency names may contain
+  similar-glyph substitutions. Per-body notes are in SOURCES.md.
