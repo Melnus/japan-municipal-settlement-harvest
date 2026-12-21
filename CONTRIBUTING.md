@@ -1,5 +1,7 @@
 # CONTRIBUTING — 手伝ってくれる人へ
 
+全国市町村・決算ハーベスト（japan-municipal-settlement-harvest）への貢献ガイドです。
+
 English summary: Pull requests are welcome. The most useful help right now is
 OCR/extraction of the 29 Layer 2 bodies whose detail books are online but
 image-only, rechecking the 94 bodies whose detail books were not online,
