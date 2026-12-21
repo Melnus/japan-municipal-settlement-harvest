@@ -172,22 +172,12 @@ def pref_page(p, rows):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(name)}の市町村決算と第2層の進捗｜ japan-municipal-settlement-harvest</title>
 <meta name="description" content="{esc(name)}の市町村決算（第1層FY2024）と、決算書の節レベル（第2層）の収録進捗。対象{p['layer2_targets']}団体中{p['layer2_confirmed']}団体確定、県内歳出の{p['confirmed_share_of_prefecture_pct']:.2f}%（{AS_OF}時点）。">
-<style>
-  body {{ margin:0; font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif; line-height:1.85; color:#1c2733; background:#f6f7f9; }}
-  main {{ max-width:760px; margin:0 auto; padding:40px 20px 64px; background:#fff; }}
-  h1 {{ font-size:1.4rem; }} h2 {{ font-size:1.1rem; margin:2em 0 .6em; border-bottom:2px solid #d8dee6; padding-bottom:4px; }}
-  h3 {{ font-size:1rem; margin:1.4em 0 .4em; }}
-  table {{ border-collapse:collapse; width:100%; margin:12px 0; font-size:.95rem; }}
-  th,td {{ border:1px solid #d8dee6; padding:6px 10px; text-align:left; }}
-  th {{ background:#eef1f5; white-space:nowrap; width:40%; }}
-  a {{ color:#0b57a4; }} .num {{ font-variant-numeric:tabular-nums; }}
-  footer {{ margin-top:48px; color:#55606c; font-size:.9rem; }}
-  {TOGGLE_CSS}
-</style>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/icon.png">
 </head>
 <body>
+<header class="site-header"><a class="brand" href="../index.html"><img src="../assets/icon.png" alt="">全国市町村・決算ハーベスト</a><span class="spacer"></span><p class="lang-toggle"><a href="{p['code']}_en.html">English</a></p></header>
 <main>
-<p class="lang-toggle"><a href="{p['code']}_en.html">English</a></p>
 <p><a href="../index.html">← 日本地図・要約ページへ戻る</a></p>
 <h1>{esc(name)}の市町村決算と第2層の進捗</h1>
 
@@ -247,22 +237,12 @@ def pref_page_en(p, rows):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{name}: municipal settlements and Layer 2 progress | japan-municipal-settlement-harvest</title>
 <meta name="description" content="Municipal settlements in {name} (Layer 1, FY2024) and progress on Layer 2 (settlement-book section level): {p['layer2_confirmed']} of {p['layer2_targets']} target bodies confirmed, {p['confirmed_share_of_prefecture_pct']:.2f}% of prefectural municipal expenditure (as of {AS_OF}).">
-<style>
-  body {{ margin:0; font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; line-height:1.7; color:#1c2733; background:#f6f7f9; }}
-  main {{ max-width:760px; margin:0 auto; padding:40px 20px 64px; background:#fff; }}
-  h1 {{ font-size:1.4rem; }} h2 {{ font-size:1.1rem; margin:2em 0 .6em; border-bottom:2px solid #d8dee6; padding-bottom:4px; }}
-  h3 {{ font-size:1rem; margin:1.4em 0 .4em; }}
-  table {{ border-collapse:collapse; width:100%; margin:12px 0; font-size:.95rem; }}
-  th,td {{ border:1px solid #d8dee6; padding:6px 10px; text-align:left; }}
-  th {{ background:#eef1f5; width:40%; }}
-  a {{ color:#0b57a4; }} .num {{ font-variant-numeric:tabular-nums; }}
-  footer {{ margin-top:48px; color:#55606c; font-size:.9rem; }}
-  {TOGGLE_CSS}
-</style>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="icon" href="../assets/icon.png">
 </head>
 <body>
+<header class="site-header"><a class="brand" href="../index_en.html"><img src="../assets/icon.png" alt="">Municipal Settlement Harvest</a><span class="spacer"></span><p class="lang-toggle"><a href="{p['code']}.html">日本語</a></p></header>
 <main>
-<p class="lang-toggle"><a href="{p['code']}.html">日本語</a></p>
 <p><a href="../index_en.html">&larr; Back to the map and summary</a></p>
 <h1>{name}: municipal settlements and Layer 2 progress</h1>
 
