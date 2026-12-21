@@ -168,3 +168,22 @@ main h2{font-size:clamp(1.05rem,4.6vw,1.15rem)}
 .ss-cat{flex:none;font-size:.78rem;color:#5b6b7f}
 .ss-none{padding:10px 12px;color:#5b6b7f}
 @media(min-width:900px){.site-search{flex:0 1 380px;order:2;margin:0 auto}.lang-toggle{order:3}}
+
+/* fix: quiet source block centered, wide-width spacing, header fit */
+.story .scene.quiet{text-align:center}
+.story .scene.quiet h2,.story .scene.quiet p{margin-left:auto;margin-right:auto}
+.story .scene.quiet .quiet-details{text-align:center}
+.story .scene.quiet .quiet-details summary{text-align:center}
+.story .scene.quiet .quiet-details ul,.story .scene.quiet .quiet-details ol,.story .scene.quiet .quiet-details li{text-align:left}
+.story .map-scene>p{text-align:center}
+@media(min-width:700px){
+  .scene{min-height:min(78svh,720px)}
+  .hero{min-height:min(92svh,820px)}
+}
+@media(min-width:900px){
+  .scene{min-height:min(72svh,680px);padding-top:64px;padding-bottom:64px}
+  .site-header{gap:14px}
+  .site-header a.brand{flex:0 1 auto;white-space:nowrap}
+  .site-search{flex:1 1 260px;max-width:380px}
+  .lang-toggle{flex:0 0 auto;white-space:nowrap}
+}
