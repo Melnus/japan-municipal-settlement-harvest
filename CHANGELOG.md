@@ -2,7 +2,7 @@
 
 ## 2026-12-23
 
-- サイト更新（データ不変）: トップページ日英のtitleに検索語（自治体・決算・データ／municipal settlement data）を含め、og:title・twitter:title・descriptionを追加。
+- サイト更新（データ不変）: トップページ日英のtitleに検索語（自治体・決算・データ／municipal settlement data）を含め、og:title・twitter:title・descriptionを追加し、冒頭リードにも同じ語を一度配置。
 - サイト更新（データ不変）: トップページを新版に刷新（日英、問いかけ中心の扉絵、クイズ、地図、先行研究への分岐）。検索は全1,741市町村索引のまま維持。「なぜ作るのか」ページ（docs/concept.html / concept_en.html）を追加し、sitemap・llms.txtを更新。数字は2026-12-16時点のまま。
 
 ## 2026-12-21
