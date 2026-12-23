@@ -55,7 +55,11 @@ def flatten(obj, prefix, out):
             out.append((prefix, "empty_dict", None))
             return
         for k, v in obj.items():
-            flatten(v, f"{prefix}.{k}" if prefix else k, out)
+            # Escape path separators inside keys (2026-12-23 OCR-pool
+            # bodies carry substitution keys like ".->監" / "入.税->入湯税");
+            # keys without separators keep their previous field_path.
+            ek = k.replace("\\", "\\\\").replace(".", "\\.").replace("[", "\\[")
+            flatten(v, f"{prefix}.{ek}" if prefix else ek, out)
     elif isinstance(obj, list):
         if not obj:
             out.append((prefix, "empty_list", None))
@@ -66,15 +70,16 @@ def flatten(obj, prefix, out):
         out.append((prefix, type_tag(obj), obj))
 
 
-_SEG = re.compile(r"^([^\[]*)((?:\[\d+\])*)$")
+_SEG = re.compile(r"^((?:\\.|\[|[^\[])*?)((?:\[\d+\])*)$")
 
 
 def parse_path(path):
     """'a.b[2].c' -> [('k','a'), ('k','b'), ('i',2), ('k','c')]"""
     tokens = []
-    for seg in path.split("."):
+    for seg in re.split(r"(?<!\\)(?:\\\\)*\.", path):
         m = _SEG.match(seg)
         key, idxs = m.group(1), m.group(2)
+        key = key.replace("\\.", ".").replace("\\[", "[").replace("\\\\", "\\")
         if key:
             tokens.append(("k", key))
         for n in re.findall(r"\[(\d+)\]", idxs):

@@ -17,7 +17,7 @@ Parquet). Fields with no source are recorded as null; nothing is inferred or
 filled in. Numbers are never adjusted to force totals; where values conflict,
 both values are recorded.
 
-## Layers and current state (as of 2026-12-16)
+## Layers and current state (as of 2026-12-23)
 
 Canonical figures live in STATUS.md; the numbers below are a dated snapshot.
 
@@ -35,9 +35,9 @@ Canonical figures live in STATUS.md; the numbers below are a dated snapshot.
   FY2024. A body is included only when its 節→目→項→款 rollups equal the
   printed totals to the yen. Design target: 301 bodies (277 with population
   ≥ 100,000 plus 24 with anomalous fiscal indicators), all attempted.
-  Confirmed and published: 173 bodies, about 36.15% of national FY2024
-  expenditure. Remaining: 29 bodies whose detail books are online but
-  image-only/outline-only and need OCR (about 7.41%), 94 bodies whose detail
+  Confirmed and published: 193 bodies, about 40.59% of national FY2024
+  expenditure. Remaining: 9 bodies whose detail books are online but
+  image-only/outline-only and need OCR (about 2.96%), 94 bodies whose detail
   books are not published online, 5 unavailable.
 - Layer 3 — Contractor/recipient lists traced from Layer 2 delegation rows.
   Design and a Kashiwa City pilot only; starts after Layer 2.
@@ -59,7 +59,7 @@ their totals legitimately differ.
 ## Key documents
 
 - STATUS.md — canonical current figures (dated). Cite numbers from here.
-- SOURCES.md — provenance: per-layer sources and, for Layer 2's 173 bodies,
+- SOURCES.md — provenance: per-layer sources and, for Layer 2's 193 bodies,
   each body's source document name, source URL(s), and extraction method.
 - docs/WHITEPAPER.md — project white paper.
 - docs/method/METHOD.md, docs/method/METHODOLOGY.md, docs/method/RULES.md —

@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PREF = ROOT / "docs" / "pref"
-AS_OF = "2026-12-16"
+AS_OF = "2026-12-23"
 
 STATUS_JA = {
     "confirmed": "確定",
@@ -281,7 +281,7 @@ def main():
     prefs = data["prefectures"]
     assert len(prefs) == 47
     assert sum(p["layer2_targets"] for p in prefs) == 301
-    assert sum(p["layer2_confirmed"] for p in prefs) == 173
+    assert sum(p["layer2_confirmed"] for p in prefs) == 193
     assert len(ledger) == 301
     for p in prefs:
         rows = [r for r in ledger if r["prefecture"] == p["prefecture"]]
@@ -291,7 +291,7 @@ def main():
 
     section = f"""<!-- pref-map:start -->
   <h2>都道府県別の進捗（第2層、{AS_OF}時点）</h2>
-  <p>地図は、対象全団体が確定した県を単色、一部確定の県を斜線（濃さは各県の市町村歳出合計に対する第2層確定分の歳出シェア）、確定ゼロの県をグレーで示します。県を押すと、達成率・県内市町村の決算の傾向・対象団体の状態（確定／OCR待ち／明細書オンライン非公表／取得不可）が見られます。全国では対象301団体中173団体が確定し、全国FY2024歳出の約36.15%をカバーしています。</p>
+  <p>地図は、対象全団体が確定した県を単色、一部確定の県を斜線（濃さは各県の市町村歳出合計に対する第2層確定分の歳出シェア）、確定ゼロの県をグレーで示します。県を押すと、達成率・県内市町村の決算の傾向・対象団体の状態（確定／OCR待ち／明細書オンライン非公表／取得不可）が見られます。全国では対象301団体中193団体が確定し、全国FY2024歳出の約40.59%をカバーしています。</p>
 {build_map(prefs)}
   <p style="font-size:0.85rem;color:#55606c">地図：<a href="https://www.amcharts.com/svg-maps/japan/">amCharts Japan SVG Map</a>（CC BY 4.0）を基に色分け・リンク付けしました。</p>
 <!-- pref-map:end -->"""
@@ -306,7 +306,7 @@ def main():
 
     section_en = f"""<!-- pref-map:start -->
   <h2>Progress by prefecture (Layer 2, as of {AS_OF})</h2>
-  <p>Prefectures where all target bodies are confirmed are shown in solid color, those with some confirmed are hatched (darkness = confirmed share of the prefecture's total municipal expenditure), and those with none confirmed are gray. Click a prefecture for its coverage rate, settlement tendencies, and the status of each target body (confirmed / awaiting OCR / detail book not published online / unavailable). Nationwide, 173 of 301 target bodies are confirmed, covering about 36.15% of national FY2024 expenditure.</p>
+  <p>Prefectures where all target bodies are confirmed are shown in solid color, those with some confirmed are hatched (darkness = confirmed share of the prefecture's total municipal expenditure), and those with none confirmed are gray. Click a prefecture for its coverage rate, settlement tendencies, and the status of each target body (confirmed / awaiting OCR / detail book not published online / unavailable). Nationwide, 193 of 301 target bodies are confirmed, covering about 40.59% of national FY2024 expenditure.</p>
 {build_map(prefs, "en")}
   <p style="font-size:0.85rem;color:#55606c">Map: colored and linked based on the <a href="https://www.amcharts.com/svg-maps/japan/">amCharts Japan SVG Map</a> (CC BY 4.0).</p>
 <!-- pref-map:end -->"""

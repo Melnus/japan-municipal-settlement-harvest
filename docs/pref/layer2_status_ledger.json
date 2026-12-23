@@ -115,7 +115,7 @@
   "prefecture": "新潟県",
   "municipality": "新潟市",
   "code": null,
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 453934065,
   "group": 1
  },
@@ -131,7 +131,7 @@
   "prefecture": "静岡県",
   "municipality": "浜松市",
   "code": null,
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 403626364,
   "group": 1
  },
@@ -195,7 +195,7 @@
   "prefecture": "東京都",
   "municipality": "江戸川区",
   "code": "131237",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 324948900,
   "group": 1
  },
@@ -219,7 +219,7 @@
   "prefecture": "東京都",
   "municipality": "江東区",
   "code": "131083",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 261747729,
   "group": 1
  },
@@ -243,7 +243,7 @@
   "prefecture": "兵庫県",
   "municipality": "姫路市",
   "code": "282014",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 245982223,
   "group": 1
  },
@@ -267,7 +267,7 @@
   "prefecture": "長崎県",
   "municipality": "長崎市",
   "code": "422011",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 237637609,
   "group": 1
  },
@@ -579,7 +579,7 @@
   "prefecture": "秋田県",
   "municipality": "秋田市",
   "code": "052019",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 155016487,
   "group": 1
  },
@@ -819,7 +819,7 @@
   "prefecture": "東京都",
   "municipality": "渋谷区",
   "code": "131130",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 124537676,
   "group": 1
  },
@@ -851,7 +851,7 @@
   "prefecture": "東京都",
   "municipality": "荒川区",
   "code": "131181",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 121687800,
   "group": 1
  },
@@ -1099,7 +1099,7 @@
   "prefecture": "東京都",
   "municipality": "立川市",
   "code": "132021",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 91928693,
   "group": 1
  },
@@ -1123,7 +1123,7 @@
   "prefecture": "埼玉県",
   "municipality": "春日部市",
   "code": "112143",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 90592365,
   "group": 1
  },
@@ -1419,7 +1419,7 @@
   "prefecture": "京都府",
   "municipality": "宇治市",
   "code": "262048",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 76096908,
   "group": 1
  },
@@ -1491,7 +1491,7 @@
   "prefecture": "神奈川県",
   "municipality": "鎌倉市",
   "code": "142042",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 73710447,
   "group": 1
  },
@@ -1499,7 +1499,7 @@
   "prefecture": "岩手県",
   "municipality": "一関市",
   "code": "032093",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 73487260,
   "group": 1
  },
@@ -1539,7 +1539,7 @@
   "prefecture": "愛知県",
   "municipality": "刈谷市",
   "code": "232106",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 69947279,
   "group": 1
  },
@@ -1707,7 +1707,7 @@
   "prefecture": "埼玉県",
   "municipality": "深谷市",
   "code": "112186",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 62474678,
   "group": 1
  },
@@ -1819,7 +1819,7 @@
   "prefecture": "千葉県",
   "municipality": "佐倉市",
   "code": "122122",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 59551044,
   "group": 1
  },
@@ -1899,7 +1899,7 @@
   "prefecture": "群馬県",
   "municipality": "桐生市",
   "code": "102032",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 57073814,
   "group": 1
  },
@@ -2155,7 +2155,7 @@
   "prefecture": "大阪府",
   "municipality": "池田市",
   "code": "272043",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 45524144,
   "group": 1
  },
@@ -2235,7 +2235,7 @@
   "prefecture": "大阪府",
   "municipality": "摂津市",
   "code": "272248",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 43767043,
   "group": 2
  },

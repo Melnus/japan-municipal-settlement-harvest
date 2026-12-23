@@ -294,9 +294,30 @@ def main():
         pp_total = (sum(len(pp[s]) for s in ("expenditure", "revenue"))
                     if isinstance(pp, dict) else len(pp))
         cc["parse_problems_summary_present"] = "parse_problems_summary" in doc
-        cc["parse_problems_match"] = (
-            pp_total == doc["parse_problems_summary"]["total"]["total"]
+        # Summary shapes: original {"total": {"total": N}} and, from the
+        # 2026-12-23 OCR-pool bodies, per-side {type: count} dicts with a
+        # note (edogawa's per-side values are prose strings, so its total
+        # is not machine-readable and is recorded as None, not guessed).
+        def summary_total(s):
+            if isinstance(s.get("total"), dict) and "total" in s["total"]:
+                return s["total"]["total"]
+            tot = 0
+            for side in ("expenditure", "revenue"):
+                v = s.get(side)
+                if isinstance(v, dict) and all(
+                        isinstance(c, int) for c in v.values()):
+                    tot += sum(v.values())
+                elif v is None:
+                    continue
+                else:
+                    return None
+            return tot
+        cc["parse_problems_summary_total"] = (
+            summary_total(doc["parse_problems_summary"])
             if cc["parse_problems_summary_present"] else None)
+        cc["parse_problems_match"] = (
+            pp_total == cc["parse_problems_summary_total"]
+            if cc["parse_problems_summary_total"] is not None else None)
         crosschecks.append(cc)
 
         rest = {k: v for k, v in doc.items()
