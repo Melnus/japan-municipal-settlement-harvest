@@ -43,9 +43,12 @@
   "prefecture": "兵庫県",
   "municipality": "神戸市",
   "code": null,
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 984587697,
-  "group": 1
+  "group": 1,
+  "previous_status": "needs_ocr",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-25にOCR要プール9団体を処理し確定（2026-12-30公開）。局別決算説明書18局分の組立、歳入節カバレッジ79.7347%（節行なし目は合成せず記録）"
  },
  {
   "prefecture": "京都府",
@@ -235,9 +238,12 @@
   "prefecture": "埼玉県",
   "municipality": "川口市",
   "code": "112038",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 247904195,
-  "group": 1
+  "group": 1,
+  "previous_status": "needs_ocr",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-25にOCR要プール9団体を処理し確定（2026-12-30公開）。明細書は画像のみ・アウトライン字形のみ等でテキスト抽出できなかった団体"
  },
  {
   "prefecture": "兵庫県",
@@ -299,17 +305,23 @@
   "prefecture": "大阪府",
   "municipality": "東大阪市",
   "code": "272272",
-  "status": "no_detail",
+  "status": "confirmed",
   "expenditure_thousand_yen": 229750791,
-  "group": 1
+  "group": 1,
+  "previous_status": "no_detail",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-30再確認で明細書の所在が判明し判定が覆り確定（同日公開）。明細頁はベクタ字形アウトラインでテキスト層が無く、字形パス抽出とラスタ照合で転記。金額は印刷合計と円単位一致、名称は字形判読と監査補正による"
  },
  {
   "prefecture": "愛知県",
   "municipality": "豊田市",
   "code": "232114",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 229444912,
-  "group": 1
+  "group": 1,
+  "previous_status": "needs_ocr",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-25にOCR要プール9団体を処理し確定（2026-12-30公開）。明細書は画像のみ・アウトライン字形のみ等でテキスト抽出できなかった団体"
  },
  {
   "prefecture": "愛媛県",
@@ -323,9 +335,12 @@
   "prefecture": "岡山県",
   "municipality": "倉敷市",
   "code": "332020",
-  "status": "no_detail",
+  "status": "confirmed",
   "expenditure_thousand_yen": 225179151,
-  "group": 1
+  "group": 1,
+  "previous_status": "no_detail",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-30再確認で明細書の所在が判明し判定が覆り確定（同日公開）"
  },
  {
   "prefecture": "大分県",
@@ -363,9 +378,12 @@
   "prefecture": "兵庫県",
   "municipality": "西宮市",
   "code": "282049",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 204343509,
-  "group": 1
+  "group": 1,
+  "previous_status": "needs_ocr",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-25にOCR要プール9団体を処理し確定（2026-12-30公開）。明細書は画像のみ・アウトライン字形のみ等でテキスト抽出できなかった団体"
  },
  {
   "prefecture": "宮崎県",
@@ -643,17 +661,23 @@
   "prefecture": "滋賀県",
   "municipality": "大津市",
   "code": "252018",
-  "status": "no_detail",
+  "status": "confirmed",
   "expenditure_thousand_yen": 146270710,
-  "group": 1
+  "group": 1,
+  "previous_status": "no_detail",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-30再確認で明細書の所在が判明し判定が覆り確定（同日公開）"
  },
  {
   "prefecture": "愛知県",
   "municipality": "一宮市",
   "code": "232033",
-  "status": "no_detail",
+  "status": "confirmed",
   "expenditure_thousand_yen": 143635209,
-  "group": 1
+  "group": 1,
+  "previous_status": "no_detail",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-30再確認で明細書の所在が判明し判定が覆り確定（同日公開）"
  },
  {
   "prefecture": "北海道",
@@ -995,9 +1019,12 @@
   "prefecture": "新潟県",
   "municipality": "上越市",
   "code": "152226",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 106860468,
-  "group": 1
+  "group": 1,
+  "previous_status": "needs_ocr",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-25にOCR要プール9団体を処理し確定（2026-12-30公開）。明細書は画像のみ・アウトライン字形のみ等でテキスト抽出できなかった団体"
  },
  {
   "prefecture": "北海道",
@@ -1115,9 +1142,12 @@
   "prefecture": "神奈川県",
   "municipality": "大和市",
   "code": "142131",
-  "status": "unavailable",
+  "status": "confirmed",
   "expenditure_thousand_yen": 90620561,
-  "group": 1
+  "group": 1,
+  "previous_status": "unavailable",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-30再確認で、年度置換URLに残存していた明細書が判明し判定が覆り確定（同日公開）"
  },
  {
   "prefecture": "埼玉県",
@@ -1387,9 +1417,12 @@
   "prefecture": "長崎県",
   "municipality": "諫早市",
   "code": "422045",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 77593915,
-  "group": 1
+  "group": 1,
+  "previous_status": "needs_ocr",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-25にOCR要プール9団体を処理し確定（2026-12-30公開）。明細書は画像のみ・アウトライン字形のみ等でテキスト抽出できなかった団体"
  },
  {
   "prefecture": "東京都",
@@ -1435,9 +1468,12 @@
   "prefecture": "静岡県",
   "municipality": "磐田市",
   "code": "222119",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 75928867,
-  "group": 1
+  "group": 1,
+  "previous_status": "needs_ocr",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-25にOCR要プール9団体を処理し確定（2026-12-30公開）。明細書は画像のみ・アウトライン字形のみ等でテキスト抽出できなかった団体"
  },
  {
   "prefecture": "愛知県",
@@ -1691,9 +1727,12 @@
   "prefecture": "東京都",
   "municipality": "青梅市",
   "code": "132055",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 62778640,
-  "group": 1
+  "group": 1,
+  "previous_status": "needs_ocr",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-25にOCR要プール9団体を処理し確定（2026-12-30公開）。明細書は画像のみ・アウトライン字形のみ等でテキスト抽出できなかった団体"
  },
  {
   "prefecture": "滋賀県",
@@ -1939,9 +1978,12 @@
   "prefecture": "福島県",
   "municipality": "会津若松市",
   "code": "072028",
-  "status": "needs_ocr",
+  "status": "confirmed",
   "expenditure_thousand_yen": 56152425,
-  "group": 1
+  "group": 1,
+  "previous_status": "needs_ocr",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-25にOCR要プール9団体を処理し確定（2026-12-30公開）。明細書は画像のみ・アウトライン字形のみ等でテキスト抽出できなかった団体"
  },
  {
   "prefecture": "愛媛県",
@@ -2115,9 +2157,12 @@
   "prefecture": "埼玉県",
   "municipality": "ふじみ野市",
   "code": "112453",
-  "status": "no_detail",
+  "status": "confirmed",
   "expenditure_thousand_yen": 47123098,
-  "group": 1
+  "group": 1,
+  "previous_status": "no_detail",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-30再確認で明細書の所在が判明し判定が覆り確定（同日公開）"
  },
  {
   "prefecture": "大阪府",
@@ -2299,9 +2344,12 @@
   "prefecture": "福岡県",
   "municipality": "嘉麻市",
   "code": "402273",
-  "status": "no_detail",
+  "status": "confirmed",
   "expenditure_thousand_yen": 29405283,
-  "group": 2
+  "group": 2,
+  "previous_status": "no_detail",
+  "status_changed": "2026-12-30",
+  "status_change_note": "2026-12-30再確認で明細書の所在が判明し判定が覆り確定（同日公開）"
  },
  {
   "prefecture": "大阪府",

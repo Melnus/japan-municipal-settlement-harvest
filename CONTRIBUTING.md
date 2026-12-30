@@ -3,10 +3,10 @@
 全国市町村・決算ハーベスト（japan-municipal-settlement-harvest）への貢献ガイドです。
 
 English summary: Pull requests are welcome. The most useful help right now is
-OCR/extraction of the 29 Layer 2 bodies whose detail books are online but
-image-only, rechecking the 94 bodies whose detail books were not online,
-name audits for glyph-recovered bodies, and improvements to the prefecture
-pages/map. See the prefecture map at
+rechecking the 88 Layer 2 bodies whose detail books were not online (a
+recheck on 2026-12-30 overturned seven classifications; the OCR pool is
+now empty), name audits for glyph-recovered bodies, and improvements to
+the prefecture pages/map. See the prefecture map at
 https://melnus.github.io/japan-municipal-settlement-harvest/ for where help
 is needed. The data rules below (never adjust numbers, record both values,
 null for absent, provenance always, no personal names) are not negotiable.
@@ -19,17 +19,16 @@ If unsure, open an issue first.
 どこまで進んでいて、どこが空いているかは、要約ページの都道府県別地図が一番早いです。
 
 - 要約ページ（地図）：https://melnus.github.io/japan-municipal-settlement-harvest/
-- 現在の数字の正本：[STATUS.md](STATUS.md)（2026-12-23時点：第2層は対象301団体に全着手、確定193団体・全国FY2024歳出の約40.59%）
+- 現在の数字の正本：[STATUS.md](STATUS.md)（2026-12-30時点：第2層は対象301団体に全着手、確定209団体・全国FY2024歳出の約44.87%）
 - 出典リスト：[SOURCES.md](SOURCES.md)
 - 方法とルール：[docs/method/METHOD.md](docs/method/METHOD.md)、[docs/method/RULES.md](docs/method/RULES.md)
 
 ## 今、手伝いが効くところ
 
-1. **OCRプールの9団体**（約2.96%）：事項別明細書自体はオンライン公開済みですが、画像のみ・アウトライン文字のみでテキスト抽出できません。OCRや転写で節レベルまで起こし、節→目→項→款の積み上げが印刷合計と円単位で一致すれば確定に入ります。対象団体は県別ページの状態一覧（「OCR待ち」）で確認できます。
-2. **明細書オンライン非公表94団体の再確認**：着手時点では明細書がオンラインに無かった団体です。後から公開されることがあるので、財政ページ・議会資料・決算特別委員会資料を再確認して見つけたら教えてください（見つからなければ、その確認自体も記録として価値があります）。
-3. **名称監査**：グリフ層（CIDグリフマップ・置換暗号テキスト層）から目・節名称を復元した団体（盛岡市・つくば市・東広島市・伊丹市・柏原市・夕張市など、団体別注記は [SOURCES.md](SOURCES.md)）は、金額は円単位で確定していますが低頻度の名称に類似グリフの取り違えが残る可能性があります。原書と突き合わせた訂正歓迎です。
-4. **県別ページ・地図の改善**：表示や生成スクリプト（`src/site/build_prefecture_pages.py`）の改善。
-5. **第3層（委託先名簿）**：第2層の委託料行から受取先を辿る層です。市町村の委託先名簿から始める設計で、まだ設計と柏市パイロットまで。着手前に issue で相談してください。
+1. **明細書オンライン非公表88団体の再確認**：着手時点では明細書がオンラインに無かった団体です。後から公開されることがあるので、財政ページ・議会資料・決算特別委員会資料を再確認して見つけたら教えてください（見つからなければ、その確認自体も記録として価値があります）。2026-12-30の再確認では7団体の判定が覆って確定に入りました。OCR要プールは空になりました（画像のみ・アウトライン文字のみだった9団体は全て確定済みです）。
+2. **名称監査**：グリフ層（CIDグリフマップ・置換暗号テキスト層）から目・節名称を復元した団体（盛岡市・つくば市・東広島市・伊丹市・柏原市・夕張市など、団体別注記は [SOURCES.md](SOURCES.md)）は、金額は円単位で確定していますが低頻度の名称に類似グリフの取り違えが残る可能性があります。原書と突き合わせた訂正歓迎です。
+3. **県別ページ・地図の改善**：表示や生成スクリプト（`src/site/build_prefecture_pages.py`）の改善。
+4. **第3層（委託先名簿）**：第2層の委託料行から受取先を辿る層です。市町村の委託先名簿から始める設計で、まだ設計と柏市パイロットまで。着手前に issue で相談してください。
 
 ## 守ってほしいルール
 

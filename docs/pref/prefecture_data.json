@@ -1,9 +1,9 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-30",
  "source": "layer2_targets.json (FY2024) + layer2/FY2024-layer2_*.json confirmed set",
  "national_expenditure_thousand_yen": 69109223128,
- "confirmed_expenditure_thousand_yen": 28054223248,
- "confirmed_share_pct": 40.59,
+ "confirmed_expenditure_thousand_yen": 31011802679,
+ "confirmed_share_pct": 44.87,
  "prefectures": [
   {
    "code": "01",
@@ -152,17 +152,17 @@
    "expenditure_thousand_yen": 1147955847,
    "layer2_targets": 7,
    "layer2_target_expenditure_thousand_yen": 543291452,
-   "layer2_confirmed": 3,
-   "layer2_confirmed_expenditure_thousand_yen": 442295066,
-   "confirmed_share_of_prefecture_pct": 38.53,
-   "confirmed_share_of_targets_pct": 81.41,
+   "layer2_confirmed": 4,
+   "layer2_confirmed_expenditure_thousand_yen": 498447491,
+   "confirmed_share_of_prefecture_pct": 43.42,
+   "confirmed_share_of_targets_pct": 91.75,
    "confirmed_bodies": [
     "いわき市",
     "郡山市",
-    "福島市"
+    "福島市",
+    "会津若松市"
    ],
    "unconfirmed_target_bodies": [
-    "会津若松市",
     "須賀川市",
     "新地町",
     "三島町"
@@ -254,11 +254,12 @@
    "expenditure_thousand_yen": 3122320721,
    "layer2_targets": 21,
    "layer2_target_expenditure_thousand_yen": 2360410392,
-   "layer2_confirmed": 17,
-   "layer2_confirmed_expenditure_thousand_yen": 1297327709,
-   "confirmed_share_of_prefecture_pct": 41.55,
-   "confirmed_share_of_targets_pct": 54.96,
+   "layer2_confirmed": 19,
+   "layer2_confirmed_expenditure_thousand_yen": 1592355002,
+   "confirmed_share_of_prefecture_pct": 51.0,
+   "confirmed_share_of_targets_pct": 67.46,
    "confirmed_bodies": [
+    "川口市",
     "越谷市",
     "川越市",
     "所沢市",
@@ -273,15 +274,14 @@
     "三郷市",
     "狭山市",
     "朝霞市",
+    "ふじみ野市",
     "加須市",
     "鴻巣市",
     "富士見市"
    ],
    "unconfirmed_target_bodies": [
     "さいたま市",
-    "川口市",
-    "入間市",
-    "ふじみ野市"
+    "入間市"
    ],
    "median_financial_capability_index": 0.76,
    "median_current_account_ratio": 92.4,
@@ -331,10 +331,10 @@
    "expenditure_thousand_yen": 6818118061,
    "layer2_targets": 39,
    "layer2_target_expenditure_thousand_yen": 6341843651,
-   "layer2_confirmed": 35,
-   "layer2_confirmed_expenditure_thousand_yen": 5906545081,
-   "confirmed_share_of_prefecture_pct": 86.63,
-   "confirmed_share_of_targets_pct": 93.14,
+   "layer2_confirmed": 36,
+   "layer2_confirmed_expenditure_thousand_yen": 5969323721,
+   "confirmed_share_of_prefecture_pct": 87.55,
+   "confirmed_share_of_targets_pct": 94.13,
    "confirmed_bodies": [
     "世田谷区",
     "足立区",
@@ -368,6 +368,7 @@
     "三鷹市",
     "日野市",
     "多摩市",
+    "青梅市",
     "小金井市",
     "昭島市",
     "東久留米市"
@@ -375,8 +376,7 @@
    "unconfirmed_target_bodies": [
     "八王子市",
     "東村山市",
-    "国分寺市",
-    "青梅市"
+    "国分寺市"
    ],
    "median_financial_capability_index": 0.675,
    "median_current_account_ratio": 85.0,
@@ -389,15 +389,16 @@
    "expenditure_thousand_yen": 4541180031,
    "layer2_targets": 14,
    "layer2_target_expenditure_thousand_yen": 4270189028,
-   "layer2_confirmed": 8,
-   "layer2_confirmed_expenditure_thousand_yen": 2903498160,
-   "confirmed_share_of_prefecture_pct": 63.94,
-   "confirmed_share_of_targets_pct": 67.99,
+   "layer2_confirmed": 9,
+   "layer2_confirmed_expenditure_thousand_yen": 2994118721,
+   "confirmed_share_of_prefecture_pct": 65.93,
+   "confirmed_share_of_targets_pct": 70.12,
    "confirmed_bodies": [
     "横浜市",
     "相模原市",
     "藤沢市",
     "厚木市",
+    "大和市",
     "鎌倉市",
     "秦野市",
     "海老名市",
@@ -408,7 +409,6 @@
     "横須賀市",
     "平塚市",
     "茅ヶ崎市",
-    "大和市",
     "小田原市"
    ],
    "median_financial_capability_index": 0.83,
@@ -422,17 +422,16 @@
    "expenditure_thousand_yen": 1351643972,
    "layer2_targets": 3,
    "layer2_target_expenditure_thousand_yen": 696392122,
-   "layer2_confirmed": 2,
-   "layer2_confirmed_expenditure_thousand_yen": 589531654,
-   "confirmed_share_of_prefecture_pct": 43.62,
-   "confirmed_share_of_targets_pct": 84.66,
+   "layer2_confirmed": 3,
+   "layer2_confirmed_expenditure_thousand_yen": 696392122,
+   "confirmed_share_of_prefecture_pct": 51.52,
+   "confirmed_share_of_targets_pct": 100.0,
    "confirmed_bodies": [
     "新潟市",
-    "長岡市"
-   ],
-   "unconfirmed_target_bodies": [
+    "長岡市",
     "上越市"
    ],
+   "unconfirmed_target_bodies": [],
    "median_financial_capability_index": 0.43,
    "median_current_account_ratio": 93.1,
    "median_real_debt_service_ratio": 10.5
@@ -569,14 +568,15 @@
    "expenditure_thousand_yen": 1842724328,
    "layer2_targets": 10,
    "layer2_target_expenditure_thousand_yen": 1352665972,
-   "layer2_confirmed": 7,
-   "layer2_confirmed_expenditure_thousand_yen": 1122589410,
-   "confirmed_share_of_prefecture_pct": 60.92,
-   "confirmed_share_of_targets_pct": 82.99,
+   "layer2_confirmed": 8,
+   "layer2_confirmed_expenditure_thousand_yen": 1198518277,
+   "confirmed_share_of_prefecture_pct": 65.04,
+   "confirmed_share_of_targets_pct": 88.6,
    "confirmed_bodies": [
     "浜松市",
     "静岡市",
     "富士市",
+    "磐田市",
     "焼津市",
     "富士宮市",
     "掛川市",
@@ -584,7 +584,6 @@
    ],
    "unconfirmed_target_bodies": [
     "沼津市",
-    "磐田市",
     "藤枝市"
    ],
    "median_financial_capability_index": 0.81,
@@ -598,13 +597,15 @@
    "expenditure_thousand_yen": 3740802664,
    "layer2_targets": 15,
    "layer2_target_expenditure_thousand_yen": 2853750494,
-   "layer2_confirmed": 7,
-   "layer2_confirmed_expenditure_thousand_yen": 606709488,
-   "confirmed_share_of_prefecture_pct": 16.22,
-   "confirmed_share_of_targets_pct": 21.26,
+   "layer2_confirmed": 9,
+   "layer2_confirmed_expenditure_thousand_yen": 979789609,
+   "confirmed_share_of_prefecture_pct": 26.19,
+   "confirmed_share_of_targets_pct": 34.33,
    "confirmed_bodies": [
+    "豊田市",
     "豊橋市",
     "岡崎市",
+    "一宮市",
     "安城市",
     "刈谷市",
     "稲沢市",
@@ -613,8 +614,6 @@
    ],
    "unconfirmed_target_bodies": [
     "名古屋市",
-    "豊田市",
-    "一宮市",
     "春日井市",
     "豊川市",
     "西尾市",
@@ -658,16 +657,16 @@
    "expenditure_thousand_yen": 710671106,
    "layer2_targets": 5,
    "layer2_target_expenditure_thousand_yen": 382717786,
-   "layer2_confirmed": 2,
-   "layer2_confirmed_expenditure_thousand_yen": 126675541,
-   "confirmed_share_of_prefecture_pct": 17.82,
-   "confirmed_share_of_targets_pct": 33.1,
+   "layer2_confirmed": 3,
+   "layer2_confirmed_expenditure_thousand_yen": 272946251,
+   "confirmed_share_of_prefecture_pct": 38.41,
+   "confirmed_share_of_targets_pct": 71.32,
    "confirmed_bodies": [
+    "大津市",
     "草津市",
     "長浜市"
    ],
    "unconfirmed_target_bodies": [
-    "大津市",
     "東近江市",
     "彦根市"
    ],
@@ -705,13 +704,14 @@
    "expenditure_thousand_yen": 4993104844,
    "layer2_targets": 24,
    "layer2_target_expenditure_thousand_yen": 4633390498,
-   "layer2_confirmed": 19,
-   "layer2_confirmed_expenditure_thousand_yen": 4014705223,
-   "confirmed_share_of_prefecture_pct": 80.4,
-   "confirmed_share_of_targets_pct": 86.65,
+   "layer2_confirmed": 20,
+   "layer2_confirmed_expenditure_thousand_yen": 4244456014,
+   "confirmed_share_of_prefecture_pct": 85.01,
+   "confirmed_share_of_targets_pct": 91.61,
    "confirmed_bodies": [
     "大阪市",
     "堺市",
+    "東大阪市",
     "豊中市",
     "吹田市",
     "枚方市",
@@ -731,7 +731,6 @@
     "柏原市"
    ],
    "unconfirmed_target_bodies": [
-    "東大阪市",
     "茨木市",
     "寝屋川市",
     "和泉市",
@@ -748,12 +747,14 @@
    "expenditure_thousand_yen": 2934472354,
    "layer2_targets": 10,
    "layer2_target_expenditure_thousand_yen": 2217518988,
-   "layer2_confirmed": 7,
-   "layer2_confirmed_expenditure_thousand_yen": 792111444,
-   "confirmed_share_of_prefecture_pct": 26.99,
-   "confirmed_share_of_targets_pct": 35.72,
+   "layer2_confirmed": 9,
+   "layer2_confirmed_expenditure_thousand_yen": 1981042650,
+   "confirmed_share_of_prefecture_pct": 67.51,
+   "confirmed_share_of_targets_pct": 89.34,
    "confirmed_bodies": [
+    "神戸市",
     "姫路市",
+    "西宮市",
     "明石市",
     "宝塚市",
     "加古川市",
@@ -762,9 +763,7 @@
     "三田市"
    ],
    "unconfirmed_target_bodies": [
-    "神戸市",
-    "尼崎市",
-    "西宮市"
+    "尼崎市"
    ],
    "median_financial_capability_index": 0.62,
    "median_current_account_ratio": 93.6,
@@ -861,14 +860,15 @@
    "expenditure_thousand_yen": 1085424006,
    "layer2_targets": 2,
    "layer2_target_expenditure_thousand_yen": 614680760,
-   "layer2_confirmed": 0,
-   "layer2_confirmed_expenditure_thousand_yen": 0,
-   "confirmed_share_of_prefecture_pct": 0.0,
-   "confirmed_share_of_targets_pct": 0.0,
-   "confirmed_bodies": [],
-   "unconfirmed_target_bodies": [
-    "岡山市",
+   "layer2_confirmed": 1,
+   "layer2_confirmed_expenditure_thousand_yen": 225179151,
+   "confirmed_share_of_prefecture_pct": 20.75,
+   "confirmed_share_of_targets_pct": 36.63,
+   "confirmed_bodies": [
     "倉敷市"
+   ],
+   "unconfirmed_target_bodies": [
+    "岡山市"
    ],
    "median_financial_capability_index": 0.4,
    "median_current_account_ratio": 89.2,
@@ -1014,23 +1014,23 @@
    "expenditure_thousand_yen": 3137432038,
    "layer2_targets": 10,
    "layer2_target_expenditure_thousand_yen": 2236351377,
-   "layer2_confirmed": 5,
-   "layer2_confirmed_expenditure_thousand_yen": 936662067,
-   "confirmed_share_of_prefecture_pct": 29.85,
-   "confirmed_share_of_targets_pct": 41.88,
+   "layer2_confirmed": 6,
+   "layer2_confirmed_expenditure_thousand_yen": 966067350,
+   "confirmed_share_of_prefecture_pct": 30.79,
+   "confirmed_share_of_targets_pct": 43.2,
    "confirmed_bodies": [
     "北九州市",
     "久留米市",
     "飯塚市",
     "筑紫野市",
-    "春日市"
+    "春日市",
+    "嘉麻市"
    ],
    "unconfirmed_target_bodies": [
     "福岡市",
     "大牟田市",
     "大野城市",
-    "糸島市",
-    "嘉麻市"
+    "糸島市"
    ],
    "median_financial_capability_index": 0.5,
    "median_current_account_ratio": 92.15,
@@ -1064,16 +1064,16 @@
    "expenditure_thousand_yen": 855574737,
    "layer2_targets": 3,
    "layer2_target_expenditure_thousand_yen": 444693742,
-   "layer2_confirmed": 1,
-   "layer2_confirmed_expenditure_thousand_yen": 237637609,
-   "confirmed_share_of_prefecture_pct": 27.78,
-   "confirmed_share_of_targets_pct": 53.44,
+   "layer2_confirmed": 2,
+   "layer2_confirmed_expenditure_thousand_yen": 315231524,
+   "confirmed_share_of_prefecture_pct": 36.84,
+   "confirmed_share_of_targets_pct": 70.89,
    "confirmed_bodies": [
-    "長崎市"
+    "長崎市",
+    "諫早市"
    ],
    "unconfirmed_target_bodies": [
-    "佐世保市",
-    "諫早市"
+    "佐世保市"
    ],
    "median_financial_capability_index": 0.36,
    "median_current_account_ratio": 92.4,
