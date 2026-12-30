@@ -52,8 +52,8 @@ their totals legitimately differ.
 - GitHub (canonical): https://github.com/Melnus/japan-municipal-settlement-harvest
 - Hugging Face (mirror, convenient for SQL):
   https://huggingface.co/datasets/Melnus/japan-municipal-settlement-harvest
-- Zenodo snapshot (2026-12-16, Layer 2 at 173 bodies):
-  DOI 10.5281/zenodo.25269648; all-versions DOI 10.5281/zenodo.25078420
+- Zenodo snapshot (2026-12-30, Layer 2 at 209 bodies):
+  DOI 10.5281/zenodo.25782804; all-versions DOI 10.5281/zenodo.25078420
 - Summary site with a clickable prefecture map (per-prefecture progress,
   achievement rates, and per-body status):
   https://melnus.github.io/japan-municipal-settlement-harvest/
