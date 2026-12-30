@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PREF = ROOT / "docs" / "pref"
-AS_OF = "2026-12-23"
+AS_OF = "2026-12-30"
 
 STATUS_JA = {
     "confirmed": "確定",
@@ -162,9 +162,8 @@ def pref_page(p, rows):
         sections.append(f"<h3>{STATUS_JA[s]}：{len(items)}団体</h3><ul>{lis}</ul>")
     help_note = ""
     if by_status["needs_ocr"] or by_status["no_detail"] or by_status["unavailable"]:
-        help_note = ("<p>手伝う入口：OCR待ちは明細書PDFが公表済みなので、文字起こしと"
-                     "節→目→項→款の検算が作業になります。明細書オンライン非公表は、"
-                     "公表ページの見落としがないかの再確認が入口です。""<a href=\"https://github.com/Melnus/japan-municipal-settlement-harvest/issues/new?template=info-provision.yml\">地元の決算書（紙・PDF）の写真／情報提供はこちら</a>。</p>")
+        help_note = ("<p>手伝う入口：明細書オンライン非公表は、"
+                     "公表ページの見落としがないかの再確認が入口です（2026-12-30の再確認では7団体の判定が覆りました）。""<a href=\"https://github.com/Melnus/japan-municipal-settlement-harvest/issues/new?template=info-provision.yml\">地元の決算書（紙・PDF）の写真／情報提供はこちら</a>。</p>")
     return f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -225,11 +224,10 @@ def pref_page_en(p, rows):
         sections.append(f"<h3>{STATUS_EN[s]}: {len(items)} bodies</h3><ul>{lis}</ul>")
     help_note = ""
     if by_status["needs_ocr"] or by_status["no_detail"] or by_status["unavailable"]:
-        help_note = ("<p>Where to help: for bodies awaiting OCR, the detail-book PDF is "
-                     "already published, so the work is transcription plus checking that "
-                     "sections roll up to the printed totals. For bodies whose detail book "
+        help_note = ("<p>Where to help: for bodies whose detail book "
                      "is not published online, re-checking whether a publication page was "
-                     "missed is the entry point. ""<a href=\"https://github.com/Melnus/japan-municipal-settlement-harvest/issues/new?template=info-provision.yml\">Provide photos / information about your local settlement books</a>.</p>")
+                     "missed is the entry point (a recheck on 2026-12-30 overturned seven "
+                     "classifications). ""<a href=\"https://github.com/Melnus/japan-municipal-settlement-harvest/issues/new?template=info-provision.yml\">Provide photos / information about your local settlement books</a>.</p>")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -281,7 +279,7 @@ def main():
     prefs = data["prefectures"]
     assert len(prefs) == 47
     assert sum(p["layer2_targets"] for p in prefs) == 301
-    assert sum(p["layer2_confirmed"] for p in prefs) == 193
+    assert sum(p["layer2_confirmed"] for p in prefs) == 209
     assert len(ledger) == 301
     for p in prefs:
         rows = [r for r in ledger if r["prefecture"] == p["prefecture"]]
@@ -291,7 +289,7 @@ def main():
 
     section = f"""<!-- pref-map:start -->
   <h2>都道府県別の進捗（第2層、{AS_OF}時点）</h2>
-  <p>地図は、対象全団体が確定した県を単色、一部確定の県を斜線（濃さは各県の市町村歳出合計に対する第2層確定分の歳出シェア）、確定ゼロの県をグレーで示します。県を押すと、達成率・県内市町村の決算の傾向・対象団体の状態（確定／OCR待ち／明細書オンライン非公表／取得不可）が見られます。全国では対象301団体中193団体が確定し、全国FY2024歳出の約40.59%をカバーしています。</p>
+  <p>地図は、対象全団体が確定した県を単色、一部確定の県を斜線（濃さは各県の市町村歳出合計に対する第2層確定分の歳出シェア）、確定ゼロの県をグレーで示します。県を押すと、達成率・県内市町村の決算の傾向・対象団体の状態（確定／OCR待ち／明細書オンライン非公表／取得不可）が見られます。全国では対象301団体中209団体が確定し、全国FY2024歳出の約44.87%をカバーしています。</p>
 {build_map(prefs)}
   <p style="font-size:0.85rem;color:#55606c">地図：<a href="https://www.amcharts.com/svg-maps/japan/">amCharts Japan SVG Map</a>（CC BY 4.0）を基に色分け・リンク付けしました。</p>
 <!-- pref-map:end -->"""
@@ -306,7 +304,7 @@ def main():
 
     section_en = f"""<!-- pref-map:start -->
   <h2>Progress by prefecture (Layer 2, as of {AS_OF})</h2>
-  <p>Prefectures where all target bodies are confirmed are shown in solid color, those with some confirmed are hatched (darkness = confirmed share of the prefecture's total municipal expenditure), and those with none confirmed are gray. Click a prefecture for its coverage rate, settlement tendencies, and the status of each target body (confirmed / awaiting OCR / detail book not published online / unavailable). Nationwide, 193 of 301 target bodies are confirmed, covering about 40.59% of national FY2024 expenditure.</p>
+  <p>Prefectures where all target bodies are confirmed are shown in solid color, those with some confirmed are hatched (darkness = confirmed share of the prefecture's total municipal expenditure), and those with none confirmed are gray. Click a prefecture for its coverage rate, settlement tendencies, and the status of each target body (confirmed / awaiting OCR / detail book not published online / unavailable). Nationwide, 209 of 301 target bodies are confirmed, covering about 44.87% of national FY2024 expenditure.</p>
 {build_map(prefs, "en")}
   <p style="font-size:0.85rem;color:#55606c">Map: colored and linked based on the <a href="https://www.amcharts.com/svg-maps/japan/">amCharts Japan SVG Map</a> (CC BY 4.0).</p>
 <!-- pref-map:end -->"""

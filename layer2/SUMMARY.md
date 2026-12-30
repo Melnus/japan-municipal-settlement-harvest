@@ -1,18 +1,21 @@
-# Layer 2 Parquet — verification summary (2026-12-23)
+# Layer 2 Parquet — verification summary (2026-12-30)
 
 Conversion of the Layer 2 settlement-book JSON (layer2/, FY2024,
-193 bodies × data + validation documents) to Parquet. Source JSON is
-the canonical copy and was not modified. This replaces the 173-body
-set published on 2026-12-16 (see CHANGELOG.md); the previously
-published 173 bodies are value-identical in the new Parquet (bodies,
-nodes, cells and validation-bodies rows compared row by row).
+209 bodies × data + validation documents) to Parquet. Source JSON is
+the canonical copy and was not modified. This replaces the 193-body
+set published on 2026-12-23 (see CHANGELOG.md). Unlike the previous
+extension, the previously published 193 bodies are not value-identical
+in the new Parquet: a retroactive audit applied source-confirmed
+corrections to non-main fields and names (main-field values —
+assessed_yen / spent_yen — are unchanged; see below).
 
 All 301 design targets (277 bodies with population ≥100,000 plus 24
 with anomalous fiscal indicators) have now been attempted
-(2026-12-23): 193 confirmed and published here, 9 with detail books
-online but image/outline-only (needs OCR, about 2.96% of national
-FY2024 expenditure), 94 whose detail books exist but are not
-published online, and 5 unavailable. Bodies not confirmed are not
+(2026-12-30): 209 confirmed and published here, 0 needing OCR (the
+former OCR pool of 9 is fully confirmed), 88 whose detail books exist
+but are not published online, and 4 unavailable. The 301 targets are
+a selected layer of the 1,741 municipalities, not the national detail;
+only the share denominator is national. Bodies not confirmed are not
 included; absence of an online detail book is recorded as such, not
 as non-existence.
 
@@ -36,29 +39,26 @@ null and the original strings are preserved the same way under
 
 ## Results
 
-- Bodies 193 (about 40.59% of national FY2024 expenditure, Layer 1
-  ordinary-account basis; independently recomputed from Layer 1
-  totals: 28,054,223,248 / 69,109,223,128 thousand yen); nodes
-  315,975 (expenditure: kan 2,455 / kou 6,873 / moku 24,124 / setsu
-  197,597; revenue: kan 4,321 / kou 8,150 / moku 22,183 / setsu
-  50,272); cells 203,252.
-- Size: JSON 76,842,078 bytes → Parquet 7,146,477 bytes (9.3%).
+- Bodies 209 (about 44.87% of national FY2024 expenditure, Layer 1
+  ordinary-account basis; recomputed 2026-12-30 from Layer 1 totals:
+  31,011,802,679 / 69,109,223,128 thousand yen); nodes 344,923
+  (expenditure: kan 2,688 / kou 7,525 / moku 26,402 / setsu 215,938;
+  revenue: kan 4,682 / kou 8,839 / moku 24,258 / setsu 54,591);
+  cells 249,531.
+- Size: JSON 84,861,500 bytes → Parquet 7,846,405 bytes (9.2%).
   5 Parquet files.
 - Stage 1 cross-checks against the validation documents: node
-  counts per level/side match for all 193 bodies; expenditure moku
-  spent sums equal the validation parsed sums for all 193;
-  parse_problems totals match parse_problems_summary where that
-  summary is present in machine-readable form (30 of 193 bodies;
-  Edogawa's summary is prose and recorded as not machine-readable,
-  the field is absent in the other 162 and recorded as such;
-  parse_problems is a per-side dict in 132 bodies, a plain list in
-  58, and absent in 3 — Higashihiroshima, Obihiro and Tottori, which
-  also carry no printed_totals — all recorded as shapes); validation
-  results: pass × 193.
-- Stage 2: all 386 documents reconstructed from Parquet and
-  strictly deep-compared (types included): 2,379,860 cells compared,
+  counts per level/side match for all 209 bodies; expenditure moku
+  spent sums equal the validation parsed sums for all 209;
+  parse_problems is a per-side dict in 147 bodies, a plain list in
+  59, and absent in 3 — Higashihiroshima, Obihiro and Tottori, which
+  also carry no printed_totals — all recorded as shapes;
+  parse_problems_summary is present as a dict in 39 bodies and absent
+  in the other 170, recorded as such; validation results: pass × 209.
+- Stage 2: all 418 documents reconstructed from Parquet and
+  strictly deep-compared (types included): 2,625,752 cells compared,
   mismatches 0.
-- Stage 3: Layer 2 codes ↔ Layer 1 FY2024 codes: 193 / 193 matched.
+- Stage 3: Layer 2 codes ↔ Layer 1 FY2024 codes: 209 / 209 matched.
 
 ## Revenue cross-check (corrected 2026-12-16)
 
@@ -69,23 +69,15 @@ comparison error in the converter, not a data defect: the
 validation parsed_sum is on the assessed_yen （調定額） basis, and
 the check wrongly compared collected_yen （収入済額） against it.
 
-Corrected check (moku assessed_yen sum vs validation
-parsed_sum_yen): 173 of 193 bodies match exactly. The 20
-exceptions (Shizuoka City, Sagamihara City, and 18 of the 20 bodies
-added 2026-12-23) have validation parsed_sum on the collected_yen
-basis instead and equal their moku collected_yen sum; the earlier
-two are Shizuoka City and Sagamihara City, whose
-validation parsed_sum is on the collected_yen basis instead and
-equals their moku collected_yen sum (Shizuoka: assessed
-388,673,295,816 / collected = validation 387,089,852,388;
-Sagamihara: assessed 366,524,856,885 / collected = validation
-359,794,590,156). Both sums are recorded per body in the stage-1
-result (`crosschecks`); neither is corrected. Mitaka City is
-collected-basis by source design (see below), so its assessed and
-collected sums coincide. Akashi City prints no revenue grand
-total (only the collected amount, ¥131,291,999,787); its assessed
-moku sum is ¥135,906,794,419 and the printed-total comparison is
-recorded as not applicable.
+Revenue grand totals remain on mixed bases, annotated per body
+rather than unified: assessed basis for 171 bodies, collected basis
+for 38 (209 bodies, as annotated 2026-12-30). Both sums are recorded
+per body in the stage-1 result (`crosschecks`); neither is corrected.
+Mitaka City is collected-basis by source design (see below), so its
+assessed and collected sums coincide. Akashi City prints no revenue
+grand total (only the collected amount, ¥131,291,999,787); its
+assessed moku sum is ¥135,906,794,419 and the printed-total
+comparison is recorded as not applicable.
 
 ## Name-recovery and provenance notes
 
@@ -159,6 +151,45 @@ converter was minimally fixed for these bodies: per-side
 `parse_problems_summary` shapes are totalled (prose summaries
 recorded as not machine-readable), and field paths escape `.`/`[`
 inside keys (substitution-table keys such as `.->監`).
+
+Bodies added 2026-12-30 (16): Ome, Iwata, Kawaguchi, Toyota,
+Isahaya, Joetsu, Nishinomiya, Aizuwakamatsu and Kobe (the former OCR
+pool: image-only or outline-glyph-only detail books), plus Kurashiki,
+Otsu, Yamato, Fujimino, Kama, Ichinomiya and Higashiosaka, whose
+"not published online" (Yamato: "unavailable") classifications were
+overturned by a recheck on 2026-12-30 that located their detail
+books. Six of the seven were extracted from detail books with a text
+layer at 100.0% setsu coverage on both sides. Higashiosaka's detail
+pages embed text as vector glyph outlines with no text layer; it was
+transcribed by glyph-path extraction with raster matching — amounts
+match the printed totals to the yen, but names come from glyph
+reading with audit corrections and do not carry the same guarantee.
+Kobe has no single online detail book; it is assembled from the 18
+bureau excerpts of the settlement special committee plus the bill
+totals, with moku entries kept as bureau shares, and its revenue
+setsu coverage is 79.7347% because 24 revenue moku print no setsu
+rows (none were synthesised). Provenance caveats: Kurashiki was
+obtained as a viewer-generated PDF whose byte identity with the
+posted original is unverified; Kama and Otsu were found via a search
+index with the linking page unidentified; Yamato's file survived at
+a year-substituted URL. The source URLs of Ome, Kawaguchi, Toyota,
+Isahaya, Joetsu, Nishinomiya and Aizuwakamatsu are not recorded in
+the body JSON and are marked as unrecorded in `../SOURCES.md`.
+
+Retroactive audit and corrections (2026-12-30): the 193 previously
+published bodies were re-audited. No new Kobe-type omissions (missing
+setsu with amounts) were found. Systematic extraction errors in
+non-main fields (unused, outstanding, carryover, etc.) and
+unrecorded refunds/carryovers were found; corrections confirmed
+against the source books were applied (non-main-field moku-level
+mismatches 714 → 15; identity failures 3,018 → 83). Items not
+confirmed against the source are left as they are, with counts
+recorded, rather than filled by estimation; the 1,272 empty
+expenditure setsu names are likewise not filled with names inferred
+from their numbers. Some corrections were made by identity
+substitution — values verified by rollup agreement, not read
+directly from the printed page. Main-field values (assessed /
+spent) are unchanged.
 
 Detail: `FY2024/index/FY2024-layer2-result.json`,
 `FY2024-layer2-stage3.json`; narrative log in CONVERSION_LOG.md.
